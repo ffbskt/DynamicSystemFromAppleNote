@@ -1,0 +1,2700 @@
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=19
+step=1 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=1 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=19
+step=2 obs=0 action=0 score=-0.630 best_action=3 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=3 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=4 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=20
+step=2 obs=0 action=0 score=-0.630 best_action=3 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=19
+step=3 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=4 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=20
+step=2 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=19
+step=3 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=20
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=19
+step=3 obs=1 action=3 score=-0.630 best_action=3 best_score=-0.630
+RANDOM_TAIL action=3 queue_remaining=18
+step=4 obs=1 action=0 score=-0.646 best_action=3 best_score=-0.630
+RANDOM_TAIL action=0 queue_remaining=17
+step=5 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=16
+step=6 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=15
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=22
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=21
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=3 obs=1 action=3 score=-0.630 best_action=3 best_score=-0.630
+RANDOM_TAIL action=3 queue_remaining=19
+step=4 obs=1 action=0 score=-0.646 best_action=3 best_score=-0.630
+RANDOM_TAIL action=0 queue_remaining=18
+step=5 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=6 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=22
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=21
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=3 obs=1 action=0 score=-0.646 best_action=3 best_score=-0.630
+RANDOM_TAIL action=0 queue_remaining=19
+step=4 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=5 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=22
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=21
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=3 obs=1 action=1 score=-10.000 best_action=3 best_score=-0.630
+RANDOM_TAIL action=1 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=22
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=21
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=19
+step=4 obs=2 action=3 score=-0.630 best_action=2 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=18
+step=5 obs=2 action=0 score=-0.659 best_action=2 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=17
+step=6 obs=1 action=1 score=-10.000 best_action=3 best_score=-0.630
+RANDOM_TAIL action=1 queue_remaining=16
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=23
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=22
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=21
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=20
+step=4 obs=2 action=3 score=-0.630 best_action=2 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=19
+step=5 obs=2 action=0 score=-0.659 best_action=2 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=6 obs=1 action=1 score=-10.000 best_action=3 best_score=-0.630
+RANDOM_TAIL action=1 queue_remaining=17
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=23
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=22
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=21
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=20
+step=4 obs=2 action=0 score=-0.659 best_action=2 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=19
+step=5 obs=1 action=1 score=-10.000 best_action=3 best_score=-0.630
+RANDOM_TAIL action=1 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=23
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=22
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=21
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=20
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=19
+step=5 obs=6 action=2 score=-10.000 best_action=3 best_score=-0.609
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=23
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=22
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=21
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=5 obs=6 action=2 score=-10.000 best_action=3 best_score=-0.609
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=23
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=22
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=21
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=5 obs=6 action=3 score=-0.609 best_action=3 best_score=-0.609
+RANDOM_TAIL action=3 queue_remaining=19
+step=6 obs=2 action=0 score=-0.659 best_action=2 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=7 obs=1 action=1 score=-10.000 best_action=3 best_score=-0.630
+RANDOM_TAIL action=1 queue_remaining=17
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=23
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=22
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=21
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=5 obs=6 action=0 score=-10.000 best_action=3 best_score=-0.609
+RANDOM_TAIL action=0 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=23
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=22
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=21
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=19
+step=6 obs=10 action=2 score=-10.000 best_action=1 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=25
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=24
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=23
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=22
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=20
+step=6 obs=10 action=2 score=-10.000 best_action=1 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=25
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=24
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=23
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=22
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=20
+step=6 obs=10 action=3 score=-0.590 best_action=1 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=19
+step=7 obs=6 action=0 score=-10.000 best_action=3 best_score=-0.609
+RANDOM_TAIL action=0 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=25
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=24
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=23
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=22
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=20
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=19
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=8
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=7
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=6
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=1 score=0.392 best_action=2 best_score=0.684
+RANDOM_TAIL action=1 queue_remaining=19
+step=10 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=2 score=0.684 best_action=2 best_score=0.684
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=19
+step=10 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=11 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=12 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16
+step=13 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=15
+step=14 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=14
+step=15 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=13
+step=16 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=12
+step=17 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=11
+step=18 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=10
+step=19 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=9
+step=0 obs=0 action=1 score=-1.456 best_action=3 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=28
+step=1 obs=4 action=3 score=-1.054 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=27
+step=2 obs=0 action=2 score=-1.046 best_action=3 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=26
+step=3 obs=1 action=2 score=-1.036 best_action=3 best_score=-0.630
+RANDOM_TAIL action=2 queue_remaining=25
+step=4 obs=2 action=1 score=-1.009 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=24
+step=5 obs=6 action=1 score=-0.982 best_action=3 best_score=-0.609
+RANDOM_TAIL action=1 queue_remaining=23
+step=6 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=22
+step=7 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=21
+step=8 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=20
+step=9 obs=14 action=0 score=-0.279 best_action=2 best_score=0.684
+RANDOM_TAIL action=0 queue_remaining=19
+step=10 obs=13 action=1 score=-0.279 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=18
+step=11 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=17
+step=12 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=16
+step=13 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=15
+step=14 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=14
+step=15 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=13
+step=16 obs=14 action=3 score=-1.031 best_action=2 best_score=0.684
+RANDOM_TAIL action=3 queue_remaining=12
+step=17 obs=10 action=0 score=-1.338 best_action=1 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=11
+step=18 obs=9 action=1 score=-0.733 best_action=0 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=10
+step=19 obs=13 action=2 score=-0.061 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=9

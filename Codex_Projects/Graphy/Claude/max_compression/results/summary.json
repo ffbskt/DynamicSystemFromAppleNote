@@ -1,0 +1,3061 @@
+{
+  "config": {
+    "N_OUTER": 8,
+    "N_INNER": 400,
+    "N_SCORE": 200,
+    "N_CANDS": 12,
+    "SEED": 42
+  },
+  "iterations": [
+    {
+      "iteration": 0,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 12,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "env_reward": 0.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 16,
+      "candidates_scored": 13,
+      "best_score": 2.7318,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 16
+      },
+      "best_breakdown": {
+        "path_reward": 0.9843,
+        "obs_reward": 0.75,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 2.7318,
+        "obs_discovered": 12,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 2.7318,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.9843,
+            "obs_reward": 0.75,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 2.7318,
+            "obs_discovered": 12,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 2.58
+    },
+    {
+      "iteration": 1,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 15,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "env_reward": 0.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 16,
+      "candidates_scored": 13,
+      "best_score": 1.7927,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 15
+      },
+      "best_breakdown": {
+        "path_reward": 0.1077,
+        "obs_reward": 0.6875,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 1.7927,
+        "obs_discovered": 11,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 1.7927,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 15
+          },
+          "breakdown": {
+            "path_reward": 0.1077,
+            "obs_reward": 0.6875,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 1.7927,
+            "obs_discovered": 11,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:1",
+              "a:2"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 4.72
+    },
+    {
+      "iteration": 2,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 13,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "env_reward": 0.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 15,
+      "candidates_scored": 13,
+      "best_score": 2.6657,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 15
+      },
+      "best_breakdown": {
+        "path_reward": 0.9807,
+        "obs_reward": 0.6875,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 2.6657,
+        "obs_discovered": 11,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 2.6657,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 15
+          },
+          "breakdown": {
+            "path_reward": 0.9807,
+            "obs_reward": 0.6875,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 2.6657,
+            "obs_discovered": 11,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 4.7
+    },
+    {
+      "iteration": 3,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 16,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "env_reward": 1.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 15,
+      "candidates_scored": 13,
+      "best_score": 2.2015,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 15
+      },
+      "best_breakdown": {
+        "path_reward": 0.454,
+        "obs_reward": 0.75,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 2.2015,
+        "obs_discovered": 12,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 2.2015,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 15
+          },
+          "breakdown": {
+            "path_reward": 0.454,
+            "obs_reward": 0.75,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 2.2015,
+            "obs_discovered": 12,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:2",
+              "a:3",
+              "a:1"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 0.54
+    },
+    {
+      "iteration": 4,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 16,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "env_reward": 1.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 15,
+      "candidates_scored": 13,
+      "best_score": 2.5971,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 15
+      },
+      "best_breakdown": {
+        "path_reward": 0.6621,
+        "obs_reward": 0.9375,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 2.5971,
+        "obs_discovered": 15,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 2.5971,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 15
+          },
+          "breakdown": {
+            "path_reward": 0.6621,
+            "obs_reward": 0.9375,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 2.5971,
+            "obs_discovered": 15,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:3",
+              "a:2",
+              "a:1"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 6.81
+    },
+    {
+      "iteration": 5,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 16,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "env_reward": 1.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 15,
+      "candidates_scored": 13,
+      "best_score": 3.5967,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 15
+      },
+      "best_breakdown": {
+        "path_reward": 1.8492,
+        "obs_reward": 0.75,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 3.5967,
+        "obs_discovered": 12,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 3.5967,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 15
+          },
+          "breakdown": {
+            "path_reward": 1.8492,
+            "obs_reward": 0.75,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 3.5967,
+            "obs_discovered": 12,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 0.56
+    },
+    {
+      "iteration": 6,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 12,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "env_reward": 0.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 15,
+      "candidates_scored": 13,
+      "best_score": 2.8759,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 15
+      },
+      "best_breakdown": {
+        "path_reward": 1.0659,
+        "obs_reward": 0.8125,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 2.8759,
+        "obs_discovered": 13,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 2.8759,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 15
+          },
+          "breakdown": {
+            "path_reward": 1.0659,
+            "obs_reward": 0.8125,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 2.8759,
+            "obs_discovered": 13,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 5.22
+    },
+    {
+      "iteration": 7,
+      "memory_nodes": 1600,
+      "memory_edges": 1599,
+      "obs_discovered": 12,
+      "obs_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "env_reward": 0.0,
+      "action_graph_nodes": 4,
+      "action_graph_edges": 15,
+      "candidates_scored": 13,
+      "best_score": 2.0697,
+      "best_meta": {
+        "pattern_name": "statistical",
+        "policy": "count_weighted",
+        "nodes": 4,
+        "edges": 15
+      },
+      "best_breakdown": {
+        "path_reward": 0.3847,
+        "obs_reward": 0.6875,
+        "compress_reward": 0.9975,
+        "env_reward": 0.0,
+        "total_score": 2.0697,
+        "obs_discovered": 11,
+        "candidate_nodes": 4,
+        "memory_nodes": 800,
+        "obs_pairs_used": 10
+      },
+      "best_candidate_nodes": 4,
+      "compression_ratio": 0.0025,
+      "all_scores": [
+        {
+          "score": 2.0697,
+          "meta": {
+            "pattern_name": "statistical",
+            "policy": "count_weighted",
+            "nodes": 4,
+            "edges": 15
+          },
+          "breakdown": {
+            "path_reward": 0.3847,
+            "obs_reward": 0.6875,
+            "compress_reward": 0.9975,
+            "env_reward": 0.0,
+            "total_score": 2.0697,
+            "obs_discovered": 11,
+            "candidate_nodes": 4,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 4096
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "chain",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 384
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 68
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 17408
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0594,
+          "meta": {
+            "pattern_name": "full_mesh",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 5,
+            "edges": 1632
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9969,
+            "env_reward": 0.0,
+            "total_score": 1.0594,
+            "obs_discovered": 1,
+            "candidate_nodes": 5,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "self_loop",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 16
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0544,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "self_only",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 13,
+            "edges": 24
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9919,
+            "env_reward": 0.0,
+            "total_score": 1.0544,
+            "obs_discovered": 1,
+            "candidate_nodes": 13,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0444,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "no_self",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 29,
+            "edges": 144
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9819,
+            "env_reward": 0.0,
+            "total_score": 1.0444,
+            "obs_discovered": 1,
+            "candidate_nodes": 29,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        },
+        {
+          "score": 1.0394,
+          "meta": {
+            "pattern_name": "two_cycle",
+            "policy": "all_pairs",
+            "binding": [
+              "a:0",
+              "a:1",
+              "a:2",
+              "a:3"
+            ],
+            "nodes": 37,
+            "edges": 192
+          },
+          "breakdown": {
+            "path_reward": 0.0,
+            "obs_reward": 0.0625,
+            "compress_reward": 0.9769,
+            "env_reward": 0.0,
+            "total_score": 1.0394,
+            "obs_discovered": 1,
+            "candidate_nodes": 37,
+            "memory_nodes": 800,
+            "obs_pairs_used": 10
+          }
+        }
+      ],
+      "elapsed_sec": 0.57
+    }
+  ],
+  "final_action_graph_nodes": 4,
+  "final_action_graph_edges": 15
+}

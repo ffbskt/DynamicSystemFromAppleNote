@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Local Model Benchmark</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 32px;
+      background: #f6f1e8;
+      color: #1e1b18;
+    }
+    h1 {
+      margin-bottom: 8px;
+    }
+    .meta {
+      margin-bottom: 24px;
+      color: #5d5148;
+    }
+    .notes {
+      margin: 0 0 24px 0;
+      padding: 16px 20px;
+      background: #fff7ec;
+      border: 1px solid #d8cdc1;
+    }
+    .notes ul {
+      margin: 8px 0 0 18px;
+      padding: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fffdfa;
+    }
+    th, td {
+      border: 1px solid #d8cdc1;
+      padding: 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th {
+      background: #efe3d3;
+    }
+    pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+    }
+    .bar-wrap {
+      width: 220px;
+      height: 12px;
+      background: #eadbc8;
+      border-radius: 999px;
+      overflow: hidden;
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 8px;
+    }
+    .bar {
+      height: 100%;
+      background: linear-gradient(90deg, #2f7d66, #d1903d);
+    }
+  </style>
+</head>
+<body>
+  <h1>Local Model Benchmark</h1>
+  <div class="meta">Models: gemma3:4b, phi4-mini | Cases: 9 | Generated at: 2026-04-27 12:21:25</div>
+  <div class="notes">
+    <strong>Available Models</strong>
+    <ul><li><strong>gemma3:4b</strong>: Much stronger than 270m and supports vision, but noticeably slower and heavier.</li><li><strong>phi4-mini</strong>: Compact text-only model with stronger reasoning and math than tiny models; a good middle ground.</li></ul>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th>Mode</th>
+        <th>Test</th>
+        <th>Latency</th>
+        <th>Status</th>
+        <th>Prompt</th>
+        <th>Image</th>
+        <th>Response</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+            <tr>
+              <td>gemma3:4b</td>
+              <td>text</td>
+              <td>simple_explanation</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:38.9%"></div></div> 6.568s</td>
+              <td>n/a</td>
+              <td><pre>Explain what a transformer model is in 3 short sentences.</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>A transformer model is a type of neural network architecture primarily used for natural language processing. It relies on a mechanism called &quot;attention&quot; to weigh the importance of different parts of the input sequence, allowing it to understand context effectively. This unique approach has revolutionized fields like translation, text generation, and question answering by capturing long-range dependencies in data.</pre></td>
+            </tr>
+            
+            <tr>
+              <td>gemma3:4b</td>
+              <td>text</td>
+              <td>basic_math</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:3.5%"></div></div> 0.598s</td>
+              <td>pass</td>
+              <td><pre>What is 17 + 25? Reply with only the number.</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>42
+</pre></td>
+            </tr>
+            
+            <tr>
+              <td>gemma3:4b</td>
+              <td>text</td>
+              <td>python_function</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:75.1%"></div></div> 12.661s</td>
+              <td>fail</td>
+              <td><pre>if 12 + 11 = 23 and after 1 go 2 then 3, could you make a logic chain how much 12 + 12</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>Okay, let&#x27;s break down this logic chain. It seems like the pattern isn&#x27;t a simple addition.
+
+*   **12 + 11 = 23** - This establishes the first pair.
+
+*   **After 1 go 2 then 3** - This refers to the digits of the numbers.
+
+    *   12 + 11 = 23 (As given)
+    *   The &quot;go&quot; of 1 from the first number, 12, becomes the next number, 2.
+    *   Then, the &quot;go&quot; of 2 from the second number, 11, becomes the next number, 3.
+
+Therefore, applying this logic:
+
+*   **12 + 12** 
+    *   The &quot;go&quot; of 1 from the first 12 becomes 2
+    *   The &quot;go&quot; of 2 from the second 12 becomes 3.
+
+Thus, **12 + 12 = 23**
+
+Let me know if you&#x27;d like to try another puzzle!</pre></td>
+            </tr>
+            
+            <tr>
+              <td>gemma3:4b</td>
+              <td>text</td>
+              <td>reasoning_format</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:89.9%"></div></div> 15.156s</td>
+              <td>n/a</td>
+              <td><pre>count and explain the answer to 456 + 44 + 2</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>Okay, let&#x27;s break down the addition problem 456 + 44 + 2 step-by-step:
+
+**1. Adding the first two numbers:**
+
+*   456 + 44 = 500
+
+**2. Adding the result to the last number:**
+
+*   500 + 2 = 502
+
+**Therefore, 456 + 44 + 2 = 502**
+
+**Explanation:**
+
+We are using the properties of addition to combine these numbers. Here&#x27;s how it works:
+
+*   **Commutative Property:** The order in which we add numbers doesn&#x27;t change the answer.  (456 + 44) is the same as (44 + 456).
+*   **Associative Property:**  When adding multiple numbers, we can group them in any way we like and the answer will be the same.
+
+**In this case, we can add 456 and 44 first, then add the result to 2, or we could add 44 and 2 first, then add the result to 456.  The final answer will always be the same.**
+
+Do you want to try another addition problem, or would you like me to explain the properties of addition in more detail?</pre></td>
+            </tr>
+            
+            <tr>
+              <td>phi4-mini</td>
+              <td>text</td>
+              <td>simple_explanation</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:45.5%"></div></div> 7.680s</td>
+              <td>n/a</td>
+              <td><pre>Explain what a transformer model is in 3 short sentences.</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>A transformer model, introduced by Vaswani et al., revolutionized natural language processing through its ability to handle sequences of data without relying on recurrent neural networks (RNNs). It leverages self-attention mechanisms that allow the model to weigh different parts of input differently and focus more effectively over longer distances in text. Transformer models have become foundational for many state-of-the-art systems, including BERT, GPT-3, and T5.
+
+</pre></td>
+            </tr>
+            
+            <tr>
+              <td>phi4-mini</td>
+              <td>text</td>
+              <td>basic_math</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:2.2%"></div></div> 0.376s</td>
+              <td>pass</td>
+              <td><pre>What is 17 + 25? Reply with only the number.</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>42</pre></td>
+            </tr>
+            
+            <tr>
+              <td>phi4-mini</td>
+              <td>text</td>
+              <td>python_function</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:100.0%"></div></div> 16.866s</td>
+              <td>fail</td>
+              <td><pre>if 12 + 11 = 23 and after 1 go 2 then 3, could you make a logic chain how much 12 + 12</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>Certainly! Let&#x27;s break it down step by step following the pattern you&#x27;ve given.
+
+The original equation is:
+\[ 12 + 11 = 23 \]
+
+In this context: 
+- First digit (from left): 1
+- Second number added to first one (+ sign) produces a sum that results in two digits.
+- Sum yields &#x27;2&#x27; and then proceed with the next sequence as per your rules.
+
+Using similar logic for \(12 + 12\):
+\[ 12 + 12 = 24 \]
+
+Following this pattern:
+1. First digit: **1** (from original equation)
+2. Second number added to first one (+ sign): 
+   - Original numbers were both &#x27;12&#x27;.
+3. Sum result is a two-digit total which should lead us next.
+
+The sum of \(12 + 12\) yields \[24.\]
+
+Using the pattern described:
+- First digit: **1** (first sequence)
+- Next, we have to move as per given instructions.
+   - The second number involved adds up in similar fashion leading into further logic chain continuing from &#x27;2&#x27;.
+   
+Hence,
+\[ 12 + 12 = 24 \rightarrow Following next steps will be:
+
+First Digit(1) 
++ Sum (produced result)
+Next sequence follows 
+
+- Second digit: **4**
+
+So the final answer would still align logically to following:
+**End Sequence:** \(1, 2, and then continuing through 3... leading as per instructions)
+
+Answering directly by logical chain continuation,
+\[ \boxed{24}</pre></td>
+            </tr>
+            
+            <tr>
+              <td>phi4-mini</td>
+              <td>text</td>
+              <td>reasoning_format</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:29.8%"></div></div> 5.023s</td>
+              <td>n/a</td>
+              <td><pre>count and explain the answer to 456 + 44 + 2</pre></td>
+              <td><pre>-</pre></td>
+              <td><pre>The sum of \( 456 \), \( 44 \), and \( 2 \) can be calculated as follows:
+
+First, add \( 456 \) and \( 44 \):
+
+\[
+456 + 44 = 500
+\]
+
+Next, add the result to \( 2 \):
+
+\[
+500 + 2 = 502
+\]
+
+So,
+
+\[
+456 + 44 + 2 = 502
+\]</pre></td>
+            </tr>
+            
+            <tr>
+              <td>gemma3:4b</td>
+              <td>vision</td>
+              <td>color_blocks</td>
+              <td><div class="bar-wrap"><div class="bar" style="width:64.9%"></div></div> 10.952s</td>
+              <td>pass</td>
+              <td><pre>Describe this image in one sentence. Mention the main colors and where they appear.</pre></td>
+              <td><pre>assets/vision_test.png</pre></td>
+              <td><pre>Here’s a description of the image in one sentence:
+
+The image is a split-screen design, with one half filled with a vibrant red color and the other half with a calming blue color.</pre></td>
+            </tr>
+            
+    </tbody>
+  </table>
+</body>
+</html>

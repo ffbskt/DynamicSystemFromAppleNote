@@ -1,0 +1,671 @@
+{
+  "actions": [
+    {
+      "agent": "non_llama_1_graph",
+      "context": {
+        "game": 1,
+        "step": 0
+      },
+      "graph": {
+        "edges": [
+          {
+            "from": "OBS_0",
+            "to": "ACT_2",
+            "weight": 6.0,
+            "why": "0 act2 -> 1 many times safe"
+          },
+          {
+            "from": "OBS_0",
+            "to": "ACT_1",
+            "weight": 2.0,
+            "why": "0 act1 -> 4 safe but less explored"
+          },
+          {
+            "from": "OBS_0",
+            "to": "ACT_3",
+            "weight": 0.2,
+            "why": "0 act3 -> 0 self-loop"
+          },
+          {
+            "from": "OBS_0",
+            "to": "ACT_0",
+            "weight": 0.1,
+            "why": "0 act0 -> 0 self-loop"
+          },
+          {
+            "from": "OBS_1",
+            "to": "ACT_2",
+            "weight": 6.0,
+            "why": "1 act2 -> 2 many times safe/new"
+          },
+          {
+            "from": "OBS_1",
+            "to": "ACT_3",
+            "weight": 1.5,
+            "why": "1 act3 -> 1 self-loop but safe"
+          },
+          {
+            "from": "OBS_1",
+            "to": "ACT_0",
+            "weight": 0.5,
+            "why": "1 act0 -> 0 backward"
+          },
+          {
+            "from": "OBS_1",
+            "to": "ACT_1",
+            "weight": 0.01,
+            "why": "1 act1 -> 5 terminal_zero"
+          },
+          {
+            "from": "OBS_2",
+            "to": "ACT_2",
+            "weight": 5.0,
+            "why": "2 act2 -> 3 safe/new"
+          },
+          {
+            "from": "OBS_2",
+            "to": "ACT_1",
+            "weight": 3.5,
+            "why": "2 act1 -> 6 safe/new"
+          },
+          {
+            "from": "OBS_2",
+            "to": "ACT_3",
+            "weight": 0.7,
+            "why": "2 act3 -> 2 self-loop"
+          },
+          {
+            "from": "OBS_2",
+            "to": "ACT_0",
+            "weight": 0.5,
+            "why": "2 act0 -> 1 backward"
+          },
+          {
+            "from": "OBS_3",
+            "to": "ACT_0",
+            "weight": 2.0,
+            "why": "3 act0 -> 2 backward but safe"
+          },
+          {
+            "from": "OBS_3",
+            "to": "ACT_2",
+            "weight": 0.5,
+            "why": "3 act2 -> 3 self-loop"
+          },
+          {
+            "from": "OBS_3",
+            "to": "ACT_3",
+            "weight": 0.5,
+            "why": "3 act3 -> 3 self-loop"
+          },
+          {
+            "from": "OBS_3",
+            "to": "ACT_1",
+            "weight": 0.01,
+            "why": "3 act1 -> 7 terminal_zero"
+          },
+          {
+            "from": "OBS_4",
+            "to": "ACT_1",
+            "weight": 5.0,
+            "why": "4 act1 -> 8 safe/new in previous graph"
+          },
+          {
+            "from": "OBS_4",
+            "to": "ACT_3",
+            "weight": 1.5,
+            "why": "likely backward safe from edge position"
+          },
+          {
+            "from": "OBS_4",
+            "to": "ACT_0",
+            "weight": 0.1,
+            "why": "4 act0 -> 4 self-loop"
+          },
+          {
+            "from": "OBS_4",
+            "to": "ACT_2",
+            "weight": 0.01,
+            "why": "4 act2 -> 5 terminal_zero"
+          },
+          {
+            "from": "OBS_6",
+            "to": "ACT_1",
+            "weight": 4.0,
+            "why": "untried from obs6, prefer forward exploration"
+          },
+          {
+            "from": "OBS_6",
+            "to": "ACT_3",
+            "weight": 2.0,
+            "why": "untried/backward-safe candidate"
+          },
+          {
+            "from": "OBS_6",
+            "to": "ACT_2",
+            "weight": 0.5,
+            "why": "untried but right-side hole risk from similar states"
+          },
+          {
+            "from": "OBS_6",
+            "to": "ACT_0",
+            "weight": 0.01,
+            "why": "6 act0 -> 5 terminal_zero"
+          },
+          {
+            "from": "OBS_8",
+            "to": "ACT_2",
+            "weight": 4.0,
+            "why": "untried from obs8, likely progress"
+          },
+          {
+            "from": "OBS_8",
+            "to": "ACT_1",
+            "weight": 3.0,
+            "why": "untried from obs8, exploration"
+          },
+          {
+            "from": "OBS_8",
+            "to": "ACT_3",
+            "weight": 1.0,
+            "why": "likely backward safe"
+          },
+          {
+            "from": "OBS_8",
+            "to": "ACT_0",
+            "weight": 0.1,
+            "why": "8 act0 -> 8 self-loop"
+          },
+          {
+            "from": "UNKNOWN_OBS",
+            "to": "ACT_2",
+            "weight": 4.0,
+            "why": "global prior: most often opens safe/new observations"
+          },
+          {
+            "from": "UNKNOWN_OBS",
+            "to": "ACT_1",
+            "weight": 2.5,
+            "why": "global prior: sometimes progress, sometimes hole"
+          },
+          {
+            "from": "UNKNOWN_OBS",
+            "to": "ACT_3",
+            "weight": 1.2,
+            "why": "global prior: often safe/back/self"
+          },
+          {
+            "from": "UNKNOWN_OBS",
+            "to": "ACT_0",
+            "weight": 0.5,
+            "why": "global prior: often backward/self/hole"
+          }
+        ],
+        "name": "non_llama_2_memory_weighted_obs_action_graph",
+        "objects": [
+          {
+            "id": "OBS_0",
+            "kind": "observation"
+          },
+          {
+            "id": "OBS_1",
+            "kind": "observation"
+          },
+          {
+            "id": "OBS_2",
+            "kind": "observation"
+          },
+          {
+            "id": "OBS_3",
+            "kind": "observation"
+          },
+          {
+            "id": "OBS_4",
+            "kind": "observation"
+          },
+          {
+            "id": "OBS_6",
+            "kind": "observation"
+          },
+          {
+            "id": "OBS_8",
+            "kind": "observation"
+          },
+          {
+            "id": "UNKNOWN_OBS",
+            "kind": "fallback"
+          },
+          {
+            "id": "ACT_0",
+            "kind": "action"
+          },
+          {
+            "id": "ACT_1",
+            "kind": "action"
+          },
+          {
+            "id": "ACT_2",
+            "kind": "action"
+          },
+          {
+            "id": "ACT_3",
+            "kind": "action"
+          }
+        ]
+      },
+      "graph_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260518_192512_737/agent_graphs/2026-05-18T19-25-12-740+04-00_non_llama_1_graph.json",
+      "id": "2026-05-18T19:25:12.740+04:00",
+      "kind": "internal"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 0,
+        "source_object": "OBS_0"
+      },
+      "id": "2026-05-18T19:25:12.740+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_0 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 1,
+        "source_object": "OBS_1"
+      },
+      "id": "2026-05-18T19:25:12.741+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_1 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.742+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.743+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 0,
+        "source_object": "OBS_0"
+      },
+      "id": "2026-05-18T19:25:12.744+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_0 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 1,
+        "source_object": "OBS_1"
+      },
+      "id": "2026-05-18T19:25:12.745+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_1 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.747+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 3,
+        "source_object": "OBS_3"
+      },
+      "id": "2026-05-18T19:25:12.748+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_3 -> ACT_0\"],\"action\":0}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.750+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.752+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_3\"],\"action\":3}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.755+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.756+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 10,
+        "source_object": "UNKNOWN_OBS"
+      },
+      "id": "2026-05-18T19:25:12.758+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 UNKNOWN_OBS -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 14,
+        "source_object": "UNKNOWN_OBS"
+      },
+      "id": "2026-05-18T19:25:12.759+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 UNKNOWN_OBS -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 0,
+        "source_object": "OBS_0"
+      },
+      "id": "2026-05-18T19:25:12.761+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_0 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 1,
+        "source_object": "OBS_1"
+      },
+      "id": "2026-05-18T19:25:12.763+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_1 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.765+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.767+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_3\"],\"action\":3}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.768+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.771+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 10,
+        "source_object": "UNKNOWN_OBS"
+      },
+      "id": "2026-05-18T19:25:12.774+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 UNKNOWN_OBS -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 0,
+        "source_object": "OBS_0"
+      },
+      "id": "2026-05-18T19:25:12.776+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_0 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 4,
+        "source_object": "OBS_4"
+      },
+      "id": "2026-05-18T19:25:12.778+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_4 -> ACT_3\"],\"action\":3}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 0,
+        "source_object": "OBS_0"
+      },
+      "id": "2026-05-18T19:25:12.780+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_0 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 1,
+        "source_object": "OBS_1"
+      },
+      "id": "2026-05-18T19:25:12.782+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_1 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.785+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 3,
+        "source_object": "OBS_3"
+      },
+      "id": "2026-05-18T19:25:12.787+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_3 -> ACT_0\"],\"action\":0}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.790+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.792+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 10,
+        "source_object": "UNKNOWN_OBS"
+      },
+      "id": "2026-05-18T19:25:12.795+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 UNKNOWN_OBS -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 0,
+        "source_object": "OBS_0"
+      },
+      "id": "2026-05-18T19:25:12.797+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_0 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 1,
+        "source_object": "OBS_1"
+      },
+      "id": "2026-05-18T19:25:12.800+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_1 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.802+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 3,
+        "source_object": "OBS_3"
+      },
+      "id": "2026-05-18T19:25:12.805+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_3 -> ACT_0\"],\"action\":0}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.808+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_2\"],\"action\":2}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 3,
+        "source_object": "OBS_3"
+      },
+      "id": "2026-05-18T19:25:12.811+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_3 -> ACT_0\"],\"action\":0}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.813+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.816+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_3\"],\"action\":3}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 2,
+        "source_object": "OBS_2"
+      },
+      "id": "2026-05-18T19:25:12.819+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_2 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 6,
+        "source_object": "OBS_6"
+      },
+      "id": "2026-05-18T19:25:12.822+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 OBS_6 -> ACT_1\"],\"action\":1}"
+    },
+    {
+      "agent": "non_llama_1",
+      "context": {
+        "note": "No Ollama call; action sampled from manual weighted object graph.",
+        "obs": 10,
+        "source_object": "UNKNOWN_OBS"
+      },
+      "id": "2026-05-18T19:25:12.825+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"NON_LLAMA_1 UNKNOWN_OBS -> ACT_2\"],\"action\":2}"
+    }
+  ]
+}

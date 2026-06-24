@@ -1,0 +1,80 @@
+{
+  "created_at": "2026-04-28T19:35:24",
+  "comments": "Run_4 clean 60-event smoke. Cycle-taught prompt weakened old 2/0 loop but produced new DOWN/terminal loop; no reward.",
+  "target_run": "Runers/Run_4",
+  "latest_run_dir": "Runers/Run_4/runs/20260428_193039",
+  "string_seq_path": "Runers/Run_4/runs/20260428_193039/string_seq.json",
+  "metrics": {
+    "json_file_count": 15,
+    "json_total_bytes": 59394,
+    "string_seq_events": 60,
+    "total_reward": 0.0,
+    "positive_reward_count": 0,
+    "done_count": 17,
+    "execution_time_sec": 258.466639,
+    "mean_step_wall_sec": 4.380790491525423,
+    "episode_count": 17,
+    "episode_lengths": [
+      13,
+      2,
+      2,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "action_counts": {
+      "0": 8,
+      "2": 13,
+      "1": 37,
+      "3": 2
+    },
+    "top_observations": [
+      [
+        "1",
+        15
+      ],
+      [
+        "4",
+        10
+      ],
+      [
+        "8",
+        10
+      ],
+      [
+        "12",
+        10
+      ],
+      [
+        "0",
+        8
+      ]
+    ],
+    "top_stuck_transitions": [
+      {
+        "obs": "1",
+        "action": "3",
+        "count": 2
+      }
+    ]
+  },
+  "evidence": [
+    "No positive reward was found.",
+    "Strongest stuck loop: obs 1 + action 3 repeated 2 times without changing obs.",
+    "Mean wall time per env action was 4.38s."
+  ],
+  "opinion": "Run failed because the LLM did not build a reliable transition map. It repeated actions after evidence showed those actions kept the same observation.",
+  "next_run_hypothesis": "Make the next runner ask/force the model to maintain compact rules like (obs, action) -> next_obs/reward/done and forbid repeating no-move actions.",
+  "sample_fragments": {}
+}

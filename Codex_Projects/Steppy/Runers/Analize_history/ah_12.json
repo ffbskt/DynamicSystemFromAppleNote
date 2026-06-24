@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-04-28T22:43:50",
+  "comments": "Run_6 250-cap natural-analysis/action-table attempt stopped at 15 events. It locked into action 0 at obs 4 despite prompt rule to reject repeated same-action same-obs.",
+  "target_run": "Runers/Run_6",
+  "latest_run_dir": "Runers/Run_6/runs/20260428_223844",
+  "string_seq_path": "Runers/Run_6/runs/20260428_223844/string_seq.json",
+  "metrics": {
+    "json_file_count": 13,
+    "json_total_bytes": 89688,
+    "string_seq_events": 15,
+    "total_reward": 0.0,
+    "positive_reward_count": 0,
+    "done_count": 1,
+    "execution_time_sec": 250.62106999999997,
+    "mean_step_wall_sec": 17.901505,
+    "episode_count": 2,
+    "episode_lengths": [
+      5,
+      10
+    ],
+    "action_counts": {
+      "0": 10,
+      "1": 3,
+      "2": 1,
+      "3": 1
+    },
+    "top_observations": [
+      [
+        "4",
+        11
+      ],
+      [
+        "0",
+        1
+      ],
+      [
+        "8",
+        1
+      ],
+      [
+        "9",
+        1
+      ],
+      [
+        "5",
+        1
+      ]
+    ],
+    "top_stuck_transitions": [
+      {
+        "obs": "4",
+        "action": "0",
+        "count": 9
+      }
+    ]
+  },
+  "evidence": [
+    "No positive reward was found.",
+    "Strongest stuck loop: obs 4 + action 0 repeated 9 times without changing obs.",
+    "Mean wall time per env action was 17.90s."
+  ],
+  "opinion": "Run failed because the LLM did not build a reliable transition map. It repeated actions after evidence showed those actions kept the same observation.",
+  "next_run_hypothesis": "Make the next runner ask/force the model to maintain compact rules like (obs, action) -> next_obs/reward/done and forbid repeating no-move actions.",
+  "sample_fragments": {}
+}

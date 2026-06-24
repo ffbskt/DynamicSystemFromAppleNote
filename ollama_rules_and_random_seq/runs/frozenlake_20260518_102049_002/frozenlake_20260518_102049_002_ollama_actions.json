@@ -1,0 +1,229 @@
+{
+  "actions": [
+    {
+      "agent": "graph_random_generator",
+      "attempt": 1,
+      "attempt_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260518_102049_002/agent_graphs/2026-05-18T10-21-03-618+04-00_g1_s0_attempt1.json",
+      "duplicate": false,
+      "error": null,
+      "graph": {
+        "nodes": [
+          {
+            "children": [
+              {
+                "id": 1,
+                "weight": 1.0
+              },
+              {
+                "id": 2,
+                "weight": 1.0
+              },
+              {
+                "id": 3,
+                "weight": 1.0
+              }
+            ],
+            "id": 0
+          },
+          {
+            "children": [
+              {
+                "id": 0,
+                "weight": 1.0
+              },
+              {
+                "id": 1,
+                "weight": 1.0
+              },
+              {
+                "id": 2,
+                "weight": 1.0
+              },
+              {
+                "id": 3,
+                "weight": 1.0
+              }
+            ],
+            "id": 1
+          },
+          {
+            "children": [
+              {
+                "id": 0,
+                "weight": 1.0
+              },
+              {
+                "id": 1,
+                "weight": 1.0
+              },
+              {
+                "id": 2,
+                "weight": 1.0
+              },
+              {
+                "id": 3,
+                "weight": 1.0
+              }
+            ],
+            "id": 2
+          },
+          {
+            "children": [
+              {
+                "id": 0,
+                "weight": 1.0
+              },
+              {
+                "id": 1,
+                "weight": 1.0
+              },
+              {
+                "id": 2,
+                "weight": 1.0
+              },
+              {
+                "id": 3,
+                "weight": 1.0
+              }
+            ],
+            "id": 3
+          }
+        ]
+      },
+      "id": "2026-05-18T10:21:03.618+04:00",
+      "kind": "internal",
+      "ollama_answer": "{\"nodes\":[{\"id\":0,\"children\":[{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]},{\"id\":1,\"children\":[{\"id\":0,\"weight\":1.0},{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]},{\"id\":2,\"children\":[{\"id\":0,\"weight\":1.0},{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]},{\"id\":3,\"children\":[{\"id\":0,\"weight\":1.0},{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]}]}",
+      "prompt": [
+        {
+          "content": "Build one weighted action graph for FrozenLake exploration. There are only action nodes 0,1,2,3. Return JSON only: {\"nodes\":[{\"id\":0,\"children\":[{\"id\":0,\"weight\":1.0}]}]}. Include exactly nodes 0,1,2,3. Each node must have children with positive weights.",
+          "role": "system"
+        },
+        {
+          "content": "{\"allowed_node_ids\":[0,1,2,3],\"known_note\":\"At this stage nodes are actions only; later nodes may be richer objects.\",\"last_events\":[],\"sequence_length\":10,\"task\":\"Create a small weighted transition graph over action nodes.\"}",
+          "role": "user"
+        }
+      ],
+      "valid": true
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 0,
+        "queue_remaining": 9,
+        "step": 0
+      },
+      "graph_random_queue_remaining": 9,
+      "id": "2026-05-18T10:21:03.619+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=0 queue_remaining=9\"],\"action\":0}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 0,
+        "queue_remaining": 8,
+        "step": 1
+      },
+      "graph_random_queue_remaining": 8,
+      "id": "2026-05-18T10:21:03.622+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=2 queue_remaining=8\"],\"action\":2}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 1,
+        "queue_remaining": 7,
+        "step": 2
+      },
+      "graph_random_queue_remaining": 7,
+      "id": "2026-05-18T10:21:03.624+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=2 queue_remaining=7\"],\"action\":2}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 2,
+        "queue_remaining": 6,
+        "step": 3
+      },
+      "graph_random_queue_remaining": 6,
+      "id": "2026-05-18T10:21:03.626+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=0 queue_remaining=6\"],\"action\":0}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 1,
+        "queue_remaining": 5,
+        "step": 4
+      },
+      "graph_random_queue_remaining": 5,
+      "id": "2026-05-18T10:21:03.628+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=1 queue_remaining=5\"],\"action\":1}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 0,
+        "queue_remaining": 4,
+        "step": 0
+      },
+      "graph_random_queue_remaining": 4,
+      "id": "2026-05-18T10:21:03.630+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=0 queue_remaining=4\"],\"action\":0}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 0,
+        "queue_remaining": 3,
+        "step": 1
+      },
+      "graph_random_queue_remaining": 3,
+      "id": "2026-05-18T10:21:03.632+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=1 queue_remaining=3\"],\"action\":1}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 4,
+        "queue_remaining": 2,
+        "step": 2
+      },
+      "graph_random_queue_remaining": 2,
+      "id": "2026-05-18T10:21:03.634+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=0 queue_remaining=2\"],\"action\":0}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 4,
+        "queue_remaining": 1,
+        "step": 3
+      },
+      "graph_random_queue_remaining": 1,
+      "id": "2026-05-18T10:21:03.636+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=1 queue_remaining=1\"],\"action\":1}"
+    },
+    {
+      "agent": "graph_random",
+      "context": {
+        "note": "No Ollama call here; action is from queued Python weighted graph walk.",
+        "obs": 8,
+        "queue_remaining": 0,
+        "step": 4
+      },
+      "graph_random_queue_remaining": 0,
+      "id": "2026-05-18T10:21:03.638+04:00",
+      "ollama_answer": "{\"reasons_of_action\":[\"GRAPH_RANDOM action=1 queue_remaining=0\"],\"action\":1}"
+    }
+  ]
+}

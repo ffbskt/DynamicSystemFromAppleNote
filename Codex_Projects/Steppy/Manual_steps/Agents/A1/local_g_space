@@ -1,0 +1,48 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "pattern",
+      "label": "obs=0, action=0, reward=0.0, done=False",
+      "obs": "0",
+      "action": "0",
+      "reward": "0.0",
+      "done": "False",
+      "count": 261,
+      "id": "pattern_0"
+    },
+    {
+      "type": "pattern",
+      "label": "obs=0, action=0, reward=0, done=False",
+      "obs": "0",
+      "action": "0",
+      "reward": "0",
+      "done": "False",
+      "count": 24,
+      "id": "pattern_1"
+    },
+    {
+      "type": "pattern",
+      "label": "obs=0, action=1, reward=0.0, done=False",
+      "obs": "0",
+      "action": "1",
+      "reward": "0.0",
+      "done": "False",
+      "count": 2,
+      "id": "pattern_2"
+    },
+    {
+      "type": "pattern",
+      "label": "obs=4, action=2, reward=0.0, done=True",
+      "obs": "4",
+      "action": "2",
+      "reward": "0.0",
+      "done": "True",
+      "count": 2,
+      "id": "pattern_3"
+    }
+  ],
+  "links": []
+}

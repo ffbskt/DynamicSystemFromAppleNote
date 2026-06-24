@@ -1,0 +1,150 @@
+[
+  {
+    "model": "gemma3:4b",
+    "modality": "text",
+    "name": "simple_explanation",
+    "prompt": "Explain what a transformer model is in 3 short sentences.",
+    "image": null,
+    "response": "A transformer model is a type of neural network architecture primarily used for natural language processing. It relies on a mechanism called \"attention\" to weigh the importance of different parts of the input sequence, allowing it to understand context effectively. This unique approach has revolutionized fields like translation, text generation, and question answering by capturing long-range dependencies in data.",
+    "expected_contains": [],
+    "passed": null,
+    "latency_sec": 6.568,
+    "eval_count": 70,
+    "eval_duration_ns": 3524054131,
+    "prompt_eval_count": 21,
+    "prompt_eval_duration_ns": 157980750
+  },
+  {
+    "model": "gemma3:4b",
+    "modality": "text",
+    "name": "basic_math",
+    "prompt": "What is 17 + 25? Reply with only the number.",
+    "image": null,
+    "response": "42\n",
+    "expected_contains": [
+      "42"
+    ],
+    "passed": true,
+    "latency_sec": 0.598,
+    "eval_count": 4,
+    "eval_duration_ns": 158328958,
+    "prompt_eval_count": 25,
+    "prompt_eval_duration_ns": 144460584
+  },
+  {
+    "model": "gemma3:4b",
+    "modality": "text",
+    "name": "python_function",
+    "prompt": "if 12 + 11 = 23 and after 1 go 2 then 3, could you make a logic chain how much 12 + 12",
+    "image": null,
+    "response": "Okay, let's break down this logic chain. It seems like the pattern isn't a simple addition.\n\n*   **12 + 11 = 23** - This establishes the first pair.\n\n*   **After 1 go 2 then 3** - This refers to the digits of the numbers.\n\n    *   12 + 11 = 23 (As given)\n    *   The \"go\" of 1 from the first number, 12, becomes the next number, 2.\n    *   Then, the \"go\" of 2 from the second number, 11, becomes the next number, 3.\n\nTherefore, applying this logic:\n\n*   **12 + 12** \n    *   The \"go\" of 1 from the first 12 becomes 2\n    *   The \"go\" of 2 from the second 12 becomes 3.\n\nThus, **12 + 12 = 23**\n\nLet me know if you'd like to try another puzzle!",
+    "expected_contains": [
+      "def",
+      "factorial"
+    ],
+    "passed": false,
+    "latency_sec": 12.661,
+    "eval_count": 235,
+    "eval_duration_ns": 12050849000,
+    "prompt_eval_count": 47,
+    "prompt_eval_duration_ns": 262043209
+  },
+  {
+    "model": "gemma3:4b",
+    "modality": "text",
+    "name": "reasoning_format",
+    "prompt": "count and explain the answer to 456 + 44 + 2",
+    "image": null,
+    "response": "Okay, let's break down the addition problem 456 + 44 + 2 step-by-step:\n\n**1. Adding the first two numbers:**\n\n*   456 + 44 = 500\n\n**2. Adding the result to the last number:**\n\n*   500 + 2 = 502\n\n**Therefore, 456 + 44 + 2 = 502**\n\n**Explanation:**\n\nWe are using the properties of addition to combine these numbers. Here's how it works:\n\n*   **Commutative Property:** The order in which we add numbers doesn't change the answer.  (456 + 44) is the same as (44 + 456).\n*   **Associative Property:**  When adding multiple numbers, we can group them in any way we like and the answer will be the same.\n\n**In this case, we can add 456 and 44 first, then add the result to 2, or we could add 44 and 2 first, then add the result to 456.  The final answer will always be the same.**\n\nDo you want to try another addition problem, or would you like me to explain the properties of addition in more detail?",
+    "expected_contains": [],
+    "passed": null,
+    "latency_sec": 15.156,
+    "eval_count": 285,
+    "eval_duration_ns": 14611555084,
+    "prompt_eval_count": 26,
+    "prompt_eval_duration_ns": 147314833
+  },
+  {
+    "model": "phi4-mini",
+    "modality": "text",
+    "name": "simple_explanation",
+    "prompt": "Explain what a transformer model is in 3 short sentences.",
+    "image": null,
+    "response": "A transformer model, introduced by Vaswani et al., revolutionized natural language processing through its ability to handle sequences of data without relying on recurrent neural networks (RNNs). It leverages self-attention mechanisms that allow the model to weigh different parts of input differently and focus more effectively over longer distances in text. Transformer models have become foundational for many state-of-the-art systems, including BERT, GPT-3, and T5.\n\n",
+    "expected_contains": [],
+    "passed": null,
+    "latency_sec": 7.68,
+    "eval_count": 89,
+    "eval_duration_ns": 4528073375,
+    "prompt_eval_count": 15,
+    "prompt_eval_duration_ns": 180170875
+  },
+  {
+    "model": "phi4-mini",
+    "modality": "text",
+    "name": "basic_math",
+    "prompt": "What is 17 + 25? Reply with only the number.",
+    "image": null,
+    "response": "42",
+    "expected_contains": [
+      "42"
+    ],
+    "passed": true,
+    "latency_sec": 0.376,
+    "eval_count": 2,
+    "eval_duration_ns": 48214041,
+    "prompt_eval_count": 17,
+    "prompt_eval_duration_ns": 168374291
+  },
+  {
+    "model": "phi4-mini",
+    "modality": "text",
+    "name": "python_function",
+    "prompt": "if 12 + 11 = 23 and after 1 go 2 then 3, could you make a logic chain how much 12 + 12",
+    "image": null,
+    "response": "Certainly! Let's break it down step by step following the pattern you've given.\n\nThe original equation is:\n\\[ 12 + 11 = 23 \\]\n\nIn this context: \n- First digit (from left): 1\n- Second number added to first one (+ sign) produces a sum that results in two digits.\n- Sum yields '2' and then proceed with the next sequence as per your rules.\n\nUsing similar logic for \\(12 + 12\\):\n\\[ 12 + 12 = 24 \\]\n\nFollowing this pattern:\n1. First digit: **1** (from original equation)\n2. Second number added to first one (+ sign): \n   - Original numbers were both '12'.\n3. Sum result is a two-digit total which should lead us next.\n\nThe sum of \\(12 + 12\\) yields \\[24.\\]\n\nUsing the pattern described:\n- First digit: **1** (first sequence)\n- Next, we have to move as per given instructions.\n   - The second number involved adds up in similar fashion leading into further logic chain continuing from '2'.\n   \nHence,\n\\[ 12 + 12 = 24 \\rightarrow Following next steps will be:\n\nFirst Digit(1) \n+ Sum (produced result)\nNext sequence follows \n\n- Second digit: **4**\n\nSo the final answer would still align logically to following:\n**End Sequence:** \\(1, 2, and then continuing through 3... leading as per instructions)\n\nAnswering directly by logical chain continuation,\n\\[ \\boxed{24}",
+    "expected_contains": [
+      "def",
+      "factorial"
+    ],
+    "passed": false,
+    "latency_sec": 16.866,
+    "eval_count": 315,
+    "eval_duration_ns": 16256791615,
+    "prompt_eval_count": 36,
+    "prompt_eval_duration_ns": 261001625
+  },
+  {
+    "model": "phi4-mini",
+    "modality": "text",
+    "name": "reasoning_format",
+    "prompt": "count and explain the answer to 456 + 44 + 2",
+    "image": null,
+    "response": "The sum of \\( 456 \\), \\( 44 \\), and \\( 2 \\) can be calculated as follows:\n\nFirst, add \\( 456 \\) and \\( 44 \\):\n\n\\[\n456 + 44 = 500\n\\]\n\nNext, add the result to \\( 2 \\):\n\n\\[\n500 + 2 = 502\n\\]\n\nSo,\n\n\\[\n456 + 44 + 2 = 502\n\\]",
+    "expected_contains": [],
+    "passed": null,
+    "latency_sec": 5.023,
+    "eval_count": 92,
+    "eval_duration_ns": 4620434247,
+    "prompt_eval_count": 17,
+    "prompt_eval_duration_ns": 169794209
+  },
+  {
+    "model": "gemma3:4b",
+    "modality": "vision",
+    "name": "color_blocks",
+    "prompt": "Describe this image in one sentence. Mention the main colors and where they appear.",
+    "image": "assets/vision_test.png",
+    "response": "Here\u2019s a description of the image in one sentence:\n\nThe image is a split-screen design, with one half filled with a vibrant red color and the other half with a calming blue color.",
+    "expected_contains": [
+      "red",
+      "blue"
+    ],
+    "passed": true,
+    "latency_sec": 10.952,
+    "eval_count": 42,
+    "eval_duration_ns": 2140343377,
+    "prompt_eval_count": 285,
+    "prompt_eval_duration_ns": 1150063833
+  }
+]

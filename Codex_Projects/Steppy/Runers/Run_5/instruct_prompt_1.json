@@ -1,0 +1,81 @@
+{
+  "schema_version": 5,
+  "objective": "Control the environment and get reward as fast as possible.",
+  "action_space": {
+    "0": "LEFT",
+    "1": "DOWN",
+    "2": "RIGHT",
+    "3": "UP"
+  },
+  "instruction": "You are controlling FrozenLake. Analyze the recent sequence before choosing. First extract the action sequence, observation sequence, and combined action:observation sequence. Then find repeated action cycles, observation cycles, and combined cycles. Compare exploration vs exploitation. If no positive reward was found, prefer exploration: find a new observation, avoid zero-reward cycles, and avoid actions that recently ended done=true with reward 0. Choose one next action after this analysis. Return JSON only.",
+  "response_contract": {
+    "format": "json",
+    "required": {
+      "analysis": "object with sequences, cycles, exploration_vs_exploitation, next_goal, rejected_actions",
+      "action": "integer action from action_space"
+    },
+    "optional": {
+      "temporary_memory": "object with compact memory/rules to append or rewrite",
+      "temporary_update_mode": "append or rewrite; default append"
+    },
+    "example": {
+      "analysis": {
+        "action_sequence": "2 0 2 0",
+        "observation_sequence": "1 0 1 0",
+        "combined_sequence": "2:1 0:0 2:1 0:0",
+        "cycles": {
+          "action_cycles": [
+            {
+              "pattern": "2 0",
+              "repeat_count": 2,
+              "reward_zero": true,
+              "leads_done_zero": false
+            }
+          ],
+          "observation_cycles": [
+            {
+              "pattern": "1 0",
+              "repeat_count": 2,
+              "reward_zero": true,
+              "leads_done_zero": false
+            }
+          ],
+          "combined_cycles": [
+            {
+              "pattern": "2:1 0:0",
+              "repeat_count": 2,
+              "reward_zero": true,
+              "leads_done_zero": false
+            }
+          ]
+        },
+        "exploration_vs_exploitation": "No positive reward found, so exploration is better than repeating this zero-reward cycle.",
+        "next_goal": "Escape the 2 0 cycle and find a new observation.",
+        "rejected_actions": [
+          {
+            "action": 2,
+            "reason": "Would continue the visible zero-reward cycle."
+          }
+        ]
+      },
+      "action": 1,
+      "temporary_memory": {
+        "avoid_cycles": [
+          "Avoid action pattern 2 0 when observations alternate 1 0 with reward 0."
+        ],
+        "terminal_zero_paths": [],
+        "next_exploration_goal": "Find new observation from current obs."
+      }
+    }
+  },
+  "Temporary_instructions": {
+    "experiment_lesson": "Analyze sequence first, then choose action. Gemma detects cycles better with natural sequence-analysis wording.",
+    "policy_rules": [
+      "Extract action, observation, and action:observation sequences before acting.",
+      "If no positive reward exists, prefer exploration over exploitation.",
+      "Avoid repeating visible zero-reward cycles.",
+      "Avoid repeating actions that recently led to done=true with reward 0 in similar context.",
+      "Choose a next goal: new observation, escape cycle, avoid terminal path, or test an untried action."
+    ]
+  }
+}

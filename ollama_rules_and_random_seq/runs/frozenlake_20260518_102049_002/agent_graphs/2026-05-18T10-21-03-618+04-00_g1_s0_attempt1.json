@@ -1,0 +1,91 @@
+{
+  "attempt": 1,
+  "duplicate": false,
+  "error": null,
+  "graph": {
+    "nodes": [
+      {
+        "children": [
+          {
+            "id": 1,
+            "weight": 1.0
+          },
+          {
+            "id": 2,
+            "weight": 1.0
+          },
+          {
+            "id": 3,
+            "weight": 1.0
+          }
+        ],
+        "id": 0
+      },
+      {
+        "children": [
+          {
+            "id": 0,
+            "weight": 1.0
+          },
+          {
+            "id": 1,
+            "weight": 1.0
+          },
+          {
+            "id": 2,
+            "weight": 1.0
+          },
+          {
+            "id": 3,
+            "weight": 1.0
+          }
+        ],
+        "id": 1
+      },
+      {
+        "children": [
+          {
+            "id": 0,
+            "weight": 1.0
+          },
+          {
+            "id": 1,
+            "weight": 1.0
+          },
+          {
+            "id": 2,
+            "weight": 1.0
+          },
+          {
+            "id": 3,
+            "weight": 1.0
+          }
+        ],
+        "id": 2
+      },
+      {
+        "children": [
+          {
+            "id": 0,
+            "weight": 1.0
+          },
+          {
+            "id": 1,
+            "weight": 1.0
+          },
+          {
+            "id": 2,
+            "weight": 1.0
+          },
+          {
+            "id": 3,
+            "weight": 1.0
+          }
+        ],
+        "id": 3
+      }
+    ]
+  },
+  "raw": "{\"nodes\":[{\"id\":0,\"children\":[{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]},{\"id\":1,\"children\":[{\"id\":0,\"weight\":1.0},{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]},{\"id\":2,\"children\":[{\"id\":0,\"weight\":1.0},{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]},{\"id\":3,\"children\":[{\"id\":0,\"weight\":1.0},{\"id\":1,\"weight\":1.0},{\"id\":2,\"weight\":1.0},{\"id\":3,\"weight\":1.0}]}]}",
+  "valid": true
+}

@@ -1,0 +1,11 @@
+{
+  "edge_count": 235,
+  "node_count": 66,
+  "omitted_nodes": [],
+  "pictures": {
+    "action_function_radius2_memory": "/Users/mushroom/Documents/Codex/Projects/Graphy/run/plots/action_function_radius2_memory.png",
+    "done_function_radius2_memory": "/Users/mushroom/Documents/Codex/Projects/Graphy/run/plots/done_function_radius2_memory.png",
+    "env_function_radius2_memory": "/Users/mushroom/Documents/Codex/Projects/Graphy/run/plots/env_function_radius2_memory.png",
+    "transformation_process_graph": "/Users/mushroom/Documents/Codex/Projects/Graphy/run/plots/transformation_process_graph.png"
+  }
+}

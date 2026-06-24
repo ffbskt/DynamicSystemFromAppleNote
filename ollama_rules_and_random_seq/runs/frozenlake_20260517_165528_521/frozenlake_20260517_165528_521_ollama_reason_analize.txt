@@ -1,0 +1,18 @@
+step=0 obs=0 action=1 score=-0.495 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=19
+step=1 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=18
+step=0 obs=0 action=1 score=-0.495 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=1 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=19
+step=0 obs=0 action=1 score=-0.495 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=20
+step=1 obs=4 action=3 score=-0.445 best_action=0 best_score=MAX
+RANDOM_TAIL action=3 queue_remaining=19
+step=2 obs=0 action=0 score=-0.445 best_action=2 best_score=MAX
+RANDOM_TAIL action=0 queue_remaining=18
+step=3 obs=0 action=1 score=-0.495 best_action=2 best_score=MAX
+RANDOM_TAIL action=1 queue_remaining=17
+step=4 obs=4 action=2 score=-10.000 best_action=0 best_score=MAX
+RANDOM_TAIL action=2 queue_remaining=16

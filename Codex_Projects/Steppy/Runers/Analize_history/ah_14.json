@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-04-29T10:52:14",
+  "comments": "Run_7 two-call analyst/action-model attempt. First restart avoided action 0 lock, but second attempt locked into action 2 at obs 3; stopped early instead of burning 250 cap.",
+  "target_run": "Runers/Run_7",
+  "latest_run_dir": "Runers/Run_7/runs/20260429_104637",
+  "string_seq_path": "Runers/Run_7/runs/20260429_104637/string_seq.json",
+  "metrics": {
+    "json_file_count": 7,
+    "json_total_bytes": 61868,
+    "string_seq_events": 8,
+    "total_reward": 0.0,
+    "positive_reward_count": 0,
+    "done_count": 0,
+    "execution_time_sec": 284.80238699999995,
+    "mean_step_wall_sec": 40.68605528571428,
+    "episode_count": 1,
+    "episode_lengths": [
+      8
+    ],
+    "action_counts": {
+      "3": 1,
+      "2": 7
+    },
+    "top_observations": [
+      [
+        "3",
+        5
+      ],
+      [
+        "0",
+        1
+      ],
+      [
+        "1",
+        1
+      ],
+      [
+        "2",
+        1
+      ]
+    ],
+    "top_stuck_transitions": [
+      {
+        "obs": "3",
+        "action": "2",
+        "count": 4
+      }
+    ]
+  },
+  "evidence": [
+    "No positive reward was found.",
+    "Strongest stuck loop: obs 3 + action 2 repeated 4 times without changing obs.",
+    "Mean wall time per env action was 40.69s."
+  ],
+  "opinion": "Run failed because the LLM did not build a reliable transition map. It repeated actions after evidence showed those actions kept the same observation.",
+  "next_run_hypothesis": "Make the next runner ask/force the model to maintain compact rules like (obs, action) -> next_obs/reward/done and forbid repeating no-move actions.",
+  "sample_fragments": {}
+}

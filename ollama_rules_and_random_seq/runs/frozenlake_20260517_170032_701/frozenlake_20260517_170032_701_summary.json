@@ -1,0 +1,837 @@
+{
+  "actions_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260517_170032_701/frozenlake_20260517_170032_701_ollama_actions.json",
+  "agent": "random-tail",
+  "checkpoint_path": null,
+  "final_energy": 721,
+  "games": [
+    {
+      "actions": [
+        1,
+        2
+      ],
+      "energy": 800,
+      "game": 1,
+      "important_memory_fragments_len": [
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        5
+      ],
+      "raw_text": "game=1 actions=[1, 2] observations=[4, 5] important_memory_fragments_len=[0, 0] reasons_of_action_len=[1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 2
+    },
+    {
+      "actions": [
+        1,
+        2
+      ],
+      "energy": 798,
+      "game": 2,
+      "important_memory_fragments_len": [
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        5
+      ],
+      "raw_text": "game=2 actions=[1, 2] observations=[4, 5] important_memory_fragments_len=[0, 0] reasons_of_action_len=[1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 2
+    },
+    {
+      "actions": [
+        1,
+        3,
+        0,
+        1,
+        2
+      ],
+      "energy": 797,
+      "game": 3,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        0,
+        4,
+        5
+      ],
+      "raw_text": "game=3 actions=[1, 3, 0, 1, 2] observations=[4, 0, 0, 4, 5] important_memory_fragments_len=[0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 5
+    },
+    {
+      "actions": [
+        1,
+        3,
+        0,
+        1,
+        2
+      ],
+      "energy": 792,
+      "game": 4,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        0,
+        4,
+        5
+      ],
+      "raw_text": "game=4 actions=[1, 3, 0, 1, 2] observations=[4, 0, 0, 4, 5] important_memory_fragments_len=[0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 5
+    },
+    {
+      "actions": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "energy": 788,
+      "game": 5,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        4,
+        5
+      ],
+      "raw_text": "game=5 actions=[1, 3, 1, 2] observations=[4, 0, 4, 5] important_memory_fragments_len=[0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 4
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "energy": 786,
+      "game": 6,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        1,
+        0,
+        4,
+        5
+      ],
+      "raw_text": "game=6 actions=[1, 3, 2, 3, 0, 1, 2] observations=[4, 0, 1, 1, 0, 4, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 7
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "energy": 779,
+      "game": 7,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        1,
+        0,
+        4,
+        5
+      ],
+      "raw_text": "game=7 actions=[1, 3, 2, 3, 0, 1, 2] observations=[4, 0, 1, 1, 0, 4, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 7
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        0,
+        1,
+        2
+      ],
+      "energy": 773,
+      "game": 8,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        0,
+        4,
+        5
+      ],
+      "raw_text": "game=8 actions=[1, 3, 2, 0, 1, 2] observations=[4, 0, 1, 0, 4, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 6
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "energy": 769,
+      "game": 9,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        5
+      ],
+      "raw_text": "game=9 actions=[1, 3, 2, 1] observations=[4, 0, 1, 5] important_memory_fragments_len=[0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 4
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        3,
+        0,
+        1
+      ],
+      "energy": 767,
+      "game": 10,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        2,
+        1,
+        5
+      ],
+      "raw_text": "game=10 actions=[1, 3, 2, 2, 3, 0, 1] observations=[4, 0, 1, 2, 2, 1, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 7
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        3,
+        0,
+        1
+      ],
+      "energy": 760,
+      "game": 11,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        2,
+        1,
+        5
+      ],
+      "raw_text": "game=11 actions=[1, 3, 2, 2, 3, 0, 1] observations=[4, 0, 1, 2, 2, 1, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 7
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        0,
+        1
+      ],
+      "energy": 754,
+      "game": 12,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        1,
+        5
+      ],
+      "raw_text": "game=12 actions=[1, 3, 2, 2, 0, 1] observations=[4, 0, 1, 2, 1, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 6
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        2
+      ],
+      "energy": 758,
+      "game": 13,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        7
+      ],
+      "raw_text": "game=13 actions=[1, 3, 2, 2, 1, 2] observations=[4, 0, 1, 2, 6, 7] important_memory_fragments_len=[0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 6
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        2
+      ],
+      "energy": 752,
+      "game": 14,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        7
+      ],
+      "raw_text": "game=14 actions=[1, 3, 2, 2, 1, 2] observations=[4, 0, 1, 2, 6, 7] important_memory_fragments_len=[0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 6
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        3,
+        0,
+        1
+      ],
+      "energy": 744,
+      "game": 15,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        2,
+        1,
+        5
+      ],
+      "raw_text": "game=15 actions=[1, 3, 2, 2, 1, 3, 0, 1] observations=[4, 0, 1, 2, 6, 2, 1, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 8
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        0
+      ],
+      "energy": 738,
+      "game": 16,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        5
+      ],
+      "raw_text": "game=16 actions=[1, 3, 2, 2, 1, 0] observations=[4, 0, 1, 2, 6, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 6
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "energy": 741,
+      "game": 17,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        10,
+        11
+      ],
+      "raw_text": "game=17 actions=[1, 3, 2, 2, 1, 1, 2] observations=[4, 0, 1, 2, 6, 10, 11] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 7
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "energy": 734,
+      "game": 18,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        10,
+        11
+      ],
+      "raw_text": "game=18 actions=[1, 3, 2, 2, 1, 1, 2] observations=[4, 0, 1, 2, 6, 10, 11] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 7
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        3,
+        0
+      ],
+      "energy": 726,
+      "game": 19,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        10,
+        6,
+        5
+      ],
+      "raw_text": "game=19 actions=[1, 3, 2, 2, 1, 1, 3, 0] observations=[4, 0, 1, 2, 6, 10, 6, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 8
+    },
+    {
+      "actions": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1
+      ],
+      "energy": 721,
+      "game": 20,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        4,
+        0,
+        1,
+        2,
+        6,
+        10,
+        9,
+        13,
+        14,
+        10,
+        9,
+        13,
+        14,
+        10,
+        9,
+        13,
+        14,
+        10,
+        9,
+        13
+      ],
+      "raw_text": "game=20 actions=[1, 3, 2, 2, 1, 1, 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 0, 1] observations=[4, 0, 1, 2, 6, 10, 9, 13, 14, 10, 9, 13, 14, 10, 9, 13, 14, 10, 9, 13] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 20
+    }
+  ],
+  "games_completed": 20,
+  "games_requested": 20,
+  "graph_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260517_170032_701/frozenlake_20260517_170032_701_transition_graph.json",
+  "memory_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260517_170032_701/frozenlake_20260517_170032_701_memory.json",
+  "model": "gemma4:e2b",
+  "moves_per_game": 20,
+  "reason_analysis_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260517_170032_701/frozenlake_20260517_170032_701_ollama_reason_analize.txt",
+  "total_reward": 0.0,
+  "url": "http://127.0.0.1:11434/api/chat"
+}

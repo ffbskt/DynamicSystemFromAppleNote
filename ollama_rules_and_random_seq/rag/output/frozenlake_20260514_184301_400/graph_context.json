@@ -1,0 +1,1554 @@
+{
+  "edges": [
+    {
+      "id": "e0",
+      "source": "n0",
+      "target": "n1",
+      "type": "has_game"
+    },
+    {
+      "id": "e1",
+      "source": "n1",
+      "target": "n2",
+      "type": "has_event"
+    },
+    {
+      "id": "e2",
+      "source": "n2",
+      "target": "n3",
+      "type": "observed"
+    },
+    {
+      "id": "e3",
+      "source": "n2",
+      "target": "n4",
+      "type": "chose_action"
+    },
+    {
+      "id": "e4",
+      "source": "n1",
+      "target": "n5",
+      "type": "has_event"
+    },
+    {
+      "id": "e5",
+      "source": "n2",
+      "target": "n5",
+      "type": "next_event"
+    },
+    {
+      "id": "e6",
+      "source": "n5",
+      "target": "n6",
+      "type": "observed"
+    },
+    {
+      "id": "e7",
+      "source": "n5",
+      "target": "n4",
+      "type": "chose_action"
+    },
+    {
+      "id": "e8",
+      "source": "n1",
+      "target": "n7",
+      "type": "has_event"
+    },
+    {
+      "id": "e9",
+      "source": "n5",
+      "target": "n7",
+      "type": "next_event"
+    },
+    {
+      "id": "e10",
+      "source": "n7",
+      "target": "n8",
+      "type": "validation_error"
+    },
+    {
+      "id": "e11",
+      "source": "n1",
+      "target": "n9",
+      "type": "has_event"
+    },
+    {
+      "id": "e12",
+      "source": "n7",
+      "target": "n9",
+      "type": "next_event"
+    },
+    {
+      "id": "e13",
+      "source": "n9",
+      "target": "n10",
+      "type": "observed"
+    },
+    {
+      "id": "e14",
+      "source": "n9",
+      "target": "n11",
+      "type": "chose_action"
+    },
+    {
+      "id": "e15",
+      "source": "n1",
+      "target": "n12",
+      "type": "has_event"
+    },
+    {
+      "id": "e16",
+      "source": "n9",
+      "target": "n12",
+      "type": "next_event"
+    },
+    {
+      "id": "e17",
+      "source": "n12",
+      "target": "n8",
+      "type": "validation_error"
+    },
+    {
+      "id": "e18",
+      "source": "n1",
+      "target": "n13",
+      "type": "has_event"
+    },
+    {
+      "id": "e19",
+      "source": "n12",
+      "target": "n13",
+      "type": "next_event"
+    },
+    {
+      "id": "e20",
+      "source": "n13",
+      "target": "n14",
+      "type": "observed"
+    },
+    {
+      "id": "e21",
+      "source": "n13",
+      "target": "n11",
+      "type": "chose_action"
+    },
+    {
+      "id": "e22",
+      "source": "n1",
+      "target": "n15",
+      "type": "has_event"
+    },
+    {
+      "id": "e23",
+      "source": "n13",
+      "target": "n15",
+      "type": "next_event"
+    },
+    {
+      "id": "e24",
+      "source": "n15",
+      "target": "n16",
+      "type": "observed"
+    },
+    {
+      "id": "e25",
+      "source": "n15",
+      "target": "n11",
+      "type": "chose_action"
+    },
+    {
+      "id": "e26",
+      "source": "n0",
+      "target": "n17",
+      "type": "has_game"
+    },
+    {
+      "id": "e27",
+      "source": "n17",
+      "target": "n18",
+      "type": "has_event"
+    },
+    {
+      "id": "e28",
+      "source": "n15",
+      "target": "n18",
+      "type": "next_event"
+    },
+    {
+      "id": "e29",
+      "source": "n18",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e30",
+      "source": "n18",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e31",
+      "source": "n17",
+      "target": "n21",
+      "type": "has_event"
+    },
+    {
+      "id": "e32",
+      "source": "n18",
+      "target": "n21",
+      "type": "next_event"
+    },
+    {
+      "id": "e33",
+      "source": "n21",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e34",
+      "source": "n21",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e35",
+      "source": "n17",
+      "target": "n22",
+      "type": "has_event"
+    },
+    {
+      "id": "e36",
+      "source": "n21",
+      "target": "n22",
+      "type": "next_event"
+    },
+    {
+      "id": "e37",
+      "source": "n22",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e38",
+      "source": "n22",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e39",
+      "source": "n17",
+      "target": "n23",
+      "type": "has_event"
+    },
+    {
+      "id": "e40",
+      "source": "n22",
+      "target": "n23",
+      "type": "next_event"
+    },
+    {
+      "id": "e41",
+      "source": "n23",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e42",
+      "source": "n23",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e43",
+      "source": "n17",
+      "target": "n24",
+      "type": "has_event"
+    },
+    {
+      "id": "e44",
+      "source": "n23",
+      "target": "n24",
+      "type": "next_event"
+    },
+    {
+      "id": "e45",
+      "source": "n24",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e46",
+      "source": "n24",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e47",
+      "source": "n17",
+      "target": "n25",
+      "type": "has_event"
+    },
+    {
+      "id": "e48",
+      "source": "n24",
+      "target": "n25",
+      "type": "next_event"
+    },
+    {
+      "id": "e49",
+      "source": "n25",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e50",
+      "source": "n25",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e51",
+      "source": "n17",
+      "target": "n26",
+      "type": "has_event"
+    },
+    {
+      "id": "e52",
+      "source": "n25",
+      "target": "n26",
+      "type": "next_event"
+    },
+    {
+      "id": "e53",
+      "source": "n26",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e54",
+      "source": "n26",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e55",
+      "source": "n17",
+      "target": "n27",
+      "type": "has_event"
+    },
+    {
+      "id": "e56",
+      "source": "n26",
+      "target": "n27",
+      "type": "next_event"
+    },
+    {
+      "id": "e57",
+      "source": "n27",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e58",
+      "source": "n27",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e59",
+      "source": "n17",
+      "target": "n28",
+      "type": "has_event"
+    },
+    {
+      "id": "e60",
+      "source": "n27",
+      "target": "n28",
+      "type": "next_event"
+    },
+    {
+      "id": "e61",
+      "source": "n28",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e62",
+      "source": "n28",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e63",
+      "source": "n17",
+      "target": "n29",
+      "type": "has_event"
+    },
+    {
+      "id": "e64",
+      "source": "n28",
+      "target": "n29",
+      "type": "next_event"
+    },
+    {
+      "id": "e65",
+      "source": "n29",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e66",
+      "source": "n29",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e67",
+      "source": "n17",
+      "target": "n30",
+      "type": "has_event"
+    },
+    {
+      "id": "e68",
+      "source": "n29",
+      "target": "n30",
+      "type": "next_event"
+    },
+    {
+      "id": "e69",
+      "source": "n30",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e70",
+      "source": "n30",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e71",
+      "source": "n17",
+      "target": "n31",
+      "type": "has_event"
+    },
+    {
+      "id": "e72",
+      "source": "n30",
+      "target": "n31",
+      "type": "next_event"
+    },
+    {
+      "id": "e73",
+      "source": "n31",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e74",
+      "source": "n31",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e75",
+      "source": "n17",
+      "target": "n32",
+      "type": "has_event"
+    },
+    {
+      "id": "e76",
+      "source": "n31",
+      "target": "n32",
+      "type": "next_event"
+    },
+    {
+      "id": "e77",
+      "source": "n32",
+      "target": "n19",
+      "type": "observed"
+    },
+    {
+      "id": "e78",
+      "source": "n32",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e79",
+      "source": "n17",
+      "target": "n33",
+      "type": "has_event"
+    },
+    {
+      "id": "e80",
+      "source": "n32",
+      "target": "n33",
+      "type": "next_event"
+    },
+    {
+      "id": "e81",
+      "source": "n33",
+      "target": "n3",
+      "type": "observed"
+    },
+    {
+      "id": "e82",
+      "source": "n33",
+      "target": "n4",
+      "type": "chose_action"
+    },
+    {
+      "id": "e83",
+      "source": "n17",
+      "target": "n34",
+      "type": "has_event"
+    },
+    {
+      "id": "e84",
+      "source": "n33",
+      "target": "n34",
+      "type": "next_event"
+    },
+    {
+      "id": "e85",
+      "source": "n34",
+      "target": "n3",
+      "type": "observed"
+    },
+    {
+      "id": "e86",
+      "source": "n34",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e87",
+      "source": "n17",
+      "target": "n35",
+      "type": "has_event"
+    },
+    {
+      "id": "e88",
+      "source": "n34",
+      "target": "n35",
+      "type": "next_event"
+    },
+    {
+      "id": "e89",
+      "source": "n35",
+      "target": "n3",
+      "type": "observed"
+    },
+    {
+      "id": "e90",
+      "source": "n35",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e91",
+      "source": "n17",
+      "target": "n36",
+      "type": "has_event"
+    },
+    {
+      "id": "e92",
+      "source": "n35",
+      "target": "n36",
+      "type": "next_event"
+    },
+    {
+      "id": "e93",
+      "source": "n36",
+      "target": "n3",
+      "type": "observed"
+    },
+    {
+      "id": "e94",
+      "source": "n36",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e95",
+      "source": "n17",
+      "target": "n37",
+      "type": "has_event"
+    },
+    {
+      "id": "e96",
+      "source": "n36",
+      "target": "n37",
+      "type": "next_event"
+    },
+    {
+      "id": "e97",
+      "source": "n37",
+      "target": "n3",
+      "type": "observed"
+    },
+    {
+      "id": "e98",
+      "source": "n37",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e99",
+      "source": "n17",
+      "target": "n38",
+      "type": "has_event"
+    },
+    {
+      "id": "e100",
+      "source": "n37",
+      "target": "n38",
+      "type": "next_event"
+    },
+    {
+      "id": "e101",
+      "source": "n38",
+      "target": "n3",
+      "type": "observed"
+    },
+    {
+      "id": "e102",
+      "source": "n38",
+      "target": "n20",
+      "type": "chose_action"
+    },
+    {
+      "id": "e103",
+      "source": "n17",
+      "target": "n39",
+      "type": "has_event"
+    },
+    {
+      "id": "e104",
+      "source": "n38",
+      "target": "n39",
+      "type": "next_event"
+    },
+    {
+      "id": "e105",
+      "source": "n39",
+      "target": "n8",
+      "type": "validation_error"
+    },
+    {
+      "id": "e106",
+      "source": "n17",
+      "target": "n40",
+      "type": "has_event"
+    },
+    {
+      "id": "e107",
+      "source": "n39",
+      "target": "n40",
+      "type": "next_event"
+    },
+    {
+      "id": "e108",
+      "source": "n40",
+      "target": "n41",
+      "type": "validation_error"
+    },
+    {
+      "id": "e109",
+      "source": "n17",
+      "target": "n42",
+      "type": "has_event"
+    },
+    {
+      "id": "e110",
+      "source": "n40",
+      "target": "n42",
+      "type": "next_event"
+    },
+    {
+      "id": "e111",
+      "source": "n42",
+      "target": "n43",
+      "type": "validation_error"
+    },
+    {
+      "id": "e112",
+      "source": "n17",
+      "target": "n44",
+      "type": "has_event"
+    },
+    {
+      "id": "e113",
+      "source": "n42",
+      "target": "n44",
+      "type": "next_event"
+    },
+    {
+      "id": "e114",
+      "source": "n44",
+      "target": "n45",
+      "type": "validation_error"
+    },
+    {
+      "id": "e115",
+      "source": "n17",
+      "target": "n46",
+      "type": "has_event"
+    },
+    {
+      "id": "e116",
+      "source": "n44",
+      "target": "n46",
+      "type": "next_event"
+    },
+    {
+      "id": "e117",
+      "source": "n46",
+      "target": "n47",
+      "type": "validation_error"
+    },
+    {
+      "id": "e118",
+      "source": "n17",
+      "target": "n48",
+      "type": "has_event"
+    },
+    {
+      "id": "e119",
+      "source": "n46",
+      "target": "n48",
+      "type": "next_event"
+    }
+  ],
+  "nodes": [
+    {
+      "body": {
+        "novelty_rew": 30,
+        "open_states": [
+          "0",
+          "10",
+          "4",
+          "8",
+          "9"
+        ],
+        "total_energy": 0
+      },
+      "id": "n0",
+      "label": "memory",
+      "type": "run"
+    },
+    {
+      "id": "n1",
+      "label": "game 1",
+      "n_game": 1,
+      "type": "game"
+    },
+    {
+      "body": {
+        "act": 1,
+        "done": false,
+        "energy_after": 600,
+        "id": "2026-05-14T18:43:01.403+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 1,
+        "n_step": 0,
+        "novelty_rew": 5,
+        "obs": 4,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n2",
+      "label": "g1s0:2026-05-14T18:43:01.403+04:00",
+      "n_game": 1,
+      "n_step": 0,
+      "type": "event"
+    },
+    {
+      "id": "n3",
+      "label": "obs 4",
+      "obs": 4,
+      "type": "observation"
+    },
+    {
+      "act": 1,
+      "id": "n4",
+      "label": "action 1",
+      "type": "action"
+    },
+    {
+      "body": {
+        "act": 1,
+        "done": false,
+        "energy_after": 600,
+        "id": "2026-05-14T18:43:08.268+04:00",
+        "important_memory_fragments_len": 1,
+        "n_game": 1,
+        "n_step": 1,
+        "novelty_rew": 5,
+        "obs": 8,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n5",
+      "label": "g1s1:2026-05-14T18:43:08.268+04:00",
+      "n_game": 1,
+      "n_step": 1,
+      "type": "event"
+    },
+    {
+      "id": "n6",
+      "label": "obs 8",
+      "obs": 8,
+      "type": "observation"
+    },
+    {
+      "body": {
+        "energy_after": 598,
+        "error": "Validation mistake #1. Fine: 2 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 2,
+        "id": "2026-05-14T18:43:13.073+04:00",
+        "n_game": 1,
+        "n_step": 2,
+        "validation_error_number": 1
+      },
+      "id": "n7",
+      "label": "g1s2:2026-05-14T18:43:13.073+04:00",
+      "n_game": 1,
+      "n_step": 2,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #1. Fine: 2 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 2,
+        "validation_error_number": 1
+      },
+      "id": "n8",
+      "label": "error 1",
+      "type": "error"
+    },
+    {
+      "body": {
+        "act": 2,
+        "done": false,
+        "energy_after": 600,
+        "id": "2026-05-14T18:43:15.172+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 1,
+        "n_step": 2,
+        "novelty_rew": 5,
+        "obs": 9,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n9",
+      "label": "g1s2:2026-05-14T18:43:15.172+04:00",
+      "n_game": 1,
+      "n_step": 2,
+      "type": "event"
+    },
+    {
+      "id": "n10",
+      "label": "obs 9",
+      "obs": 9,
+      "type": "observation"
+    },
+    {
+      "act": 2,
+      "id": "n11",
+      "label": "action 2",
+      "type": "action"
+    },
+    {
+      "body": {
+        "energy_after": 598,
+        "error": "Validation mistake #1. Fine: 2 energy. Validator error: action 8 is illegal. Use one of [0, 1, 2, 3]. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 2,
+        "id": "2026-05-14T18:43:19.496+04:00",
+        "n_game": 1,
+        "n_step": 3,
+        "validation_error_number": 1
+      },
+      "id": "n12",
+      "label": "g1s3:2026-05-14T18:43:19.496+04:00",
+      "n_game": 1,
+      "n_step": 3,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 2,
+        "done": false,
+        "energy_after": 600,
+        "id": "2026-05-14T18:43:23.498+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 1,
+        "n_step": 3,
+        "novelty_rew": 5,
+        "obs": 10,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n13",
+      "label": "g1s3:2026-05-14T18:43:23.498+04:00",
+      "n_game": 1,
+      "n_step": 3,
+      "type": "event"
+    },
+    {
+      "id": "n14",
+      "label": "obs 10",
+      "obs": 10,
+      "type": "observation"
+    },
+    {
+      "body": {
+        "act": 2,
+        "done": true,
+        "energy_after": 600,
+        "id": "2026-05-14T18:43:28.767+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 1,
+        "n_step": 4,
+        "novelty_rew": 5,
+        "obs": 11,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n15",
+      "label": "g1s4:2026-05-14T18:43:28.767+04:00",
+      "n_game": 1,
+      "n_step": 4,
+      "type": "event"
+    },
+    {
+      "id": "n16",
+      "label": "obs 11",
+      "obs": 11,
+      "type": "observation"
+    },
+    {
+      "id": "n17",
+      "label": "game 2",
+      "n_game": 2,
+      "type": "game"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 600,
+        "id": "2026-05-14T18:43:33.864+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 0,
+        "novelty_rew": 5,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n18",
+      "label": "g2s0:2026-05-14T18:43:33.864+04:00",
+      "n_game": 2,
+      "n_step": 0,
+      "type": "event"
+    },
+    {
+      "id": "n19",
+      "label": "obs 0",
+      "obs": 0,
+      "type": "observation"
+    },
+    {
+      "act": 0,
+      "id": "n20",
+      "label": "action 0",
+      "type": "action"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 599,
+        "id": "2026-05-14T18:43:38.762+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 1,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n21",
+      "label": "g2s1:2026-05-14T18:43:38.762+04:00",
+      "n_game": 2,
+      "n_step": 1,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 598,
+        "id": "2026-05-14T18:43:41.040+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 2,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n22",
+      "label": "g2s2:2026-05-14T18:43:41.040+04:00",
+      "n_game": 2,
+      "n_step": 2,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 597,
+        "id": "2026-05-14T18:43:43.634+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 3,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n23",
+      "label": "g2s3:2026-05-14T18:43:43.634+04:00",
+      "n_game": 2,
+      "n_step": 3,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 596,
+        "id": "2026-05-14T18:43:46.862+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 4,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n24",
+      "label": "g2s4:2026-05-14T18:43:46.862+04:00",
+      "n_game": 2,
+      "n_step": 4,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 595,
+        "id": "2026-05-14T18:43:49.036+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 5,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n25",
+      "label": "g2s5:2026-05-14T18:43:49.036+04:00",
+      "n_game": 2,
+      "n_step": 5,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 594,
+        "id": "2026-05-14T18:43:51.414+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 6,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n26",
+      "label": "g2s6:2026-05-14T18:43:51.414+04:00",
+      "n_game": 2,
+      "n_step": 6,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 593,
+        "id": "2026-05-14T18:43:54.427+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 7,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n27",
+      "label": "g2s7:2026-05-14T18:43:54.427+04:00",
+      "n_game": 2,
+      "n_step": 7,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 592,
+        "id": "2026-05-14T18:43:57.495+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 8,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n28",
+      "label": "g2s8:2026-05-14T18:43:57.495+04:00",
+      "n_game": 2,
+      "n_step": 8,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 591,
+        "id": "2026-05-14T18:44:00.582+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 9,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n29",
+      "label": "g2s9:2026-05-14T18:44:00.582+04:00",
+      "n_game": 2,
+      "n_step": 9,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 590,
+        "id": "2026-05-14T18:44:03.835+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 10,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n30",
+      "label": "g2s10:2026-05-14T18:44:03.835+04:00",
+      "n_game": 2,
+      "n_step": 10,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 589,
+        "id": "2026-05-14T18:44:06.842+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 11,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n31",
+      "label": "g2s11:2026-05-14T18:44:06.842+04:00",
+      "n_game": 2,
+      "n_step": 11,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 588,
+        "id": "2026-05-14T18:44:09.641+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 12,
+        "novelty_rew": 0,
+        "obs": 0,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n32",
+      "label": "g2s12:2026-05-14T18:44:09.641+04:00",
+      "n_game": 2,
+      "n_step": 12,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 1,
+        "done": false,
+        "energy_after": 587,
+        "id": "2026-05-14T18:44:12.576+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 13,
+        "novelty_rew": 0,
+        "obs": 4,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n33",
+      "label": "g2s13:2026-05-14T18:44:12.576+04:00",
+      "n_game": 2,
+      "n_step": 13,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 586,
+        "id": "2026-05-14T18:44:16.082+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 14,
+        "novelty_rew": 0,
+        "obs": 4,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n34",
+      "label": "g2s14:2026-05-14T18:44:16.082+04:00",
+      "n_game": 2,
+      "n_step": 14,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 585,
+        "id": "2026-05-14T18:44:19.620+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 15,
+        "novelty_rew": 0,
+        "obs": 4,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n35",
+      "label": "g2s15:2026-05-14T18:44:19.620+04:00",
+      "n_game": 2,
+      "n_step": 15,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 584,
+        "id": "2026-05-14T18:44:22.245+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 16,
+        "novelty_rew": 0,
+        "obs": 4,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n36",
+      "label": "g2s16:2026-05-14T18:44:22.245+04:00",
+      "n_game": 2,
+      "n_step": 16,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 583,
+        "id": "2026-05-14T18:44:25.009+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 17,
+        "novelty_rew": 0,
+        "obs": 4,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n37",
+      "label": "g2s17:2026-05-14T18:44:25.009+04:00",
+      "n_game": 2,
+      "n_step": 17,
+      "type": "event"
+    },
+    {
+      "body": {
+        "act": 0,
+        "done": false,
+        "energy_after": 582,
+        "id": "2026-05-14T18:44:28.756+04:00",
+        "important_memory_fragments_len": 0,
+        "n_game": 2,
+        "n_step": 18,
+        "novelty_rew": 0,
+        "obs": 4,
+        "reasons_of_action_len": 1,
+        "rew": 0.0
+      },
+      "id": "n38",
+      "label": "g2s18:2026-05-14T18:44:28.756+04:00",
+      "n_game": 2,
+      "n_step": 18,
+      "type": "event"
+    },
+    {
+      "body": {
+        "energy_after": 580,
+        "error": "Validation mistake #1. Fine: 2 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 2,
+        "id": "2026-05-14T18:44:32.240+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 1
+      },
+      "id": "n39",
+      "label": "g2s19:2026-05-14T18:44:32.240+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "energy_after": 576,
+        "error": "Validation mistake #2. Fine: 4 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 4,
+        "id": "2026-05-14T18:44:46.515+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 2
+      },
+      "id": "n40",
+      "label": "g2s19:2026-05-14T18:44:46.515+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #2. Fine: 4 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 4,
+        "validation_error_number": 2
+      },
+      "id": "n41",
+      "label": "error 2",
+      "type": "error"
+    },
+    {
+      "body": {
+        "energy_after": 568,
+        "error": "Validation mistake #3. Fine: 8 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 8,
+        "id": "2026-05-14T18:45:01.378+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 3
+      },
+      "id": "n42",
+      "label": "g2s19:2026-05-14T18:45:01.378+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #3. Fine: 8 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 8,
+        "validation_error_number": 3
+      },
+      "id": "n43",
+      "label": "error 3",
+      "type": "error"
+    },
+    {
+      "body": {
+        "energy_after": 552,
+        "error": "Validation mistake #4. Fine: 16 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 16,
+        "id": "2026-05-14T18:45:17.176+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 4
+      },
+      "id": "n44",
+      "label": "g2s19:2026-05-14T18:45:17.176+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #4. Fine: 16 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 16,
+        "validation_error_number": 4
+      },
+      "id": "n45",
+      "label": "error 4",
+      "type": "error"
+    },
+    {
+      "body": {
+        "energy_after": 520,
+        "error": "Validation mistake #5. Fine: 32 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 32,
+        "id": "2026-05-14T18:45:32.215+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 5
+      },
+      "id": "n46",
+      "label": "g2s19:2026-05-14T18:45:32.215+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #5. Fine: 32 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 32,
+        "validation_error_number": 5
+      },
+      "id": "n47",
+      "label": "error 5",
+      "type": "error"
+    },
+    {
+      "body": {
+        "energy_after": 456,
+        "error": "Validation mistake #6. Fine: 64 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 64,
+        "id": "2026-05-14T18:45:46.500+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 6
+      },
+      "id": "n48",
+      "label": "g2s19:2026-05-14T18:45:46.500+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #6. Fine: 64 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 64,
+        "validation_error_number": 6
+      },
+      "id": "n49",
+      "label": "error 6",
+      "type": "error"
+    },
+    {
+      "body": {
+        "energy_after": 328,
+        "error": "Validation mistake #7. Fine: 128 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 128,
+        "id": "2026-05-14T18:46:04.179+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 7
+      },
+      "id": "n50",
+      "label": "g2s19:2026-05-14T18:46:04.179+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #7. Fine: 128 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 128,
+        "validation_error_number": 7
+      },
+      "id": "n51",
+      "label": "error 7",
+      "type": "error"
+    },
+    {
+      "body": {
+        "energy_after": 72,
+        "error": "Validation mistake #8. Fine: 256 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 256,
+        "id": "2026-05-14T18:46:20.562+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 8
+      },
+      "id": "n52",
+      "label": "g2s19:2026-05-14T18:46:20.562+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #8. Fine: 256 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 256,
+        "validation_error_number": 8
+      },
+      "id": "n53",
+      "label": "error 8",
+      "type": "error"
+    },
+    {
+      "body": {
+        "energy_after": 0,
+        "error": "Validation mistake #9. Fine: 512 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 512,
+        "id": "2026-05-14T18:46:36.069+04:00",
+        "n_game": 2,
+        "n_step": 19,
+        "validation_error_number": 9
+      },
+      "id": "n54",
+      "label": "g2s19:2026-05-14T18:46:36.069+04:00",
+      "n_game": 2,
+      "n_step": 19,
+      "type": "event"
+    },
+    {
+      "body": {
+        "error": "Validation mistake #9. Fine: 512 energy. Validator error: missing keys ['important_memory_fragments', 'reasons_of_action', 'action']. Required keys are ['important_memory_fragments', 'reasons_of_action', 'action']. Return JSON only. Copy this shape and insert correct values: {\"important_memory_fragments\":[\"memory id or fact\"],\"reasons_of_action\":[\"short reason\"],\"action\":2}",
+        "fine": 512,
+        "validation_error_number": 9
+      },
+      "id": "n55",
+      "label": "error 9",
+      "type": "error"
+    }
+  ]
+}

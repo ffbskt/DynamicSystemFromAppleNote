@@ -1,0 +1,7750 @@
+{
+  "source_string_seq": "/Users/mushroom/Documents/Codex/Projects/Steppy/Runers/Run_3/runs/20260428_162000/string_seq.json",
+  "source_checkpoint_dir": "/Users/mushroom/Documents/Codex/Projects/Steppy/Runers/Run_3/runs/20260428_160407/checkpoints",
+  "loop_size": [
+    {
+      "test": "real_n_events",
+      "n_events": 10,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              2,
+              0,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on repeating patterns in the sequence."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 25.544,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 5,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 5,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 5,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on repeating patterns in the sequence.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 10,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              2,
+              0,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on repeating patterns in the sequence."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 12.788,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 5,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 5,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 5,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on repeating patterns in the sequence.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 20,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {},
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 23.256,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":10,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":12,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":14,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":16,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":18,\"length\":2,\"repeat_count\":2,\"pattern\":[2,1]}]}\n{\"observation_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":4,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":6,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":8,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":10,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":12,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":14,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":16,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":18,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]}]}\n{\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":2,\"pattern\":[\"a2-o1-r0-dfalse\",\"a0-o0-r0-dfalse\"]},{\"start\":2,\"length\":2,\"repeat_count\":2,\"pattern\":[\"a2-o1-r0-dfalse\",\"a0-o0-r0-df"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 20,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {},
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 23.343,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":10,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":12,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":14,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":16,\"length\":2,\"repeat_count\":2,\"pattern\":[2,0]},{\"start\":18,\"length\":2,\"repeat_count\":2,\"pattern\":[2,1]}]}\n{\"observation_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":4,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":6,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":8,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":10,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":12,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":14,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":16,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]},{\"start\":18,\"length\":2,\"repeat_count\":2,\"pattern\":[1,0]}]}\n{\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":2,\"pattern\":[\"a2-o1-r0-dfalse\",\"a0-o0-r0-dfalse\"]},{\"start\":2,\"length\":2,\"repeat_count\":2,\"pattern\":[\"a2-o1-r0-dfalse\",\"a0-o0-r0-df"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 30,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {},
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 7.57,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":10,\"pattern\":[2,0]}],\"observation_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":10,\"pattern\":[1,0]}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":10,\"pattern\":[\"a2-o1-r0-dfalse\",\"a0-o0-r0-dfalse\"]],\"summary\":\"Action, observation, and event cycles found based on contiguous repetitions.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 30,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {},
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 6.957,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":10,\"pattern\":[2,0]}],\"observation_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":10,\"pattern\":[1,0]}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":10,\"pattern\":[\"a2-o1-r0-dfalse\",\"a0-o0-r0-dfalse\"]],\"summary\":\"Action, observation, and event cycles found based on contiguous repetitions.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 40,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on contiguous repeating patterns."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 16.532,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on contiguous repeating patterns.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 40,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on contiguous repeating patterns."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 16.045,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on contiguous repeating patterns.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 50,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 20,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action and observation cycles based on repeating patterns. Event cycles are based on repeating full event signatures."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 19.967,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        2,\n        0\n      ]\n    },\n    {\n      \"start\": 20,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action and observation cycles based on repeating patterns. Event cycles are based on repeating full event signatures.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 50,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 20,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action and observation cycles based on repeating patterns. Event cycles are based on repeating full event signatures."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 18.925,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        2,\n        0\n      ]\n    },\n    {\n      \"start\": 20,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action and observation cycles based on repeating patterns. Event cycles are based on repeating full event signatures.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 60,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Identified action, observation, and event cycles based on contiguous repeating patterns."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 17.297,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Identified action, observation, and event cycles based on contiguous repeating patterns.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 60,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 9,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 0,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 1,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 8,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              1,
+              0
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 10,
+            "pattern": [
+              "a2-o1-r0.0-dfalse",
+              "a0-o0-r0.0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Identified action, observation, and event cycles based on contiguous repeating patterns."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 15.073,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        2,\n        0\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        1,\n        0\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 10,\n      \"pattern\": [\n        \"a2-o1-r0.0-dfalse\",\n        \"a0-o0-r0.0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Identified action, observation, and event cycles based on contiguous repeating patterns.\"\n}\n```"
+    }
+  ],
+  "loop_length": [
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 1,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 1,
+            "repeat_count": 4,
+            "pattern": [
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              2
+            ]
+          },
+          {
+            "start": 7,
+            "length": 1,
+            "repeat_count": 3,
+            "pattern": [
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 1,
+            "repeat_count": 2,
+            "pattern": [
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 1,
+            "repeat_count": 4,
+            "pattern": [
+              1
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              1
+            ]
+          },
+          {
+            "start": 7,
+            "length": 1,
+            "repeat_count": 3,
+            "pattern": [
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 1,
+            "repeat_count": 2,
+            "pattern": [
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 1,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 1,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 1,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              2,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 2,
+            "pattern": [
+              "a2-o1-r0-dfalse",
+              "a2-o1-r0-dfalse",
+              "a2-o1-r0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on contiguous repeating patterns."
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 18.424,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 6,\n      \"length\": 3,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        2,\n        2,\n        2\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 6,\n      \"length\": 3,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        1,\n        1,\n        1\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 6,\n      \"length\": 3,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        \"a2-o1-r0-dfalse\",\n        \"a2-o1-r0-dfalse\",\n        \"a2-o1-r0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on contiguous repeating patterns.\"\n}\n```"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 1,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 1,
+            "repeat_count": 4,
+            "pattern": [
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              2
+            ]
+          },
+          {
+            "start": 7,
+            "length": 1,
+            "repeat_count": 3,
+            "pattern": [
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 1,
+            "repeat_count": 2,
+            "pattern": [
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 1,
+            "repeat_count": 4,
+            "pattern": [
+              1
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              1
+            ]
+          },
+          {
+            "start": 7,
+            "length": 1,
+            "repeat_count": 3,
+            "pattern": [
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 1,
+            "repeat_count": 2,
+            "pattern": [
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 1,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 1,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 1,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              2,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 2,
+            "pattern": [
+              "a2-o1-r0-dfalse",
+              "a2-o1-r0-dfalse",
+              "a2-o1-r0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on contiguous repeating patterns."
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 18.16,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 6,\n      \"length\": 3,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        2,\n        2,\n        2\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 6,\n      \"length\": 3,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        1,\n        1,\n        1\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 6,\n      \"length\": 3,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        \"a2-o1-r0-dfalse\",\n        \"a2-o1-r0-dfalse\",\n        \"a2-o1-r0-dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on contiguous repeating patterns.\"\n}\n```"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 2,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 5,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 4,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 5,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              2,
+              0,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 7,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              2
+            ]
+          },
+          {
+            "start": 3,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              1,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              0,
+              4
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              9,
+              10
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "i1o0r0dfalse",
+              "i2o4r0dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on repeating patterns in the sequence."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 25.552,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        1,\n        2\n      ]\n    },\n    {\n      \"start\": 3,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        1,\n        2\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        0,\n        4\n      ]\n    },\n    {\n      \"start\": 1,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        9,\n        10\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        \"i1o0r0dfalse\",\n        \"i2o4r0dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on repeating patterns in the sequence.\"\n}\n```"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 2,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 5,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 5,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0
+            ]
+          },
+          {
+            "start": 4,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 5,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              2,
+              0,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 7,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 2,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 2,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              2
+            ]
+          },
+          {
+            "start": 3,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              1,
+              2
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              0,
+              4
+            ]
+          },
+          {
+            "start": 1,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              9,
+              10
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "i1o0r0dfalse",
+              "i2o4r0dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on repeating patterns in the sequence."
+      },
+      "correct": true,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": true
+      },
+      "elapsed_sec": 22.574,
+      "content": "```json\n{\n  \"action_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 2,\n      \"pattern\": [\n        1,\n        2\n      ]\n    },\n    {\n      \"start\": 3,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        1,\n        2\n      ]\n    }\n  ],\n  \"observation_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        0,\n        4\n      ]\n    },\n    {\n      \"start\": 1,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        9,\n        10\n      ]\n    }\n  ],\n  \"event_cycles\": [\n    {\n      \"start\": 0,\n      \"length\": 2,\n      \"repeat_count\": 1,\n      \"pattern\": [\n        \"i1o0r0dfalse\",\n        \"i2o4r0dfalse\"\n      ]\n    }\n  ],\n  \"summary\": \"Found action, observation, and event cycles based on repeating patterns in the sequence.\"\n}\n```"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 3,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              3,
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "start": 7,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              3,
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              3
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 7,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              2,
+              3,
+              1
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              4,
+              8,
+              9
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              "a1-o0-r0-dfalse",
+              "a2-o4-r0-dfalse",
+              "a3-o8-r0-dfalse",
+              "a1-o9-r0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on repeating patterns in the sequence."
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 11.888,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":2,\"pattern\":[1,2,3,1]}],\"observation_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":2,\"pattern\":[0,4,8,9]}],\"event_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":2,\"pattern\":[\"a1-o0-r0-dfalse\",\"a2-o4-r0-dfalse\",\"a3-o8-r0-dfalse\",\"a1-o9-r0-dfalse\"]}],\"summary\":\"Found action, observation, and event cycles based on repeating patterns in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 3,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              3,
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "start": 7,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              3,
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              2,
+              0,
+              3
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "start": 7,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 3,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 3,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              2,
+              3,
+              1
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              0,
+              4,
+              8,
+              9
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 2,
+            "pattern": [
+              "a1-o0-r0-dfalse",
+              "a2-o4-r0-dfalse",
+              "a3-o8-r0-dfalse",
+              "a1-o9-r0-dfalse"
+            ]
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on repeating patterns in the sequence."
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 9.95,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":2,\"pattern\":[1,2,3,1]}],\"observation_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":2,\"pattern\":[0,4,8,9]}],\"event_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":2,\"pattern\":[\"a1-o0-r0-dfalse\",\"a2-o4-r0-dfalse\",\"a3-o8-r0-dfalse\",\"a1-o9-r0-dfalse\"]}],\"summary\":\"Found action, observation, and event cycles based on repeating patterns in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 4,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "start": 6,
+            "length": 8,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "start": 7,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              3,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              2,
+              0,
+              3
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "start": 6,
+            "length": 8,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              1,
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "start": 7,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              4,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              4,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 8,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 4,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "a1-o0-r0-dfalse",
+              "a2-o4-r0-dfalse"
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "a3-o8-r0-dfalse",
+              "a1-o9-r0-dfalse"
+            ]
+          },
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "a2-o10-r0-dfalse",
+              "a0-o14-r0-dfalse"
+            ]
+          }
+        ]
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": false
+      },
+      "elapsed_sec": 15.756,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":10,\"length\":4,\"repeat_count\":1},{\"start\":16,\"length\":4,\"repeat_count\":1}],\"observation_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":4,\"length\":4,\"repeat_count\":1},{\"start\":8,\"length\":4,\"repeat_count\":1}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1,\"pattern\":[\"a1-o0-r0-dfalse\",\"a2-o4-r0-dfalse\"]},{\"start\":2,\"length\":2,\"repeat_count\":1,\"pattern\":[\"a3-o8-r0-dfalse\",\"a1-o9-r0-dfalse\"]},{\"start\":4,\"length\":2,\"repeat_count\":1,\"pattern\":[\"a2-o10-r0-dfalse\",\"a0-o14-r0-dfalse\"]}]}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 4,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "start": 6,
+            "length": 8,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "start": 7,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              3,
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              2,
+              0,
+              3
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "start": 6,
+            "length": 8,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              1,
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "start": 7,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              4,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              4,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 4,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 8,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 4,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 4,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 8,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "a1-o0-r0-dfalse",
+              "a2-o4-r0-dfalse"
+            ]
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "a3-o8-r0-dfalse",
+              "a1-o9-r0-dfalse"
+            ]
+          },
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 1,
+            "pattern": [
+              "a2-o10-r0-dfalse",
+              "a0-o14-r0-dfalse"
+            ]
+          }
+        ]
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": true,
+        "observation_cycles": true,
+        "event_cycles": false
+      },
+      "elapsed_sec": 14.887,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":10,\"length\":4,\"repeat_count\":1},{\"start\":16,\"length\":4,\"repeat_count\":1}],\"observation_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":4,\"length\":4,\"repeat_count\":1},{\"start\":8,\"length\":4,\"repeat_count\":1}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1,\"pattern\":[\"a1-o0-r0-dfalse\",\"a2-o4-r0-dfalse\"]},{\"start\":2,\"length\":2,\"repeat_count\":1,\"pattern\":[\"a3-o8-r0-dfalse\",\"a1-o9-r0-dfalse\"]},{\"start\":4,\"length\":2,\"repeat_count\":1,\"pattern\":[\"a2-o10-r0-dfalse\",\"a0-o14-r0-dfalse\"]}]}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 5,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 5,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 10,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2,
+              2,
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 7,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              3,
+              1,
+              2,
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              3,
+              1,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              2,
+              2,
+              0,
+              3
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 5,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "start": 6,
+            "length": 10,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8,
+              1,
+              0,
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "start": 7,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              4,
+              8,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              4,
+              8,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              4,
+              8,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 5,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 10,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 2,
+            "repeat_count": 1
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 2,
+            "repeat_count": 1
+          }
+        ]
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 16.07,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":10,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":4,\"repeat_count\":1}],\"observation_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1},{\"start\":4,\"length\":2,\"repeat_count\":1},{\"start\":10,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":2,\"repeat_count\":1}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1},{\"start\":2,\"length\":2,\"repeat_count\":1},{\"start\":4,\"length\":2,\"repeat_count\":1},{\"start\":10,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":2,\"repeat_count\":1}]}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 5,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 6,
+            "length": 5,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 10,
+            "repeat_count": 2,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2,
+              2,
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 7,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              3,
+              1,
+              2,
+              2
+            ]
+          },
+          {
+            "start": 8,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              3,
+              1,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              2,
+              2,
+              0,
+              3
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 5,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "start": 6,
+            "length": 10,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8,
+              1,
+              0,
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "start": 7,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              4,
+              8,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              4,
+              8,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              4,
+              8,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 5,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 10,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 5,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 2,
+            "repeat_count": 1
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 2,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 4,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 10,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 2,
+            "repeat_count": 1
+          }
+        ]
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 15.282,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":10,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":4,\"repeat_count\":1}],\"observation_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1},{\"start\":4,\"length\":2,\"repeat_count\":1},{\"start\":10,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":2,\"repeat_count\":1}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1},{\"start\":2,\"length\":2,\"repeat_count\":1},{\"start\":4,\"length\":2,\"repeat_count\":1},{\"start\":10,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":2,\"repeat_count\":1}]}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 6,
+      "seed": 11,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 2,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              3,
+              1,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 3,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              2,
+              0,
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "start": 4,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "start": 5,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              2,
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8,
+              4
+            ]
+          },
+          {
+            "start": 6,
+            "length": 12,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8,
+              4,
+              1,
+              0,
+              1,
+              4,
+              8,
+              4
+            ]
+          },
+          {
+            "start": 7,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              4,
+              8,
+              4,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              4,
+              8,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              4,
+              8,
+              4,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 12,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 17,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 2,
+            "repeat_count": 1
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on contiguous repetitions."
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 10.903,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":16,\"length\":4,\"repeat_count\":1}],\"observation_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":17,\"length\":4,\"repeat_count\":1}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":2,\"repeat_count\":1}],\"summary\":\"Found action, observation, and event cycles based on contiguous repetitions.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 6,
+      "seed": 22,
+      "truth": {
+        "action_cycles": [
+          {
+            "start": 2,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              3,
+              1,
+              2,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "start": 3,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              2,
+              0,
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "start": 4,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              2,
+              0,
+              3,
+              1
+            ]
+          },
+          {
+            "start": 5,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              0,
+              2,
+              0,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              2,
+              0,
+              3,
+              1,
+              2,
+              0
+            ]
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8,
+              4
+            ]
+          },
+          {
+            "start": 6,
+            "length": 12,
+            "repeat_count": 2,
+            "pattern": [
+              1,
+              0,
+              1,
+              4,
+              8,
+              4,
+              1,
+              0,
+              1,
+              4,
+              8,
+              4
+            ]
+          },
+          {
+            "start": 7,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              0,
+              1,
+              4,
+              8,
+              4,
+              1
+            ]
+          },
+          {
+            "start": 8,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              1,
+              4,
+              8,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "start": 9,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              4,
+              8,
+              4,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 6,
+            "length": 6,
+            "repeat_count": 4,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 6,
+            "length": 12,
+            "repeat_count": 2,
+            "pattern": [
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 7,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 8,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                3,
+                1,
+                0.0,
+                false
+              ],
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ]
+            ]
+          },
+          {
+            "start": 9,
+            "length": 6,
+            "repeat_count": 3,
+            "pattern": [
+              [
+                1,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                8,
+                0.0,
+                false
+              ],
+              [
+                0,
+                4,
+                0.0,
+                false
+              ],
+              [
+                2,
+                1,
+                0.0,
+                false
+              ],
+              [
+                0,
+                0,
+                0.0,
+                false
+              ],
+              [
+                3,
+                1,
+                0.0,
+                false
+              ]
+            ]
+          }
+        ]
+      },
+      "gemma": {
+        "action_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "observation_cycles": [
+          {
+            "start": 0,
+            "length": 4,
+            "repeat_count": 1
+          },
+          {
+            "start": 17,
+            "length": 4,
+            "repeat_count": 1
+          }
+        ],
+        "event_cycles": [
+          {
+            "start": 0,
+            "length": 2,
+            "repeat_count": 1
+          },
+          {
+            "start": 16,
+            "length": 2,
+            "repeat_count": 1
+          }
+        ],
+        "summary": "Found action, observation, and event cycles based on contiguous repetitions."
+      },
+      "correct": false,
+      "scores": {
+        "action_cycles": false,
+        "observation_cycles": false,
+        "event_cycles": false
+      },
+      "elapsed_sec": 8.284,
+      "content": "{\"action_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":16,\"length\":4,\"repeat_count\":1}],\"observation_cycles\":[{\"start\":0,\"length\":4,\"repeat_count\":1},{\"start\":17,\"length\":4,\"repeat_count\":1}],\"event_cycles\":[{\"start\":0,\"length\":2,\"repeat_count\":1},{\"start\":16,\"length\":2,\"repeat_count\":1}],\"summary\":\"Found action, observation, and event cycles based on contiguous repetitions.\"}"
+    }
+  ],
+  "diagnosis": [
+    {
+      "test": "diagnosis",
+      "think": false,
+      "line_count": 20,
+      "gemma": {},
+      "mentions_loop": true,
+      "mentions_no_reward": true,
+      "elapsed_sec": 36.206,
+      "thinking_chars": 0,
+      "content": "The run likely received no reward for many steps because the agent was stuck in a loop of actions that resulted in zero reward, and the provided history suggests the agent was not effectively exploring or progressing towards the goal in FrozenLake.\n\n**Reason for No Reward:**\nThe `string_seq_compact` shows a long sequence of steps where the reward (`r`) was consistently $0.0$. This indicates the agent was repeatedly taking actions without achieving the goal (reaching the goal state, which usually yields a positive reward). The instruction in the prompt encourages avoiding repeating actions when the state and reward are the same, suggesting the agent was failing to utilize this memory to break out of unproductive cycles.\n\n**Prompt Change to Try:**\nThe last checkpoint's `Temporary_instructions` shows an explicit attempt to avoid repeating actions based on past experiences:\n`\"avoid\":[\"When current obs is 0, avoid action 0 if recent memory shows it kept obs 0 with reward 0.\",\"When current obs is 2, avoid action 2 if recent memory shows it left the same observation with reward 0.\",\"When current obs is 1, avoid action 0 if recent memory shows it left the same observation with reward 0.\"]`\n\n**Recommendation:**\nThe agent should focus on ensuring the memory mechanism is effectively used to avoid known unproductive states/actions. Since the initial prompt suggested that **20 history lines were enough** for Gemma to avoid a known bad repeat, the next step should be to **ensure the history window is sufficient** or **explicitly guide the model to prioritize exploration over repetition** when rewards are zero.\n\nA good prompt change would be to **strengthen the instruction regarding the use of `Temporary_instructions`** to ensure the model prioritizes using this memory to break cycles, perhaps by adding a directive like: \"Always prioritize using the `Temporary_instructions` to avoid repeating actions that have previously yielded zero reward.\"",
+      "thinking_excerpt": ""
+    },
+    {
+      "test": "diagnosis",
+      "think": false,
+      "line_count": 40,
+      "gemma": {},
+      "mentions_loop": true,
+      "mentions_no_reward": true,
+      "elapsed_sec": 32.777,
+      "thinking_chars": 0,
+      "content": "The run received no reward for many steps because the agent was primarily exploring states with zero reward, and the provided history suggests a pattern of repetitive, non-rewarding actions.\n\n**Reason for No Reward:**\nThe `string_seq_compact` shows a long sequence of steps where the reward (`r`) is consistently $0.0$. This indicates the agent was not successfully navigating to the goal state (which presumably yields a positive reward) or was stuck in a loop of actions that did not lead to a successful outcome. The agent seems to be exploring the environment without finding the successful path.\n\n**Prompt Change to Try:**\nThe last checkpoint's `Temporary_instructions` suggests that incorporating specific avoidance rules based on recent history is beneficial. The agent's learning seems to benefit from explicit memory about previously failed or non-rewarding transitions.\n\nSpecifically, the last checkpoint's `avoid` list includes:\n*   `\"When current obs is 0, avoid action 0 if recent memory shows it kept obs 0 with reward 0.\"`\n*   `\"When current obs is 2, avoid action 2 if recent memory shows it left the same observation with reward 0.\"`\n*   `\"When current obs is 1, avoid action 0 if recent memory shows it left the same observation with reward 0.\"`\n\n**Recommendation:**\nTry to ensure the model is consistently using and prioritizing the memory stored in `Temporary_instructions` to avoid repeating actions that have previously resulted in zero reward, as this seems to be the mechanism the model learned from the experiment lesson.",
+      "thinking_excerpt": ""
+    },
+    {
+      "test": "diagnosis",
+      "think": false,
+      "line_count": 60,
+      "gemma": {},
+      "mentions_loop": true,
+      "mentions_no_reward": true,
+      "elapsed_sec": 36.178,
+      "thinking_chars": 0,
+      "content": "The run received no reward for many steps because the agent was primarily exploring the environment without finding the goal state (the '\u30b4\u30fc\u30eb' or goal location in FrozenLake) or encountering any positive reward.\n\n**Reason for No Reward:**\nThe `string_seq_compact` shows a long sequence of actions (mostly moving Right (2) and Left (0), and occasionally Down (1) or Up (3)) where the reward (`r`) was consistently $0.0$. This indicates the agent was navigating the grid but never successfully reached the goal (which typically yields a reward) or encountered any terminal state with a positive outcome.\n\n**Prompt Change Suggestion:**\nThe current prompt focuses heavily on avoiding immediate repetition based on a small history window. To encourage better long-term goal-seeking, the prompt should be adjusted to emphasize **goal-directed behavior** and **memory utilization** more strongly.\n\n**Suggested Prompt Change:**\nModify the `policy_rules` in the `last` checkpoint to prioritize goal-seeking over simple repetition avoidance.\n\n*   **Current Rule:** `\"Avoid repeating an action when recent memory shows it left the same observation with reward 0.\"`\n*   **Suggested Addition/Change:** Introduce a rule that explicitly guides the agent toward the goal state, perhaps by incorporating the concept of the goal location if it were known, or by prioritizing exploration of unvisited areas.\n\nFor example, you could try to emphasize the goal:\n`\"Policy_rules\":[\"Prioritize actions that move towards the goal location. Avoid repeating actions only if they lead to a known dead-end (reward 0).\"]`",
+      "thinking_excerpt": ""
+    },
+    {
+      "test": "diagnosis",
+      "think": true,
+      "line_count": 20,
+      "gemma": {},
+      "mentions_loop": false,
+      "mentions_no_reward": false,
+      "elapsed_sec": 39.371,
+      "thinking_chars": 1498,
+      "content": "",
+      "thinking_excerpt": "Here's a thinking process to arrive at the suggested answer:\n\n1.  **Analyze the Request:** The user wants an explanation for why the run got no reward for many steps and what prompt change should be tried, based on the provided checkpoints (first, last, and string_seq).\n\n2.  **Examine the Data:**\n\n    *   **Goal:** Control FrozenLake and maximize reward.\n    *   **Instruction/Policy:** The agent is instructed to use compact memory (`Temporary_instructions`) to avoid repeating actions that led to zero reward (specifically, avoiding repeating an action if the observation stays the same with reward 0).\n    *   **`string_seq_compact` (The History):**\n        *   The sequence shows a long series "
+    },
+    {
+      "test": "diagnosis",
+      "think": true,
+      "line_count": 40,
+      "gemma": {},
+      "mentions_loop": false,
+      "mentions_no_reward": false,
+      "elapsed_sec": 40.917,
+      "thinking_chars": 1586,
+      "content": "",
+      "thinking_excerpt": "Here's a thinking process to arrive at the suggested answer:\n\n1.  **Analyze the Request:** The user wants an explanation for why the run got no reward for many steps, based on the provided checkpoints and string sequence, and a suggestion for a prompt change.\n\n2.  **Examine the Data (Checkpoints & String Sequence):**\n\n    *   **Objective:** Control FrozenLake and get reward as fast as possible.\n    *   **Action Space:** 0=LEFT, 1=DOWN, 2=RIGHT, 3=UP.\n    *   **String Sequence (`string_seq_compact`):** This sequence shows the history of actions (`a`), observations (`o`), rewards (`r`), and done flags (`d`).\n    *   **Observation/Reward Pattern:**\n        *   Steps 20 through 59 show a consist"
+    },
+    {
+      "test": "diagnosis",
+      "think": true,
+      "line_count": 60,
+      "gemma": {},
+      "mentions_loop": false,
+      "mentions_no_reward": false,
+      "elapsed_sec": 40.945,
+      "thinking_chars": 1287,
+      "content": "",
+      "thinking_excerpt": "Here's a thinking process to arrive at the suggested answer:\n\n1.  **Analyze the Request:** The user wants an explanation for why the run got no reward for many steps, based on the provided checkpoints (first, last, and `string_seq_compact`), and a suggestion for a prompt change.\n\n2.  **Examine the Data (The Run):**\n    *   **Goal:** Control FrozenLake and get reward as fast as possible.\n    *   **Environment:** FrozenLake (a grid world).\n    *   **Actions:** 0=LEFT, 1=DOWN, 2=RIGHT, 3=UP.\n    *   **Reward:** The sequence shows `r: 0.0` for every step. This confirms the run received no positive reward.\n    *   **Observation (o):** The observation seems to be a single index (0 or 1) or a state"
+    }
+  ],
+  "roles": [
+    {
+      "test": "roles",
+      "variant": "baseline_generate_no_roles",
+      "seed": 11,
+      "action": "LEFT",
+      "normalized_action": 0,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 13.543,
+      "content": "{\n  \"action\": \"LEFT\"\n}"
+    },
+    {
+      "test": "roles",
+      "variant": "baseline_generate_no_roles",
+      "seed": 22,
+      "action": "LEFT",
+      "normalized_action": 0,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 3.019,
+      "content": "{\n  \"action\": \"LEFT\"\n}"
+    },
+    {
+      "test": "roles",
+      "variant": "chat_single_user",
+      "seed": 11,
+      "action": "LEFT",
+      "normalized_action": 0,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 2.754,
+      "content": "{\n  \"action\": \"LEFT\"\n}"
+    },
+    {
+      "test": "roles",
+      "variant": "chat_single_user",
+      "seed": 22,
+      "action": "LEFT",
+      "normalized_action": 0,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 1.947,
+      "content": "{\n  \"action\": \"LEFT\"\n}"
+    },
+    {
+      "test": "roles",
+      "variant": "chat_system_instruction_user_history",
+      "seed": 11,
+      "action": "LEFT",
+      "normalized_action": 0,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 13.995,
+      "content": "{\n  \"action\": \"LEFT\"\n}"
+    },
+    {
+      "test": "roles",
+      "variant": "chat_system_instruction_user_history",
+      "seed": 22,
+      "action": "LEFT",
+      "normalized_action": 0,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 1.816,
+      "content": "{\n  \"action\": \"LEFT\"\n}"
+    },
+    {
+      "test": "roles",
+      "variant": "chat_user_instruction_assistant_history",
+      "seed": 11,
+      "action": "RIGHT",
+      "normalized_action": 2,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "RIGHT"
+      },
+      "elapsed_sec": 13.072,
+      "content": "{\n  \"action\": \"RIGHT\"\n}"
+    },
+    {
+      "test": "roles",
+      "variant": "chat_user_instruction_assistant_history",
+      "seed": 22,
+      "action": "RIGHT",
+      "normalized_action": 2,
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "RIGHT"
+      },
+      "elapsed_sec": 2.3,
+      "content": "{\n  \"action\": \"RIGHT\"\n}"
+    }
+  ]
+}

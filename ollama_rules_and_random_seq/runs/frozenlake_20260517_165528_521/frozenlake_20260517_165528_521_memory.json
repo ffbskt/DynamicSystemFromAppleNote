@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "act": 1,
+      "done": false,
+      "energy_after": 800,
+      "id": "2026-05-17T16:55:29.189+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 1,
+      "n_step": 0,
+      "novelty_rew": 5,
+      "obs": 4,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 2,
+      "done": true,
+      "energy_after": 800,
+      "id": "2026-05-17T16:55:29.191+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 1,
+      "n_step": 1,
+      "novelty_rew": 5,
+      "obs": 5,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 1,
+      "done": false,
+      "energy_after": 799,
+      "id": "2026-05-17T16:55:30.530+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 2,
+      "n_step": 0,
+      "novelty_rew": 0,
+      "obs": 4,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 2,
+      "done": true,
+      "energy_after": 798,
+      "id": "2026-05-17T16:55:30.533+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 2,
+      "n_step": 1,
+      "novelty_rew": 0,
+      "obs": 5,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 1,
+      "done": false,
+      "energy_after": 797,
+      "id": "2026-05-17T16:55:31.797+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 3,
+      "n_step": 0,
+      "novelty_rew": 0,
+      "obs": 4,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 3,
+      "done": false,
+      "energy_after": 800,
+      "id": "2026-05-17T16:55:31.800+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 3,
+      "n_step": 1,
+      "novelty_rew": 5,
+      "obs": 0,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 0,
+      "done": false,
+      "energy_after": 799,
+      "id": "2026-05-17T16:55:31.804+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 3,
+      "n_step": 2,
+      "novelty_rew": 0,
+      "obs": 0,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 1,
+      "done": false,
+      "energy_after": 798,
+      "id": "2026-05-17T16:55:31.808+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 3,
+      "n_step": 3,
+      "novelty_rew": 0,
+      "obs": 4,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    },
+    {
+      "act": 2,
+      "done": true,
+      "energy_after": 797,
+      "id": "2026-05-17T16:55:31.812+04:00",
+      "important_memory_fragments_len": 0,
+      "n_game": 3,
+      "n_step": 4,
+      "novelty_rew": 0,
+      "obs": 5,
+      "reasons_of_action_len": 1,
+      "rew": 0.0
+    }
+  ],
+  "novelty_rew": 15,
+  "open_states": [
+    "0",
+    "4"
+  ],
+  "total_energy": 797
+}

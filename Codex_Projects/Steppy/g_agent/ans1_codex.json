@@ -1,0 +1,872 @@
+{
+  "source_node_id": 2,
+  "edge_type_used_for_paths": "F",
+  "positive_reward_found": false,
+  "positive_reward_node_ids": [],
+  "actions_leading_to_positive_reward": [],
+  "note": "All reward nodes in this saved graph have label 0.0, so no action led to a positive reward. The listed paths are source-to-reward flow paths for the rewards that do exist.",
+  "actions_leading_to_any_reward_node": [
+    {
+      "action_node_id": 3,
+      "action": "0",
+      "reward_node_id": 5,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "action_node_id": 9,
+      "action": "3",
+      "reward_node_id": 11,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "action_node_id": 15,
+      "action": "0",
+      "reward_node_id": 17,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17
+      ]
+    },
+    {
+      "action_node_id": 21,
+      "action": "3",
+      "reward_node_id": 23,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23
+      ]
+    },
+    {
+      "action_node_id": 27,
+      "action": "2",
+      "reward_node_id": 29,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "action_node_id": 33,
+      "action": "0",
+      "reward_node_id": 35,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35
+      ]
+    },
+    {
+      "action_node_id": 39,
+      "action": "0",
+      "reward_node_id": 41,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41
+      ]
+    },
+    {
+      "action_node_id": 45,
+      "action": "2",
+      "reward_node_id": 47,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        43,
+        45,
+        47
+      ]
+    },
+    {
+      "action_node_id": 51,
+      "action": "3",
+      "reward_node_id": 53,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        43,
+        45,
+        47,
+        48,
+        49,
+        51,
+        53
+      ]
+    },
+    {
+      "action_node_id": 57,
+      "action": "0",
+      "reward_node_id": 59,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        43,
+        45,
+        47,
+        48,
+        49,
+        51,
+        53,
+        54,
+        55,
+        57,
+        59
+      ]
+    }
+  ],
+  "paths_from_source_to_reward_nodes": [
+    {
+      "reward_node_id": 5,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 3,
+          "action": "0"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 11,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 9,
+          "action": "3"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 17,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 15,
+          "action": "0"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 23,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        },
+        {
+          "node_id": 21,
+          "action": "3"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 21,
+          "action": "3"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 29,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        },
+        {
+          "node_id": 21,
+          "action": "3"
+        },
+        {
+          "node_id": 27,
+          "action": "2"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 27,
+          "action": "2"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 35,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        },
+        {
+          "node_id": 21,
+          "action": "3"
+        },
+        {
+          "node_id": 27,
+          "action": "2"
+        },
+        {
+          "node_id": 33,
+          "action": "0"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 33,
+          "action": "0"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 41,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        },
+        {
+          "node_id": 21,
+          "action": "3"
+        },
+        {
+          "node_id": 27,
+          "action": "2"
+        },
+        {
+          "node_id": 33,
+          "action": "0"
+        },
+        {
+          "node_id": 39,
+          "action": "0"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 39,
+          "action": "0"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 47,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        43,
+        45,
+        47
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        },
+        {
+          "node_id": 21,
+          "action": "3"
+        },
+        {
+          "node_id": 27,
+          "action": "2"
+        },
+        {
+          "node_id": 33,
+          "action": "0"
+        },
+        {
+          "node_id": 39,
+          "action": "0"
+        },
+        {
+          "node_id": 45,
+          "action": "2"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 45,
+          "action": "2"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 53,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        43,
+        45,
+        47,
+        48,
+        49,
+        51,
+        53
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        },
+        {
+          "node_id": 21,
+          "action": "3"
+        },
+        {
+          "node_id": 27,
+          "action": "2"
+        },
+        {
+          "node_id": 33,
+          "action": "0"
+        },
+        {
+          "node_id": 39,
+          "action": "0"
+        },
+        {
+          "node_id": 45,
+          "action": "2"
+        },
+        {
+          "node_id": 51,
+          "action": "3"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 51,
+          "action": "3"
+        }
+      ]
+    },
+    {
+      "reward_node_id": 59,
+      "reward_label": "0.0",
+      "flow_path_node_ids": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        43,
+        45,
+        47,
+        48,
+        49,
+        51,
+        53,
+        54,
+        55,
+        57,
+        59
+      ],
+      "actions_on_flow_path": [
+        {
+          "node_id": 3,
+          "action": "0"
+        },
+        {
+          "node_id": 9,
+          "action": "3"
+        },
+        {
+          "node_id": 15,
+          "action": "0"
+        },
+        {
+          "node_id": 21,
+          "action": "3"
+        },
+        {
+          "node_id": 27,
+          "action": "2"
+        },
+        {
+          "node_id": 33,
+          "action": "0"
+        },
+        {
+          "node_id": 39,
+          "action": "0"
+        },
+        {
+          "node_id": 45,
+          "action": "2"
+        },
+        {
+          "node_id": 51,
+          "action": "3"
+        },
+        {
+          "node_id": 57,
+          "action": "0"
+        }
+      ],
+      "action_immediately_before_reward": [
+        {
+          "node_id": 57,
+          "action": "0"
+        }
+      ]
+    }
+  ]
+}

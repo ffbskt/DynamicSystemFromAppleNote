@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "objective": "Control the environment and get reward as fast as possible.",
+  "action_space": {
+    "0": "LEFT",
+    "1": "DOWN",
+    "2": "RIGHT",
+    "3": "UP"
+  },
+  "instruction": "You are controlling FrozenLake. At every step, study the visible string_seq window and the current env_return. Think how to move better and get reward faster. Infer useful state/action patterns yourself. You may improve Temporary_instructions: add your ideas and previous important states to help yourself find the best next action and analyze sessions. You can see only 200 lines from full move history, so add important marks or details in Temporary_instructions.",
+  "response_contract": {
+    "format": "json",
+    "required": {
+      "action": "integer action from action_space"
+    },
+    "optional": {
+      "thoughts": "short reasoning about how to get reward faster",
+      "instruction": "edited replacement for the global instruction text",
+      "Temporary_instructions": "object with compact memory/rules to append or rewrite",
+      "temporary_update_mode": "append or rewrite; default append"
+    },
+    "example": {
+      "thoughts": "State 0 needs progress toward lower/right states. Avoid actions that do not change obs.",
+      "action": 1,
+      "Temporary_instructions": {
+        "transition_notes": [
+          "If obs stays the same after an action, avoid repeating that action from that obs.",
+          "Track compact rules like (obs, action) -> next_obs/reward/done."
+        ]
+      }
+    }
+  },
+  "Temporary_instructions": {
+    "Run_1_analysis": "Run_1 got 0 reward after 67 events and about 1410.55 seconds. It repeated no-move actions: obs 13 + DOWN 16 times, obs 0 + LEFT 14 times, obs 4 + LEFT 10 times, obs 8 + LEFT 6 times. For Run_2, explicitly track (obs, action) -> next_obs/reward/done and avoid repeating actions that leave obs unchanged.",
+    "Run_2_rule": [
+      "Before choosing action, check whether the same obs/action already kept obs unchanged.",
+      "Prefer trying an untested action from the current obs before repeating a no-move action.",
+      "Keep compact transition memory here because only a 200-line string_seq window is visible.",
+      "Use string_seq events as transitions: from_obs + action -> obs/reward/done.",
+      "Never repeat an action from the same from_obs when history shows that action left obs unchanged and reward was 0."
+    ]
+  }
+}

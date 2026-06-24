@@ -1,0 +1,23 @@
+[
+  {
+    "prompt": "Explain transformers simply in 3 short sentences.",
+    "response": "Transformers are a type of neural network that uses a mechanism called \"self-attention\" to understand the relationships between different parts of the input. This allows the model to focus on the most relevant parts of the input when processing it, leading to better performance.\n",
+    "elapsed_sec": 3.829,
+    "rss_start_mb": 664.0,
+    "rss_end_mb": 885.0
+  },
+  {
+    "prompt": "What is 17 + 25? Reply with only the number.",
+    "response": "25",
+    "elapsed_sec": 0.249,
+    "rss_start_mb": 885.0,
+    "rss_end_mb": 893.7
+  },
+  {
+    "prompt": "Write a short Python function that returns factorial(n).",
+    "response": "```python\ndef factorial(n):\n    \"\"\"\n    Calculates the factorial of a given number.\n\n    Args:\n        n: The number to calculate the factorial for.\n\n    Returns:\n        The factorial of n.\n    \"\"\"\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n-1)\n```\n\n**Explanation:**\n\n1.  **`def factorial(n):`**:  This defines a function named `factorial` that takes one argument, `n`, which represents the number",
+    "elapsed_sec": 7.092,
+    "rss_start_mb": 893.7,
+    "rss_end_mb": 1109.5
+  }
+]

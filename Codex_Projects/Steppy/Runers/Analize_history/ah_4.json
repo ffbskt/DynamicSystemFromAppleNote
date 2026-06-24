@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-04-28T16:29:16",
+  "comments": "Run_3 after adding required justification; 60-event bounded check still failed.",
+  "target_run": "Runers/Run_3",
+  "latest_run_dir": "Runers/Run_3/runs/20260428_162000",
+  "string_seq_path": "Runers/Run_3/runs/20260428_162000/string_seq.json",
+  "metrics": {
+    "json_file_count": 8,
+    "json_total_bytes": 26938,
+    "string_seq_events": 60,
+    "total_reward": 0.0,
+    "positive_reward_count": 0,
+    "done_count": 5,
+    "execution_time_sec": 535.2097540000001,
+    "mean_step_wall_sec": 9.071351762711865,
+    "episode_count": 6,
+    "episode_lengths": [
+      20,
+      16,
+      6,
+      8,
+      9,
+      1
+    ],
+    "action_counts": {
+      "2": 31,
+      "0": 23,
+      "1": 5,
+      "3": 1
+    },
+    "top_observations": [
+      [
+        "1",
+        30
+      ],
+      [
+        "0",
+        21
+      ],
+      [
+        "5",
+        4
+      ],
+      [
+        "2",
+        3
+      ],
+      [
+        "6",
+        1
+      ]
+    ],
+    "top_stuck_transitions": []
+  },
+  "evidence": [
+    "No positive reward was found.",
+    "Mean wall time per env action was 9.07s."
+  ],
+  "opinion": "Run failed to find reward; need stronger exploration diagnostics.",
+  "next_run_hypothesis": "Add an explicit exploration/memory rule and inspect state-action coverage.",
+  "sample_fragments": {}
+}

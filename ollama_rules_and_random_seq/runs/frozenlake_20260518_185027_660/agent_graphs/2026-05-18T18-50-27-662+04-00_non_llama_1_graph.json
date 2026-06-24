@@ -1,0 +1,163 @@
+{
+  "edges": [
+    {
+      "from": "OBS_0",
+      "to": "ACT_2",
+      "weight": 4.0,
+      "why": "0 act2 -> 1, safe, count 4"
+    },
+    {
+      "from": "OBS_0",
+      "to": "ACT_1",
+      "weight": 2.0,
+      "why": "0 act1 -> 4, safe/new"
+    },
+    {
+      "from": "OBS_0",
+      "to": "ACT_3",
+      "weight": 0.2,
+      "why": "0 act3 -> 0 self-loop"
+    },
+    {
+      "from": "OBS_0",
+      "to": "ACT_0",
+      "weight": 0.1,
+      "why": "0 act0 -> 0 self-loop"
+    },
+    {
+      "from": "OBS_1",
+      "to": "ACT_2",
+      "weight": 3.0,
+      "why": "untried from obs1"
+    },
+    {
+      "from": "OBS_1",
+      "to": "ACT_3",
+      "weight": 3.0,
+      "why": "untried from obs1"
+    },
+    {
+      "from": "OBS_1",
+      "to": "ACT_0",
+      "weight": 0.5,
+      "why": "1 act0 -> 0 backward"
+    },
+    {
+      "from": "OBS_1",
+      "to": "ACT_1",
+      "weight": 0.01,
+      "why": "1 act1 -> 5 terminal_zero"
+    },
+    {
+      "from": "OBS_4",
+      "to": "ACT_2",
+      "weight": 3.0,
+      "why": "untried from obs4"
+    },
+    {
+      "from": "OBS_4",
+      "to": "ACT_3",
+      "weight": 3.0,
+      "why": "untried from obs4"
+    },
+    {
+      "from": "OBS_4",
+      "to": "ACT_1",
+      "weight": 2.0,
+      "why": "4 act1 -> 8 safe/new"
+    },
+    {
+      "from": "OBS_4",
+      "to": "ACT_0",
+      "weight": 0.1,
+      "why": "4 act0 -> 4 self-loop"
+    },
+    {
+      "from": "OBS_8",
+      "to": "ACT_2",
+      "weight": 4.0,
+      "why": "untried from obs8"
+    },
+    {
+      "from": "OBS_8",
+      "to": "ACT_3",
+      "weight": 4.0,
+      "why": "untried from obs8"
+    },
+    {
+      "from": "OBS_8",
+      "to": "ACT_0",
+      "weight": 0.1,
+      "why": "8 act0 -> 8 self-loop"
+    },
+    {
+      "from": "OBS_8",
+      "to": "ACT_1",
+      "weight": 0.01,
+      "why": "8 act1 -> 12 terminal_zero"
+    },
+    {
+      "from": "UNKNOWN_OBS",
+      "to": "ACT_0",
+      "weight": 1.0,
+      "why": "fallback uniform"
+    },
+    {
+      "from": "UNKNOWN_OBS",
+      "to": "ACT_1",
+      "weight": 1.0,
+      "why": "fallback uniform"
+    },
+    {
+      "from": "UNKNOWN_OBS",
+      "to": "ACT_2",
+      "weight": 1.0,
+      "why": "fallback uniform"
+    },
+    {
+      "from": "UNKNOWN_OBS",
+      "to": "ACT_3",
+      "weight": 1.0,
+      "why": "fallback uniform"
+    }
+  ],
+  "name": "non_llama_1_manual_obs_action_graph",
+  "objects": [
+    {
+      "id": "OBS_0",
+      "kind": "observation"
+    },
+    {
+      "id": "OBS_1",
+      "kind": "observation"
+    },
+    {
+      "id": "OBS_4",
+      "kind": "observation"
+    },
+    {
+      "id": "OBS_8",
+      "kind": "observation"
+    },
+    {
+      "id": "ACT_0",
+      "kind": "action"
+    },
+    {
+      "id": "ACT_1",
+      "kind": "action"
+    },
+    {
+      "id": "ACT_2",
+      "kind": "action"
+    },
+    {
+      "id": "ACT_3",
+      "kind": "action"
+    },
+    {
+      "id": "UNKNOWN_OBS",
+      "kind": "fallback"
+    }
+  ]
+}

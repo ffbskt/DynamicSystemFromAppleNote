@@ -1,0 +1,6 @@
+[
+  "repeat=261: observation=0 -> action=0, reward=0.0, done=False",
+  "repeat=24: observation=0 -> action=0, reward=0, done=False",
+  "repeat=2: observation=0 -> action=1, reward=0.0, done=False",
+  "repeat=2: observation=4 -> action=2, reward=0.0, done=True"
+]

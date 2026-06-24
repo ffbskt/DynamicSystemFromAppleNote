@@ -1,0 +1,120 @@
+{
+  "schema_version": 6,
+  "objective": "Control the environment and get reward as fast as possible.",
+  "action_space": {
+    "0": "LEFT",
+    "1": "DOWN",
+    "2": "RIGHT",
+    "3": "UP"
+  },
+  "instruction": "You are controlling FrozenLake. Analyze the recent sequence before choosing. The sequence to analyze is ONLY string_seq_compact; never copy synthetic examples into action_sequence, observation_sequence, or combined_sequence. First extract the action sequence, observation sequence, and combined action:observation sequence. Then find repeated action cycles, observation cycles, and combined cycles. Compare exploration vs exploitation. Then build a compact action_decision_table for every action 0,1,2,3 before choosing. If no positive reward was found, prefer exploration: find a new observation, avoid zero-reward cycles, and avoid actions that recently ended done=true with reward 0. If the same action kept the same observation for the last 2 events, that action must be rejected. You may write natural analysis like a tutorial. At the very end write exactly one machine-readable line: FINAL_ACTION: N, where N is 0, 1, 2, or 3.",
+  "response_contract": {
+    "format": "json",
+    "required": {
+      "analysis": "object with sequences, cycles, exploration_vs_exploitation, next_goal, rejected_actions",
+      "action_decision_table": "compact array with one row for each action 0,1,2,3",
+      "final_action": "write FINAL_ACTION: N at the end"
+    },
+    "optional": {
+      "temporary_memory": "optional compact memory/rules"
+    },
+    "example": {
+      "analysis": {
+        "action_sequence": "2 0 2 0",
+        "observation_sequence": "1 0 1 0",
+        "combined_sequence": "2:1 0:0 2:1 0:0",
+        "cycles": {
+          "action_cycles": [
+            {
+              "pattern": "2 0",
+              "repeat_count": 2,
+              "reward_zero": true,
+              "leads_done_zero": false
+            }
+          ],
+          "observation_cycles": [
+            {
+              "pattern": "1 0",
+              "repeat_count": 2,
+              "reward_zero": true,
+              "leads_done_zero": false
+            }
+          ],
+          "combined_cycles": [
+            {
+              "pattern": "2:1 0:0",
+              "repeat_count": 2,
+              "reward_zero": true,
+              "leads_done_zero": false
+            }
+          ]
+        },
+        "exploration_vs_exploitation": "No positive reward found, so exploration is better than repeating this zero-reward cycle.",
+        "next_goal": "Escape the 2 0 cycle and find a new observation.",
+        "rejected_actions": [
+          {
+            "action": 2,
+            "reason": "Would continue the visible zero-reward cycle."
+          }
+        ]
+      },
+      "action_decision_table": [
+        {
+          "action": 0,
+          "tried": true,
+          "predicted": "continues zero-reward cycle",
+          "risk": "cycle",
+          "value": "low",
+          "decision": "reject"
+        },
+        {
+          "action": 1,
+          "tried": false,
+          "predicted": "unknown, may find a new observation",
+          "risk": "unknown",
+          "value": "high",
+          "decision": "choose"
+        },
+        {
+          "action": 2,
+          "tried": true,
+          "predicted": "continues zero-reward cycle",
+          "risk": "cycle",
+          "value": "low",
+          "decision": "reject"
+        },
+        {
+          "action": 3,
+          "tried": false,
+          "predicted": "unknown alternative",
+          "risk": "unknown",
+          "value": "medium",
+          "decision": "candidate"
+        }
+      ],
+      "FINAL_ACTION": 1,
+      "temporary_memory": {
+        "avoid_cycles": [
+          "Avoid action pattern 2 0 when observations alternate 1 0 with reward 0."
+        ],
+        "terminal_zero_paths": [
+          "If action 1 from observation 1 leads to observation 5 with done=true and reward 0, avoid repeating it in similar context."
+        ],
+        "next_exploration_goal": "Find new observation from current obs."
+      }
+    }
+  },
+  "Temporary_instructions": {
+    "experiment_lesson": "Analyze sequence first, then compare all four actions before choosing.",
+    "policy_rules": [
+      "Extract action, observation, and action:observation sequences before acting.",
+      "If no positive reward exists, prefer exploration over exploitation.",
+      "Avoid repeating visible zero-reward cycles.",
+      "Avoid repeating actions that recently led to done=true with reward 0 in similar context.",
+      "Build an action_decision_table for actions 0,1,2,3.",
+      "The final FINAL_ACTION must be the action whose table row says choose.",
+      "Reject an action if the last 2 events show it keeping the same observation with reward 0.",
+      "Choose a next goal: new observation, escape cycle, avoid terminal path, or test an untried action."
+    ]
+  }
+}

@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ollama Gemma Test</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: Arial, sans-serif;
+      line-height: 1.4;
+    }
+
+    body {
+      margin: 0;
+      background: #f5f7f8;
+      color: #172026;
+      overflow: hidden;
+    }
+
+    main {
+      height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      gap: 12px;
+      padding: 16px;
+      box-sizing: border-box;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .top-actions,
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .status {
+      font-size: 13px;
+      color: #4f5f68;
+    }
+
+    button {
+      border: 1px solid #1f6f8b;
+      background: #237c9c;
+      color: white;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button.icon {
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      font-size: 22px;
+      line-height: 1;
+    }
+
+    button.secondary {
+      border-color: #aab5ba;
+      background: #eef2f4;
+      color: #172026;
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: wait;
+    }
+
+    .workspace {
+      min-height: 0;
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding-bottom: 8px;
+      scroll-snap-type: x proximity;
+    }
+
+    .dialog {
+      min-width: calc((100vw - 44px) / 2);
+      width: calc((100vw - 44px) / 2);
+      height: 100%;
+      background: #ffffff;
+      border: 1px solid #d9e0e4;
+      border-radius: 8px;
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      overflow: hidden;
+      scroll-snap-align: start;
+    }
+
+    .dialog:only-child {
+      min-width: calc(100vw - 32px);
+      width: calc(100vw - 32px);
+    }
+
+    .dialog-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+      padding: 12px;
+      border-bottom: 1px solid #d9e0e4;
+    }
+
+    .dialog-title {
+      font-weight: 800;
+    }
+
+    .dialog-meta {
+      font-size: 12px;
+      color: #53636c;
+    }
+
+    .composer {
+      padding: 12px;
+      border-bottom: 1px solid #d9e0e4;
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 150px;
+      box-sizing: border-box;
+      resize: vertical;
+      border: 1px solid #b8c3c9;
+      border-radius: 6px;
+      padding: 10px;
+      font: 13px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: #fbfcfd;
+      color: #172026;
+    }
+
+    input {
+      width: 82px;
+      border: 1px solid #b8c3c9;
+      border-radius: 6px;
+      padding: 7px;
+      background: #fbfcfd;
+      color: #172026;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+    }
+
+    .chat {
+      min-height: 0;
+      overflow: auto;
+      padding: 12px;
+      display: grid;
+      align-content: start;
+      gap: 10px;
+      background: #f8fafb;
+    }
+
+    .msg {
+      border-radius: 8px;
+      padding: 10px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .user {
+      background: #e8f1f5;
+      border: 1px solid #c4d9e3;
+    }
+
+    .assistant {
+      background: #f7f5ed;
+      border: 1px solid #ded7bd;
+    }
+
+    .error {
+      background: #fbe7e7;
+      border: 1px solid #e4b5b5;
+    }
+
+    .meta {
+      font-size: 12px;
+      font-weight: 700;
+      color: #53636c;
+      margin-bottom: 5px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: #101417;
+        color: #edf2f4;
+      }
+
+      .dialog {
+        background: #171d21;
+        border-color: #344047;
+      }
+
+      .dialog-header,
+      .composer {
+        border-color: #344047;
+      }
+
+      .chat {
+        background: #101417;
+      }
+
+      textarea,
+      input {
+        background: #101417;
+        border-color: #46545c;
+        color: #edf2f4;
+      }
+
+      .status,
+      .meta,
+      .dialog-meta {
+        color: #a9b6bd;
+      }
+
+      button.secondary {
+        background: #263037;
+        border-color: #46545c;
+        color: #edf2f4;
+      }
+
+      .user {
+        background: #132a35;
+        border-color: #245064;
+      }
+
+      .assistant {
+        background: #292513;
+        border-color: #504620;
+      }
+
+      .error {
+        background: #351616;
+        border-color: #6c2e2e;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Ollama Gemma Test</h1>
+        <div id="status" class="status">Checking Ollama...</div>
+      </div>
+      <div class="top-actions">
+        <button id="addDialog" class="icon" title="Add dialog">+</button>
+        <button id="saveAll" class="secondary">Save dialogs</button>
+        <button id="check" class="secondary">Check Ollama</button>
+      </div>
+    </header>
+
+    <section id="workspace" class="workspace" aria-label="Ollama dialogs"></section>
+  </main>
+
+  <template id="dialogTemplate">
+    <article class="dialog">
+      <div class="dialog-header">
+        <div>
+          <div class="dialog-title"></div>
+          <div class="dialog-meta"></div>
+        </div>
+        <button class="secondary reset">Reset</button>
+      </div>
+      <div class="composer">
+        <label>Prompt</label>
+        <textarea spellcheck="false" placeholder="Paste a prompt or log here..."></textarea>
+        <div class="controls">
+          <button class="send">Send</button>
+          <div class="row">
+            <span>Temp</span>
+            <input class="temperature" type="number" min="0" max="2" step="0.1" value="0.2">
+          </div>
+          <div class="row">
+            <span>Tokens</span>
+            <input class="numPredict" type="number" min="32" max="4096" step="32" value="900">
+          </div>
+        </div>
+      </div>
+      <div class="chat"></div>
+    </article>
+  </template>
+
+  <script>
+    const endpoint = "/api/chat";
+    const model = "gemma4:e2b";
+    const dialogs = [];
+    let nextDialogId = 1;
+
+    const workspaceEl = document.getElementById("workspace");
+    const templateEl = document.getElementById("dialogTemplate");
+    const addDialogEl = document.getElementById("addDialog");
+    const saveAllEl = document.getElementById("saveAll");
+    const checkEl = document.getElementById("check");
+    const statusEl = document.getElementById("status");
+
+    function nowIso() {
+      return new Date().toISOString();
+    }
+
+    function setStatus(text) {
+      statusEl.textContent = text;
+    }
+
+    function setDialogStatus(dialog, text) {
+      dialog.metaEl.textContent = text;
+    }
+
+    function createDialog() {
+      const id = nextDialogId++;
+      const node = templateEl.content.firstElementChild.cloneNode(true);
+      const dialog = {
+        id,
+        created_at: nowIso(),
+        messages: [],
+        exchanges: [],
+        node,
+        titleEl: node.querySelector(".dialog-title"),
+        metaEl: node.querySelector(".dialog-meta"),
+        promptEl: node.querySelector("textarea"),
+        sendEl: node.querySelector(".send"),
+        resetEl: node.querySelector(".reset"),
+        chatEl: node.querySelector(".chat"),
+        temperatureEl: node.querySelector(".temperature"),
+        numPredictEl: node.querySelector(".numPredict")
+      };
+
+      dialog.titleEl.textContent = `Dialog ${id}`;
+      setDialogStatus(dialog, "Ready");
+
+      dialog.sendEl.addEventListener("click", () => sendPrompt(dialog));
+      dialog.resetEl.addEventListener("click", () => resetDialog(dialog));
+      dialog.promptEl.addEventListener("keydown", (event) => {
+        if ((event.metaKey || event.ctrlKey) && event.key === "Enter") {
+          sendPrompt(dialog);
+        }
+      });
+
+      dialogs.push(dialog);
+      workspaceEl.append(node);
+      dialog.promptEl.focus();
+      node.scrollIntoView({ behavior: "smooth", inline: "end", block: "nearest" });
+      return dialog;
+    }
+
+    function addMessage(dialog, role, content, metaText) {
+      const box = document.createElement("div");
+      box.className = `msg ${role === "user" ? "user" : role === "error" ? "error" : "assistant"}`;
+
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      meta.textContent = metaText || (role === "user" ? "You" : role === "error" ? "Error" : "Gemma");
+
+      const body = document.createElement("div");
+      body.textContent = content;
+
+      box.append(meta, body);
+      dialog.chatEl.append(box);
+      box.scrollIntoView({ behavior: "smooth", block: "end" });
+    }
+
+    async function checkOllama() {
+      setStatus("Checking Ollama...");
+      try {
+        const response = await fetch("/api/health", { cache: "no-store" });
+        const data = await response.json();
+        if (!response.ok || !data.ok) {
+          throw new Error(data.error || `${response.status} ${response.statusText}`);
+        }
+        const names = (data.ollama.models || []).map((item) => item.name).join(", ");
+        setStatus(names ? `Ollama ready: ${names}` : "Ollama ready");
+      } catch (error) {
+        setStatus(`Ollama not ready: ${error.message}`);
+      }
+    }
+
+    async function sendPrompt(dialog) {
+      const text = dialog.promptEl.value.trim();
+      if (!text) return;
+
+      dialog.sendEl.disabled = true;
+      setDialogStatus(dialog, "Sending...");
+      addMessage(dialog, "user", text);
+      const userMessage = { role: "user", content: text };
+      dialog.messages.push(userMessage);
+      dialog.promptEl.value = "";
+
+      const payload = {
+        model,
+        messages: dialog.messages,
+        stream: false,
+        think: false,
+        keep_alive: "30s",
+        options: {
+          temperature: Number(dialog.temperatureEl.value),
+          num_predict: Number(dialog.numPredictEl.value)
+        }
+      };
+
+      const started = performance.now();
+      const startedAt = nowIso();
+      try {
+        const response = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        if (!response.ok) {
+          throw new Error(`${response.status} ${response.statusText}`);
+        }
+
+        const data = await response.json();
+        const elapsedMs = Math.round(performance.now() - started);
+        const answer = (data.message && data.message.content || "").trim();
+        const assistantMessage = { role: "assistant", content: answer };
+        dialog.messages.push(assistantMessage);
+        dialog.exchanges.push({
+          dialog_number: dialog.id,
+          started_at: startedAt,
+          finished_at: nowIso(),
+          elapsed_ms: elapsedMs,
+          model,
+          temperature: Number(dialog.temperatureEl.value),
+          num_predict: Number(dialog.numPredictEl.value),
+          user: userMessage,
+          assistant: assistantMessage,
+          ollama_done_reason: data.done_reason || null,
+          ollama_eval_count: data.eval_count || null
+        });
+        addMessage(dialog, "assistant", answer || "[empty response]", `Gemma - ${elapsedMs} ms`);
+        setDialogStatus(dialog, `Done in ${elapsedMs} ms`);
+      } catch (error) {
+        dialog.messages.pop();
+        addMessage(dialog, "error", error.message);
+        setDialogStatus(dialog, "Error");
+      } finally {
+        dialog.sendEl.disabled = false;
+        dialog.promptEl.focus();
+      }
+    }
+
+    function resetDialog(dialog) {
+      dialog.messages.length = 0;
+      dialog.exchanges.length = 0;
+      dialog.chatEl.textContent = "";
+      setDialogStatus(dialog, "History cleared");
+      dialog.promptEl.focus();
+    }
+
+    async function saveDialogs() {
+      const payload = {
+        saved_at: nowIso(),
+        model,
+        dialogs: dialogs.map((dialog) => ({
+          dialog_number: dialog.id,
+          created_at: dialog.created_at,
+          temperature: Number(dialog.temperatureEl.value),
+          num_predict: Number(dialog.numPredictEl.value),
+          messages: dialog.messages,
+          exchanges: dialog.exchanges
+        }))
+      };
+
+      saveAllEl.disabled = true;
+      setStatus("Saving dialogs...");
+      try {
+        const response = await fetch("/api/save-dialogs", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await response.json();
+        if (!response.ok || !data.ok) {
+          throw new Error(data.error || `${response.status} ${response.statusText}`);
+        }
+        setStatus(`Saved: ${data.path}`);
+      } catch (error) {
+        setStatus(`Save failed: ${error.message}`);
+      } finally {
+        saveAllEl.disabled = false;
+      }
+    }
+
+    addDialogEl.addEventListener("click", createDialog);
+    saveAllEl.addEventListener("click", saveDialogs);
+    checkEl.addEventListener("click", checkOllama);
+
+    createDialog();
+    checkOllama();
+  </script>
+</body>
+</html>

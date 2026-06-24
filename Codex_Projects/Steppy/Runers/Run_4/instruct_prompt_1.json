@@ -1,0 +1,65 @@
+{
+  "schema_version": 4,
+  "objective": "Control the environment and get reward as fast as possible.",
+  "action_space": {
+    "0": "LEFT",
+    "1": "DOWN",
+    "2": "RIGHT",
+    "3": "UP"
+  },
+  "instruction": "You are controlling FrozenLake. Study current_env_return and the compact string_seq events. First look for simple cycles, especially 2-step cycles. A cycle is a contiguous pattern that repeats at least two times in a row. Check action_cycles using only action values, observation_cycles using only observation values, and event_cycles using action+observation+reward+done. If the current action would continue a visible zero-reward cycle, reject it and choose an action outside that cycle. Return JSON only.",
+  "response_contract": {
+    "format": "json",
+    "required": {
+      "action": "integer action from action_space",
+      "cycle_warnings": "array with at most 3 strongest cycle warnings",
+      "justification": "object with current_obs, rejected_actions, why_action"
+    },
+    "optional": {
+      "thoughts": "short reasoning about how to get reward faster",
+      "Temporary_instructions": "object with compact memory/rules to append or rewrite",
+      "temporary_update_mode": "append or rewrite; default append"
+    },
+    "example": {
+      "thoughts": "Recent actions 2,0,2,0 and observations 1,0,1,0 form a zero-reward loop.",
+      "cycle_warnings": [
+        {
+          "type": "action",
+          "pattern": [
+            2,
+            0
+          ],
+          "repeat_count": 2,
+          "avoid_next_actions": [
+            2,
+            0
+          ],
+          "reason": "Continuing this pattern repeats a zero-reward cycle."
+        }
+      ],
+      "action": 1,
+      "justification": {
+        "current_obs": 1,
+        "rejected_actions": [
+          0,
+          2
+        ],
+        "why_action": "Trying DOWN because LEFT/RIGHT continue the visible loop."
+      },
+      "Temporary_instructions": {
+        "cycle_memory": [
+          "When actions 2,0 repeat with observations 1,0 and reward 0, choose 1 or 3 instead."
+        ]
+      }
+    }
+  },
+  "Temporary_instructions": {
+    "experiment_lesson": "Use think:false. Gemma needs explicit cycle definitions and a tiny example.",
+    "policy_rules": [
+      "Check for action, observation, and event cycles before choosing action.",
+      "Ask for at most 1-3 strongest cycle warnings, not exhaustive cycle lists.",
+      "Avoid actions that continue visible zero-reward cycles.",
+      "If a cycle is visible, try an action outside the cycle."
+    ]
+  }
+}

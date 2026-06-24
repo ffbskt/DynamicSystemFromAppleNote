@@ -1,0 +1,1262 @@
+{
+  "action_graph": {
+    "edges": [
+      {
+        "from": "a:0",
+        "role": "cycle",
+        "template_from": "x:0",
+        "template_to": "x:1",
+        "to": "a:1",
+        "type": "N",
+        "weight": 0.809833
+      },
+      {
+        "from": "a:1",
+        "role": "cycle",
+        "template_from": "x:1",
+        "template_to": "x:2",
+        "to": "a:2",
+        "type": "N",
+        "weight": 0.15999
+      },
+      {
+        "from": "a:2",
+        "role": "cycle",
+        "template_from": "x:2",
+        "template_to": "x:3",
+        "to": "a:3",
+        "type": "N",
+        "weight": 0.293664
+      },
+      {
+        "from": "a:3",
+        "role": "cycle",
+        "template_from": "x:3",
+        "template_to": "x:0",
+        "to": "a:0",
+        "type": "N",
+        "weight": 0.670889
+      },
+      {
+        "from": "a:0",
+        "role": "extra",
+        "template_from": "x:0",
+        "template_to": "x:3",
+        "to": "a:3",
+        "type": "N",
+        "weight": 0.196718
+      },
+      {
+        "from": "a:1",
+        "role": "self_loop",
+        "template_from": "x:1",
+        "template_to": "x:1",
+        "to": "a:1",
+        "type": "N",
+        "weight": 0.245449
+      },
+      {
+        "from": "a:1",
+        "role": "extra",
+        "template_from": "x:1",
+        "template_to": "x:3",
+        "to": "a:3",
+        "type": "N",
+        "weight": 0.348978
+      }
+    ],
+    "nodes": [
+      {
+        "id": "a:0",
+        "label": "3",
+        "template_id": "x:0",
+        "type": "act_option"
+      },
+      {
+        "id": "a:1",
+        "label": "3",
+        "template_id": "x:1",
+        "type": "act_option"
+      },
+      {
+        "id": "a:2",
+        "label": "3",
+        "template_id": "x:2",
+        "type": "act_option"
+      },
+      {
+        "id": "a:3",
+        "label": "2",
+        "template_id": "x:3",
+        "type": "act_option"
+      }
+    ],
+    "pointer": "a:3"
+  },
+  "memory_graph": {
+    "edges": [
+      {
+        "from": "m:0",
+        "role": "act_obs",
+        "to": "m:1",
+        "type": "N"
+      },
+      {
+        "from": "m:1",
+        "role": "obs_rew",
+        "to": "m:2",
+        "type": "N"
+      },
+      {
+        "from": "m:2",
+        "role": "rew_done",
+        "to": "m:3",
+        "type": "N"
+      },
+      {
+        "from": "m:1",
+        "role": "next_action",
+        "to": "m:4",
+        "type": "N"
+      },
+      {
+        "from": "m:4",
+        "role": "act_obs",
+        "to": "m:5",
+        "type": "N"
+      },
+      {
+        "from": "m:5",
+        "role": "obs_rew",
+        "to": "m:6",
+        "type": "N"
+      },
+      {
+        "from": "m:6",
+        "role": "rew_done",
+        "to": "m:7",
+        "type": "N"
+      },
+      {
+        "from": "m:5",
+        "role": "next_action",
+        "to": "m:8",
+        "type": "N"
+      },
+      {
+        "from": "m:8",
+        "role": "act_obs",
+        "to": "m:9",
+        "type": "N"
+      },
+      {
+        "from": "m:9",
+        "role": "obs_rew",
+        "to": "m:10",
+        "type": "N"
+      },
+      {
+        "from": "m:10",
+        "role": "rew_done",
+        "to": "m:11",
+        "type": "N"
+      },
+      {
+        "from": "m:9",
+        "role": "next_action",
+        "to": "m:12",
+        "type": "N"
+      },
+      {
+        "from": "m:12",
+        "role": "act_obs",
+        "to": "m:13",
+        "type": "N"
+      },
+      {
+        "from": "m:13",
+        "role": "obs_rew",
+        "to": "m:14",
+        "type": "N"
+      },
+      {
+        "from": "m:14",
+        "role": "rew_done",
+        "to": "m:15",
+        "type": "N"
+      },
+      {
+        "from": "m:13",
+        "role": "next_action",
+        "to": "m:16",
+        "type": "N"
+      },
+      {
+        "from": "m:16",
+        "role": "act_obs",
+        "to": "m:17",
+        "type": "N"
+      },
+      {
+        "from": "m:17",
+        "role": "obs_rew",
+        "to": "m:18",
+        "type": "N"
+      },
+      {
+        "from": "m:18",
+        "role": "rew_done",
+        "to": "m:19",
+        "type": "N"
+      },
+      {
+        "from": "m:17",
+        "role": "next_action",
+        "to": "m:20",
+        "type": "N"
+      },
+      {
+        "from": "m:20",
+        "role": "act_obs",
+        "to": "m:21",
+        "type": "N"
+      },
+      {
+        "from": "m:21",
+        "role": "obs_rew",
+        "to": "m:22",
+        "type": "N"
+      },
+      {
+        "from": "m:22",
+        "role": "rew_done",
+        "to": "m:23",
+        "type": "N"
+      },
+      {
+        "from": "m:21",
+        "role": "next_action",
+        "to": "m:24",
+        "type": "N"
+      },
+      {
+        "from": "m:24",
+        "role": "act_obs",
+        "to": "m:25",
+        "type": "N"
+      },
+      {
+        "from": "m:25",
+        "role": "obs_rew",
+        "to": "m:26",
+        "type": "N"
+      },
+      {
+        "from": "m:26",
+        "role": "rew_done",
+        "to": "m:27",
+        "type": "N"
+      },
+      {
+        "from": "m:25",
+        "role": "next_action",
+        "to": "m:28",
+        "type": "N"
+      },
+      {
+        "from": "m:28",
+        "role": "act_obs",
+        "to": "m:29",
+        "type": "N"
+      },
+      {
+        "from": "m:29",
+        "role": "obs_rew",
+        "to": "m:30",
+        "type": "N"
+      },
+      {
+        "from": "m:30",
+        "role": "rew_done",
+        "to": "m:31",
+        "type": "N"
+      },
+      {
+        "from": "m:29",
+        "role": "next_action",
+        "to": "m:32",
+        "type": "N"
+      },
+      {
+        "from": "m:32",
+        "role": "act_obs",
+        "to": "m:33",
+        "type": "N"
+      },
+      {
+        "from": "m:33",
+        "role": "obs_rew",
+        "to": "m:34",
+        "type": "N"
+      },
+      {
+        "from": "m:34",
+        "role": "rew_done",
+        "to": "m:35",
+        "type": "N"
+      },
+      {
+        "from": "m:33",
+        "role": "next_action",
+        "to": "m:36",
+        "type": "N"
+      },
+      {
+        "from": "m:36",
+        "role": "act_obs",
+        "to": "m:37",
+        "type": "N"
+      },
+      {
+        "from": "m:37",
+        "role": "obs_rew",
+        "to": "m:38",
+        "type": "N"
+      },
+      {
+        "from": "m:38",
+        "role": "rew_done",
+        "to": "m:39",
+        "type": "N"
+      },
+      {
+        "from": "m:37",
+        "role": "next_action",
+        "to": "m:40",
+        "type": "N"
+      },
+      {
+        "from": "m:40",
+        "role": "act_obs",
+        "to": "m:41",
+        "type": "N"
+      },
+      {
+        "from": "m:41",
+        "role": "obs_rew",
+        "to": "m:42",
+        "type": "N"
+      },
+      {
+        "from": "m:42",
+        "role": "rew_done",
+        "to": "m:43",
+        "type": "N"
+      },
+      {
+        "from": "m:41",
+        "role": "next_action",
+        "to": "m:44",
+        "type": "N"
+      },
+      {
+        "from": "m:44",
+        "role": "act_obs",
+        "to": "m:45",
+        "type": "N"
+      },
+      {
+        "from": "m:45",
+        "role": "obs_rew",
+        "to": "m:46",
+        "type": "N"
+      },
+      {
+        "from": "m:46",
+        "role": "rew_done",
+        "to": "m:47",
+        "type": "N"
+      },
+      {
+        "from": "m:45",
+        "role": "next_action",
+        "to": "m:48",
+        "type": "N"
+      },
+      {
+        "from": "m:48",
+        "role": "act_obs",
+        "to": "m:49",
+        "type": "N"
+      },
+      {
+        "from": "m:49",
+        "role": "obs_rew",
+        "to": "m:50",
+        "type": "N"
+      },
+      {
+        "from": "m:50",
+        "role": "rew_done",
+        "to": "m:51",
+        "type": "N"
+      },
+      {
+        "from": "m:49",
+        "role": "next_action",
+        "to": "m:52",
+        "type": "N"
+      },
+      {
+        "from": "m:52",
+        "role": "act_obs",
+        "to": "m:53",
+        "type": "N"
+      },
+      {
+        "from": "m:53",
+        "role": "obs_rew",
+        "to": "m:54",
+        "type": "N"
+      },
+      {
+        "from": "m:54",
+        "role": "rew_done",
+        "to": "m:55",
+        "type": "N"
+      },
+      {
+        "from": "m:53",
+        "role": "next_action",
+        "to": "m:56",
+        "type": "N"
+      },
+      {
+        "from": "m:56",
+        "role": "act_obs",
+        "to": "m:57",
+        "type": "N"
+      },
+      {
+        "from": "m:57",
+        "role": "obs_rew",
+        "to": "m:58",
+        "type": "N"
+      },
+      {
+        "from": "m:58",
+        "role": "rew_done",
+        "to": "m:59",
+        "type": "N"
+      },
+      {
+        "from": "m:57",
+        "role": "next_action",
+        "to": "m:60",
+        "type": "N"
+      },
+      {
+        "from": "m:60",
+        "role": "act_obs",
+        "to": "m:61",
+        "type": "N"
+      },
+      {
+        "from": "m:61",
+        "role": "obs_rew",
+        "to": "m:62",
+        "type": "N"
+      },
+      {
+        "from": "m:62",
+        "role": "rew_done",
+        "to": "m:63",
+        "type": "N"
+      },
+      {
+        "from": "m:61",
+        "role": "next_action",
+        "to": "m:64",
+        "type": "N"
+      },
+      {
+        "from": "m:64",
+        "role": "act_obs",
+        "to": "m:65",
+        "type": "N"
+      },
+      {
+        "from": "m:65",
+        "role": "obs_rew",
+        "to": "m:66",
+        "type": "N"
+      },
+      {
+        "from": "m:66",
+        "role": "rew_done",
+        "to": "m:67",
+        "type": "N"
+      },
+      {
+        "from": "m:65",
+        "role": "next_action",
+        "to": "m:68",
+        "type": "N"
+      },
+      {
+        "from": "m:68",
+        "role": "act_obs",
+        "to": "m:69",
+        "type": "N"
+      },
+      {
+        "from": "m:69",
+        "role": "obs_rew",
+        "to": "m:70",
+        "type": "N"
+      },
+      {
+        "from": "m:70",
+        "role": "rew_done",
+        "to": "m:71",
+        "type": "N"
+      },
+      {
+        "from": "m:69",
+        "role": "next_action",
+        "to": "m:72",
+        "type": "N"
+      },
+      {
+        "from": "m:72",
+        "role": "act_obs",
+        "to": "m:73",
+        "type": "N"
+      },
+      {
+        "from": "m:73",
+        "role": "obs_rew",
+        "to": "m:74",
+        "type": "N"
+      },
+      {
+        "from": "m:74",
+        "role": "rew_done",
+        "to": "m:75",
+        "type": "N"
+      },
+      {
+        "from": "m:73",
+        "role": "next_action",
+        "to": "m:76",
+        "type": "N"
+      },
+      {
+        "from": "m:76",
+        "role": "act_obs",
+        "to": "m:77",
+        "type": "N"
+      },
+      {
+        "from": "m:77",
+        "role": "obs_rew",
+        "to": "m:78",
+        "type": "N"
+      },
+      {
+        "from": "m:78",
+        "role": "rew_done",
+        "to": "m:79",
+        "type": "N"
+      }
+    ],
+    "nodes": [
+      {
+        "game": 1,
+        "id": "m:0",
+        "label": "3",
+        "source_option_id": "a:0",
+        "step": 0,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:1",
+        "label": "0",
+        "step": 0,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:2",
+        "label": "0.0",
+        "step": 0,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:3",
+        "label": "False",
+        "step": 0,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:4",
+        "label": "3",
+        "source_option_id": "a:1",
+        "step": 1,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:5",
+        "label": "0",
+        "step": 1,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:6",
+        "label": "0.0",
+        "step": 1,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:7",
+        "label": "False",
+        "step": 1,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:8",
+        "label": "2",
+        "source_option_id": "a:3",
+        "step": 2,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:9",
+        "label": "1",
+        "step": 2,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:10",
+        "label": "0.0",
+        "step": 2,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:11",
+        "label": "False",
+        "step": 2,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:12",
+        "label": "3",
+        "source_option_id": "a:0",
+        "step": 3,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:13",
+        "label": "1",
+        "step": 3,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:14",
+        "label": "0.0",
+        "step": 3,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:15",
+        "label": "False",
+        "step": 3,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:16",
+        "label": "3",
+        "source_option_id": "a:1",
+        "step": 4,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:17",
+        "label": "1",
+        "step": 4,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:18",
+        "label": "0.0",
+        "step": 4,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:19",
+        "label": "False",
+        "step": 4,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:20",
+        "label": "3",
+        "source_option_id": "a:2",
+        "step": 5,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:21",
+        "label": "1",
+        "step": 5,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:22",
+        "label": "0.0",
+        "step": 5,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:23",
+        "label": "False",
+        "step": 5,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:24",
+        "label": "2",
+        "source_option_id": "a:3",
+        "step": 6,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:25",
+        "label": "2",
+        "step": 6,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:26",
+        "label": "0.0",
+        "step": 6,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:27",
+        "label": "False",
+        "step": 6,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:28",
+        "label": "3",
+        "source_option_id": "a:0",
+        "step": 7,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:29",
+        "label": "2",
+        "step": 7,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:30",
+        "label": "0.0",
+        "step": 7,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:31",
+        "label": "False",
+        "step": 7,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:32",
+        "label": "2",
+        "source_option_id": "a:3",
+        "step": 8,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:33",
+        "label": "3",
+        "step": 8,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:34",
+        "label": "0.0",
+        "step": 8,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:35",
+        "label": "False",
+        "step": 8,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:36",
+        "label": "3",
+        "source_option_id": "a:0",
+        "step": 9,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:37",
+        "label": "3",
+        "step": 9,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:38",
+        "label": "0.0",
+        "step": 9,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:39",
+        "label": "False",
+        "step": 9,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:40",
+        "label": "3",
+        "source_option_id": "a:1",
+        "step": 10,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:41",
+        "label": "3",
+        "step": 10,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:42",
+        "label": "0.0",
+        "step": 10,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:43",
+        "label": "False",
+        "step": 10,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:44",
+        "label": "2",
+        "source_option_id": "a:3",
+        "step": 11,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:45",
+        "label": "3",
+        "step": 11,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:46",
+        "label": "0.0",
+        "step": 11,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:47",
+        "label": "False",
+        "step": 11,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:48",
+        "label": "3",
+        "source_option_id": "a:0",
+        "step": 12,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:49",
+        "label": "3",
+        "step": 12,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:50",
+        "label": "0.0",
+        "step": 12,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:51",
+        "label": "False",
+        "step": 12,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:52",
+        "label": "3",
+        "source_option_id": "a:1",
+        "step": 13,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:53",
+        "label": "3",
+        "step": 13,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:54",
+        "label": "0.0",
+        "step": 13,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:55",
+        "label": "False",
+        "step": 13,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:56",
+        "label": "3",
+        "source_option_id": "a:2",
+        "step": 14,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:57",
+        "label": "3",
+        "step": 14,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:58",
+        "label": "0.0",
+        "step": 14,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:59",
+        "label": "False",
+        "step": 14,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:60",
+        "label": "2",
+        "source_option_id": "a:3",
+        "step": 15,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:61",
+        "label": "3",
+        "step": 15,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:62",
+        "label": "0.0",
+        "step": 15,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:63",
+        "label": "False",
+        "step": 15,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:64",
+        "label": "3",
+        "source_option_id": "a:0",
+        "step": 16,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:65",
+        "label": "3",
+        "step": 16,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:66",
+        "label": "0.0",
+        "step": 16,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:67",
+        "label": "False",
+        "step": 16,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:68",
+        "label": "3",
+        "source_option_id": "a:1",
+        "step": 17,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:69",
+        "label": "3",
+        "step": 17,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:70",
+        "label": "0.0",
+        "step": 17,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:71",
+        "label": "False",
+        "step": 17,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:72",
+        "label": "3",
+        "source_option_id": "a:1",
+        "step": 18,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:73",
+        "label": "3",
+        "step": 18,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:74",
+        "label": "0.0",
+        "step": 18,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:75",
+        "label": "False",
+        "step": 18,
+        "type": "done"
+      },
+      {
+        "game": 1,
+        "id": "m:76",
+        "label": "2",
+        "source_option_id": "a:3",
+        "step": 19,
+        "type": "act"
+      },
+      {
+        "game": 1,
+        "id": "m:77",
+        "label": "3",
+        "step": 19,
+        "type": "obs"
+      },
+      {
+        "game": 1,
+        "id": "m:78",
+        "label": "0.0",
+        "step": 19,
+        "type": "rew"
+      },
+      {
+        "game": 1,
+        "id": "m:79",
+        "label": "False",
+        "step": 19,
+        "type": "done"
+      }
+    ],
+    "state": {
+      "current_obs": 3,
+      "game": 1,
+      "last_action_id": "m:76",
+      "last_event_end_id": "m:77",
+      "previous_done": false,
+      "step": 20
+    }
+  },
+  "summary": {
+    "action_counts": {
+      "2": 6,
+      "3": 14
+    },
+    "actions": 20,
+    "edge_count": 79,
+    "elapsed_seconds": 0.0002120410000000031,
+    "events": 20,
+    "games": 1,
+    "node_count": 80,
+    "open_state_count": 4,
+    "open_states": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "steps_per_second": 94321.38124230554,
+    "terminal_count": 0,
+    "total_reward": 0.0
+  },
+  "x_graph": {
+    "edges": [
+      {
+        "from": "x:0",
+        "role": "cycle",
+        "to": "x:1",
+        "type": "N",
+        "weight": 0.809833
+      },
+      {
+        "from": "x:1",
+        "role": "cycle",
+        "to": "x:2",
+        "type": "N",
+        "weight": 0.15999
+      },
+      {
+        "from": "x:2",
+        "role": "cycle",
+        "to": "x:3",
+        "type": "N",
+        "weight": 0.293664
+      },
+      {
+        "from": "x:3",
+        "role": "cycle",
+        "to": "x:0",
+        "type": "N",
+        "weight": 0.670889
+      },
+      {
+        "from": "x:0",
+        "role": "extra",
+        "to": "x:3",
+        "type": "N",
+        "weight": 0.196718
+      },
+      {
+        "from": "x:1",
+        "role": "self_loop",
+        "to": "x:1",
+        "type": "N",
+        "weight": 0.245449
+      },
+      {
+        "from": "x:1",
+        "role": "extra",
+        "to": "x:3",
+        "type": "N",
+        "weight": 0.348978
+      }
+    ],
+    "nodes": [
+      {
+        "id": "x:0",
+        "label": "$X",
+        "type": "$X"
+      },
+      {
+        "id": "x:1",
+        "label": "$X",
+        "type": "$X"
+      },
+      {
+        "id": "x:2",
+        "label": "$X",
+        "type": "$X"
+      },
+      {
+        "id": "x:3",
+        "label": "$X",
+        "type": "$X"
+      }
+    ],
+    "pointer": null
+  }
+}

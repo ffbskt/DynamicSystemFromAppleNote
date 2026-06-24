@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-04-28T22:38:37",
+  "comments": "Run_6 natural-analysis probe after separating synthetic examples from real string_seq. Probe used real history correctly but still favored DOWN into terminal path.",
+  "target_run": "Runers/Run_6",
+  "latest_run_dir": "Runers/Run_6/runs/20260428_223623",
+  "string_seq_path": "Runers/Run_6/runs/20260428_223623/string_seq.json",
+  "metrics": {
+    "json_file_count": 11,
+    "json_total_bytes": 61223,
+    "string_seq_events": 5,
+    "total_reward": 0.0,
+    "positive_reward_count": 0,
+    "done_count": 1,
+    "execution_time_sec": 59.722723,
+    "mean_step_wall_sec": 14.93068075,
+    "episode_count": 2,
+    "episode_lengths": [
+      4,
+      1
+    ],
+    "action_counts": {
+      "0": 1,
+      "1": 4
+    },
+    "top_observations": [
+      [
+        "4",
+        2
+      ],
+      [
+        "0",
+        1
+      ],
+      [
+        "8",
+        1
+      ],
+      [
+        "12",
+        1
+      ]
+    ],
+    "top_stuck_transitions": []
+  },
+  "evidence": [
+    "No positive reward was found.",
+    "Mean wall time per env action was 14.93s."
+  ],
+  "opinion": "Run failed to find reward; need stronger exploration diagnostics.",
+  "next_run_hypothesis": "Add an explicit exploration/memory rule and inspect state-action coverage.",
+  "sample_fragments": {}
+}

@@ -1,0 +1,47 @@
+{
+  "program_name": "frozenlake_min_rule_program",
+  "status_words": ["DONE", "PASS", "DENY", "ERROR"],
+  "allowed_actions": [0, 1, 2, 3],
+  "rules": [
+    {
+      "id": "R1",
+      "name": "READ_STATE",
+      "input": ["obs", "actions"],
+      "task": "Check that obs exists and action facts for 0,1,2,3 exist.",
+      "output": ["R1 DONE OBS <obs> ACTIONS 0 1 2 3"]
+    },
+    {
+      "id": "R2",
+      "name": "CLASSIFY_ACTIONS",
+      "input": ["actions"],
+      "task": "Classify every action as UNKNOWN, SAFE, HOLE, or SELF.",
+      "output": [
+        "R2 DONE A <act> UNKNOWN",
+        "R2 DONE A <act> SAFE COUNT <count> TO <obs>",
+        "R2 DENY A <act> HOLE",
+        "R2 DENY A <act> SELF"
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "PICK_UNKNOWN",
+      "input": ["mode", "R2 facts"],
+      "task": "If mode is EXPLORE and UNKNOWN actions exist, pick the smallest UNKNOWN action. Otherwise pass.",
+      "output": ["R3 DONE PICK <act> UNKNOWN", "R3 PASS NO_UNKNOWN"]
+    },
+    {
+      "id": "R4",
+      "name": "PICK_SAFE_LOW_COUNT",
+      "input": ["R2 facts", "R3 pick if any"],
+      "task": "If R3 picked an action, keep it. Otherwise pick the SAFE action with smallest COUNT.",
+      "output": ["R4 DONE KEEP <act>", "R4 DONE PICK <act> LOW_COUNT_SAFE", "R4 ERROR NO_SAFE_ACTION"]
+    },
+    {
+      "id": "R5",
+      "name": "FINAL_CHECK",
+      "input": ["R4 pick", "allowed_actions"],
+      "task": "Check final action is legal and emit final choice.",
+      "output": ["R5 DONE CHOOSE <act>"]
+    }
+  ]
+}

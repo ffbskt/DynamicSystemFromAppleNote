@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-04-28T22:34:22",
+  "comments": "Run_6 second 250-cap attempt stopped at 8 events because JSON parsing failed on most events. Switched to natural analysis plus FINAL_ACTION line.",
+  "target_run": "Runers/Run_6",
+  "latest_run_dir": "Runers/Run_6/runs/20260428_222947",
+  "string_seq_path": "Runers/Run_6/runs/20260428_222947/string_seq.json",
+  "metrics": {
+    "json_file_count": 7,
+    "json_total_bytes": 40446,
+    "string_seq_events": 9,
+    "total_reward": 0.0,
+    "positive_reward_count": 0,
+    "done_count": 1,
+    "execution_time_sec": 171.873729,
+    "mean_step_wall_sec": 21.484216125,
+    "episode_count": 2,
+    "episode_lengths": [
+      6,
+      3
+    ],
+    "action_counts": {
+      "2": 6,
+      "1": 1,
+      "0": 2
+    },
+    "top_observations": [
+      [
+        "3",
+        3
+      ],
+      [
+        "1",
+        2
+      ],
+      [
+        "0",
+        2
+      ],
+      [
+        "2",
+        1
+      ],
+      [
+        "7",
+        1
+      ]
+    ],
+    "top_stuck_transitions": [
+      {
+        "obs": "3",
+        "action": "2",
+        "count": 2
+      }
+    ]
+  },
+  "evidence": [
+    "No positive reward was found.",
+    "Strongest stuck loop: obs 3 + action 2 repeated 2 times without changing obs.",
+    "Mean wall time per env action was 21.48s."
+  ],
+  "opinion": "Run failed because the LLM did not build a reliable transition map. It repeated actions after evidence showed those actions kept the same observation.",
+  "next_run_hypothesis": "Make the next runner ask/force the model to maintain compact rules like (obs, action) -> next_obs/reward/done and forbid repeating no-move actions.",
+  "sample_fragments": {}
+}

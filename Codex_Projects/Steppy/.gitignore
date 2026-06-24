@@ -1,0 +1,9 @@
+.mplconfig/
+__pycache__/
+outputs/*.png
+.venv/
+checkpoints/
+runs/
+Manual_steps/log_history.json
+Manual_steps/g_space
+Manual_steps/q_space

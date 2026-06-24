@@ -1,0 +1,87 @@
+{
+  "created_at": "2026-04-28T12:50:36",
+  "comments": "First iteration: inspect Run_1 zero-reward behavior.",
+  "target_run": "Runers/Run_1",
+  "latest_run_dir": "Runers/Run_1/runs/20260428_102033",
+  "string_seq_path": "Runers/Run_1/runs/20260428_102033/string_seq.json",
+  "metrics": {
+    "json_file_count": 71,
+    "json_total_bytes": 736518,
+    "string_seq_events": 67,
+    "total_reward": 0.0,
+    "positive_reward_count": 0,
+    "done_count": 3,
+    "execution_time_sec": 1410.551837,
+    "mean_step_wall_sec": 21.37199753030303,
+    "episode_count": 4,
+    "episode_lengths": [
+      28,
+      25,
+      8,
+      6
+    ],
+    "action_counts": {
+      "2": 3,
+      "3": 1,
+      "0": 35,
+      "1": 28
+    },
+    "top_observations": [
+      [
+        "13",
+        17
+      ],
+      [
+        "0",
+        16
+      ],
+      [
+        "4",
+        13
+      ],
+      [
+        "8",
+        8
+      ],
+      [
+        "14",
+        3
+      ]
+    ],
+    "top_stuck_transitions": [
+      {
+        "obs": "13",
+        "action": "1",
+        "count": 16
+      },
+      {
+        "obs": "0",
+        "action": "0",
+        "count": 14
+      },
+      {
+        "obs": "4",
+        "action": "0",
+        "count": 10
+      },
+      {
+        "obs": "8",
+        "action": "0",
+        "count": 6
+      },
+      {
+        "obs": "14",
+        "action": "1",
+        "count": 2
+      }
+    ]
+  },
+  "evidence": [
+    "No positive reward was found.",
+    "Strongest stuck loop: obs 13 + action 1 repeated 16 times without changing obs.",
+    "Mean wall time per env action was 21.37s."
+  ],
+  "opinion": "Run failed because the LLM did not build a reliable transition map. It repeated actions after evidence showed those actions kept the same observation.",
+  "next_run_hypothesis": "Make the next runner ask/force the model to maintain compact rules like (obs, action) -> next_obs/reward/done and forbid repeating no-move actions.",
+  "sample_fragments": {}
+}

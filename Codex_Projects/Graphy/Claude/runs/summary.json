@@ -1,0 +1,151 @@
+{
+  "n_agents": 10,
+  "steps_per_agent": 10000,
+  "total_env_rewards": 16,
+  "agents_with_env_reward": 6,
+  "reward_update": {
+    "n_success": 6,
+    "n_fail": 4,
+    "success_variants": [
+      "boost_d7_r7",
+      "boost_d10_r5",
+      "boost_d5_r10",
+      "boost_d6_r6_lu2",
+      "dd_rr",
+      "random_biased"
+    ],
+    "fail_variants": [
+      "boost_d8_r6",
+      "boost_d6_r8",
+      "boost_d8_r8",
+      "down_first"
+    ],
+    "analysis": {
+      "avg_exploration_rate_success": 1.38,
+      "avg_exploration_rate_fail": 0.78,
+      "avg_t_links_success": 17.5,
+      "avg_t_links_fail": 6.8,
+      "avg_zero_h_objects_success": 3.7,
+      "avg_zero_h_objects_fail": 2.0,
+      "avg_gap_between_new_obs_success": 11.4,
+      "avg_gap_between_new_obs_fail": 1.5
+    },
+    "recommended_weights": {
+      "FIRST_VISIT_REWARD": 0.7,
+      "COMPRESSION_SCALE": 0.15,
+      "PATH_REWARD_SCALE": 1.3
+    }
+  },
+  "agents": [
+    {
+      "id": 0,
+      "variant": "boost_d8_r6",
+      "seed": 0,
+      "env_rewards": 0,
+      "obs_discovered": 9,
+      "t_links": 8,
+      "zero_h_objects": 2,
+      "patterns": 6,
+      "memory_nodes": 3488
+    },
+    {
+      "id": 1,
+      "variant": "boost_d6_r8",
+      "seed": 1,
+      "env_rewards": 0,
+      "obs_discovered": 6,
+      "t_links": 6,
+      "zero_h_objects": 2,
+      "patterns": 5,
+      "memory_nodes": 3408
+    },
+    {
+      "id": 2,
+      "variant": "boost_d7_r7",
+      "seed": 2,
+      "env_rewards": 4,
+      "obs_discovered": 13,
+      "t_links": 16,
+      "zero_h_objects": 3,
+      "patterns": 7,
+      "memory_nodes": 14824
+    },
+    {
+      "id": 3,
+      "variant": "boost_d10_r5",
+      "seed": 3,
+      "env_rewards": 5,
+      "obs_discovered": 16,
+      "t_links": 26,
+      "zero_h_objects": 4,
+      "patterns": 6,
+      "memory_nodes": 10156
+    },
+    {
+      "id": 4,
+      "variant": "boost_d5_r10",
+      "seed": 4,
+      "env_rewards": 1,
+      "obs_discovered": 14,
+      "t_links": 15,
+      "zero_h_objects": 4,
+      "patterns": 5,
+      "memory_nodes": 12768
+    },
+    {
+      "id": 5,
+      "variant": "boost_d8_r8",
+      "seed": 5,
+      "env_rewards": 0,
+      "obs_discovered": 9,
+      "t_links": 7,
+      "zero_h_objects": 2,
+      "patterns": 8,
+      "memory_nodes": 3380
+    },
+    {
+      "id": 6,
+      "variant": "boost_d6_r6_lu2",
+      "seed": 6,
+      "env_rewards": 2,
+      "obs_discovered": 15,
+      "t_links": 17,
+      "zero_h_objects": 4,
+      "patterns": 3,
+      "memory_nodes": 20024
+    },
+    {
+      "id": 7,
+      "variant": "dd_rr",
+      "seed": 7,
+      "env_rewards": 3,
+      "obs_discovered": 14,
+      "t_links": 14,
+      "zero_h_objects": 4,
+      "patterns": 10,
+      "memory_nodes": 11220
+    },
+    {
+      "id": 8,
+      "variant": "down_first",
+      "seed": 8,
+      "env_rewards": 0,
+      "obs_discovered": 7,
+      "t_links": 6,
+      "zero_h_objects": 2,
+      "patterns": 4,
+      "memory_nodes": 3352
+    },
+    {
+      "id": 9,
+      "variant": "random_biased",
+      "seed": 9,
+      "env_rewards": 1,
+      "obs_discovered": 11,
+      "t_links": 17,
+      "zero_h_objects": 3,
+      "patterns": 4,
+      "memory_nodes": 20024
+    }
+  ]
+}

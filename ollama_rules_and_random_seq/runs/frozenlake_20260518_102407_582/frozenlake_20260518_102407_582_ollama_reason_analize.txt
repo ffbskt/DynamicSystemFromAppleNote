@@ -1,0 +1,32 @@
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=0 queue_remaining=9
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=2 queue_remaining=9
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=0 queue_remaining=9
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=3 queue_remaining=8
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=2 queue_remaining=7
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=1 queue_remaining=6
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=3 queue_remaining=9
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=2 queue_remaining=8
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=0 queue_remaining=7
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=2 queue_remaining=6
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=0 queue_remaining=5
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=1 queue_remaining=4
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=0 queue_remaining=9
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=1 queue_remaining=8
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=0 queue_remaining=9
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+GRAPH_RANDOM action=1 queue_remaining=8

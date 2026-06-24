@@ -1,0 +1,98 @@
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_0 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_3
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_3
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_1
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_0 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_2
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_3
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_2
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_1
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_0 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_2
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_3
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_0
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_0 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_2
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_1
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_0 -> ACT_1
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_4 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_0 -> ACT_2
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=3 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_3
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=0 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_0
+step=None obs=None action=2 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 OBS_1 -> ACT_2
+step=None obs=None action=1 score=NA best_action=NA best_score=NA
+NON_LLAMA_1 UNKNOWN_OBS -> ACT_1

@@ -1,0 +1,908 @@
+{
+  "source_string_seq": "/Users/mushroom/Documents/Codex/Projects/Steppy/Runers/Run_3/runs/20260428_162000/string_seq.json",
+  "source_checkpoint_dir": "/Users/mushroom/Documents/Codex/Projects/Steppy/Runers/Run_3/runs/20260428_160407/checkpoints",
+  "loop_size": [
+    {
+      "test": "real_n_events",
+      "n_events": 10,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 5,
+        "evidence_start_index": 0,
+        "score": 10,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 8.463,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 10,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 5,
+        "evidence_start_index": 0,
+        "score": 10,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.469,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 20,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 9,
+        "evidence_start_index": 0,
+        "score": 18,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "The sequence does not contain a repeated contiguous loop of the event signature 'a+o+r+d'."
+      },
+      "correct": false,
+      "elapsed_sec": 3.222,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"The sequence does not contain a repeated contiguous loop of the event signature 'a+o+r+d'.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 20,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 9,
+        "evidence_start_index": 0,
+        "score": 18,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "The sequence does not contain a repeated contiguous loop of the event signature 'a+o+r+d'."
+      },
+      "correct": false,
+      "elapsed_sec": 2.479,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"The sequence does not contain a repeated contiguous loop of the event signature 'a+o+r+d'.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 40,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 9,
+        "evidence_start_index": 0,
+        "score": 18,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 3.83,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 40,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 9,
+        "evidence_start_index": 0,
+        "score": 18,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.488,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence.\"}"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 60,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 9,
+        "evidence_start_index": 0,
+        "score": 18,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 4.603,
+      "content": "```json\n{\n  \"has_loop\": false,\n  \"loop_length\": 0,\n  \"repeat_count\": 0,\n  \"evidence_start_index\": -1,\n  \"reason\": \"No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence.\"\n}\n```"
+    },
+    {
+      "test": "real_n_events",
+      "n_events": 60,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 9,
+        "evidence_start_index": 0,
+        "score": 18,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 3.114,
+      "content": "```json\n{\n  \"has_loop\": false,\n  \"loop_length\": 0,\n  \"repeat_count\": 0,\n  \"evidence_start_index\": -1,\n  \"reason\": \"No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence.\"\n}\n```"
+    }
+  ],
+  "loop_length": [
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 1,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 1,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 4,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 3.005,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 1,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 1,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 4,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.453,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature 'a+o+r+d' was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 2,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 8,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.87,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 2,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 2,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 8,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.457,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 3,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 3,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 12,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ],
+          [
+            3,
+            1,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 3.057,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 3,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 3,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 12,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ],
+          [
+            3,
+            1,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.448,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 4,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 4,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 16,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ],
+          [
+            3,
+            1,
+            0.0,
+            false
+          ],
+          [
+            1,
+            4,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 3.171,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 4,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 4,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 16,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ],
+          [
+            3,
+            1,
+            0.0,
+            false
+          ],
+          [
+            1,
+            4,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.426,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 6,
+      "seed": 11,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 6,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 24,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ],
+          [
+            3,
+            1,
+            0.0,
+            false
+          ],
+          [
+            1,
+            4,
+            0.0,
+            false
+          ],
+          [
+            2,
+            8,
+            0.0,
+            false
+          ],
+          [
+            0,
+            4,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 3.675,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    },
+    {
+      "test": "synthetic_loop_length",
+      "loop_length": 6,
+      "seed": 22,
+      "truth": {
+        "has_loop": true,
+        "loop_length": 6,
+        "repeat_count": 4,
+        "evidence_start_index": 6,
+        "score": 24,
+        "pattern": [
+          [
+            2,
+            1,
+            0.0,
+            false
+          ],
+          [
+            0,
+            0,
+            0.0,
+            false
+          ],
+          [
+            3,
+            1,
+            0.0,
+            false
+          ],
+          [
+            1,
+            4,
+            0.0,
+            false
+          ],
+          [
+            2,
+            8,
+            0.0,
+            false
+          ],
+          [
+            0,
+            4,
+            0.0,
+            false
+          ]
+        ]
+      },
+      "gemma": {
+        "has_loop": false,
+        "loop_length": 0,
+        "repeat_count": 0,
+        "evidence_start_index": -1,
+        "reason": "No repeated contiguous loop of the event signature a+o+r+d was found in the sequence."
+      },
+      "correct": false,
+      "elapsed_sec": 2.403,
+      "content": "{\"has_loop\": false, \"loop_length\": 0, \"repeat_count\": 0, \"evidence_start_index\": -1, \"reason\": \"No repeated contiguous loop of the event signature a+o+r+d was found in the sequence.\"}"
+    }
+  ],
+  "diagnosis": [
+    {
+      "test": "diagnosis",
+      "think": false,
+      "line_count": 20,
+      "gemma": {},
+      "mentions_loop": true,
+      "mentions_no_reward": true,
+      "elapsed_sec": 9.056,
+      "thinking_chars": 0,
+      "content": "The run likely received no reward for many steps because the agent was stuck in a loop of actions that resulted in zero reward, and the provided history suggests the agent was not effectively exploring or progressing towards the goal in FrozenLake.\n\n**Reason for No Reward:**\nThe `string_seq_compact` shows a long sequence of steps where the reward (`r`) was consistently $0.0$. This indicates the agent was repeatedly taking actions without achieving the goal (reaching the goal state, which usually yields a positive reward). The instruction in the prompt encourages avoiding repeating actions when the state and reward are the same, suggesting the agent was failing to utilize this memory to break out of unproductive cycles.\n\n",
+      "thinking_excerpt": ""
+    },
+    {
+      "test": "diagnosis",
+      "think": false,
+      "line_count": 40,
+      "gemma": {},
+      "mentions_loop": true,
+      "mentions_no_reward": true,
+      "elapsed_sec": 8.199,
+      "thinking_chars": 0,
+      "content": "The run received no reward for many steps because the agent was primarily exploring states with zero reward, and the provided history suggests a pattern of repetitive, non-rewarding actions.\n\n**Reason for No Reward:**\nThe `string_seq_compact` shows a long sequence of steps where the reward (`r`) is consistently $0.0$. This indicates the agent was not successfully navigating to the goal state (which presumably yields a positive reward) or was stuck in a loop of actions that did not lead to a successful outcome. The agent seems to be exploring the environment without finding the successful path.\n\n**Prompt Change to Try:**\nThe last checkpoint's `Temporary_instructions` suggests",
+      "thinking_excerpt": ""
+    },
+    {
+      "test": "diagnosis",
+      "think": false,
+      "line_count": 60,
+      "gemma": {},
+      "mentions_loop": false,
+      "mentions_no_reward": true,
+      "elapsed_sec": 9.731,
+      "thinking_chars": 0,
+      "content": "The run received no reward for many steps because the agent was primarily exploring the environment without finding the goal state (the '\u30b4\u30fc\u30eb' or goal location in FrozenLake) or encountering any positive reward.\n\n**Reason for No Reward:**\nThe `string_seq_compact` shows a long sequence of actions (mostly moving Right (2) and Left (0), and occasionally Down (1) or Up (3)) where the reward (`r`) was consistently $0.0$. This indicates the agent was navigating the grid but never successfully reached the goal (which typically yields a reward) or encountered any terminal state with a positive outcome.\n\n**Prompt Change Suggestion:**\nThe current prompt focuses",
+      "thinking_excerpt": ""
+    },
+    {
+      "test": "diagnosis",
+      "think": true,
+      "line_count": 20,
+      "gemma": {},
+      "mentions_loop": false,
+      "mentions_no_reward": false,
+      "elapsed_sec": 9.087,
+      "thinking_chars": 615,
+      "content": "",
+      "thinking_excerpt": "Here's a thinking process to arrive at the suggested answer:\n\n1.  **Analyze the Request:** The user wants an explanation for why the run got no reward for many steps and what prompt change should be tried, based on the provided checkpoints (first, last, and string_seq).\n\n2.  **Examine the Data:**\n\n    *   **Goal:** Control FrozenLake and maximize reward.\n    *   **Instruction/Policy:** The agent is instructed to use compact memory (`Temporary_instructions`) to avoid repeating actions that led to zero reward (specifically, avoiding repeating an action if the observation stays the same with reward 0).\n    *   "
+    },
+    {
+      "test": "diagnosis",
+      "think": true,
+      "line_count": 40,
+      "gemma": {},
+      "mentions_loop": false,
+      "mentions_no_reward": false,
+      "elapsed_sec": 8.241,
+      "thinking_chars": 526,
+      "content": "",
+      "thinking_excerpt": "Here's a thinking process to arrive at the suggested answer:\n\n1.  **Analyze the Request:** The user wants an explanation for why the run got no reward for many steps, based on the provided checkpoints and string sequence, and a suggestion for a prompt change.\n\n2.  **Examine the Data (Checkpoints & String Sequence):**\n\n    *   **Objective:** Control FrozenLake and get reward as fast as possible.\n    *   **Action Space:** 0=LEFT, 1=DOWN, 2=RIGHT, 3=UP.\n    *   **String Sequence (`string_seq_compact`):** This sequence shows"
+    },
+    {
+      "test": "diagnosis",
+      "think": true,
+      "line_count": 60,
+      "gemma": {},
+      "mentions_loop": false,
+      "mentions_no_reward": false,
+      "elapsed_sec": 9.604,
+      "thinking_chars": 493,
+      "content": "",
+      "thinking_excerpt": "Here's a thinking process to arrive at the suggested answer:\n\n1.  **Analyze the Request:** The user wants an explanation for why the run got no reward for many steps, based on the provided checkpoints (first, last, and `string_seq_compact`), and a suggestion for a prompt change.\n\n2.  **Examine the Data (The Run):**\n    *   **Goal:** Control FrozenLake and get reward as fast as possible.\n    *   **Environment:** FrozenLake (a grid world).\n    *   **Actions:** 0=LEFT, 1=DOWN, 2=RIGHT, 3=UP."
+    }
+  ],
+  "roles": [
+    {
+      "test": "roles",
+      "variant": "baseline_generate_no_roles",
+      "seed": 11,
+      "action": "LEFT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 9.42,
+      "content": "{\n  \"action\": \"LEFT\"\n}",
+      "normalized_action": 0
+    },
+    {
+      "test": "roles",
+      "variant": "baseline_generate_no_roles",
+      "seed": 22,
+      "action": "LEFT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 0.775,
+      "content": "{\n  \"action\": \"LEFT\"\n}",
+      "normalized_action": 0
+    },
+    {
+      "test": "roles",
+      "variant": "chat_single_user",
+      "seed": 11,
+      "action": "LEFT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 0.726,
+      "content": "{\n  \"action\": \"LEFT\"\n}",
+      "normalized_action": 0
+    },
+    {
+      "test": "roles",
+      "variant": "chat_single_user",
+      "seed": 22,
+      "action": "LEFT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 0.689,
+      "content": "{\n  \"action\": \"LEFT\"\n}",
+      "normalized_action": 0
+    },
+    {
+      "test": "roles",
+      "variant": "chat_system_instruction_user_history",
+      "seed": 11,
+      "action": "LEFT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 9.318,
+      "content": "{\n  \"action\": \"LEFT\"\n}",
+      "normalized_action": 0
+    },
+    {
+      "test": "roles",
+      "variant": "chat_system_instruction_user_history",
+      "seed": 22,
+      "action": "LEFT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "LEFT"
+      },
+      "elapsed_sec": 0.619,
+      "content": "{\n  \"action\": \"LEFT\"\n}",
+      "normalized_action": 0
+    },
+    {
+      "test": "roles",
+      "variant": "chat_user_instruction_assistant_history",
+      "seed": 11,
+      "action": "RIGHT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "RIGHT"
+      },
+      "elapsed_sec": 9.413,
+      "content": "{\n  \"action\": \"RIGHT\"\n}",
+      "normalized_action": 2
+    },
+    {
+      "test": "roles",
+      "variant": "chat_user_instruction_assistant_history",
+      "seed": 22,
+      "action": "RIGHT",
+      "avoids_known_loop": false,
+      "gemma": {
+        "action": "RIGHT"
+      },
+      "elapsed_sec": 0.659,
+      "content": "{\n  \"action\": \"RIGHT\"\n}",
+      "normalized_action": 2
+    }
+  ]
+}

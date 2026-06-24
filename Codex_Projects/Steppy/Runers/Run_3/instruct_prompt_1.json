@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "objective": "Control the environment and get reward as fast as possible.",
+  "action_space": {
+    "0": "LEFT",
+    "1": "DOWN",
+    "2": "RIGHT",
+    "3": "UP"
+  },
+  "instruction": "You are controlling FrozenLake. Study the compact string_seq window and current env_return. Return one JSON action quickly. If an action was tried while the observation was the same and the next observation still stayed the same with reward 0, do not repeat that action from this observation. Keep important compact memory in Temporary_instructions because only a small history window is visible. In every response include a justification object with current_obs, rejected_actions, and why_action.",
+  "response_contract": {
+    "format": "json",
+    "required": {
+      "action": "integer action from action_space",
+      "justification": "object with current_obs, rejected_actions, why_action"
+    },
+    "optional": {
+      "thoughts": "short reason",
+      "instruction": "edited replacement for the global instruction text",
+      "Temporary_instructions": "object with compact memory/rules to append or rewrite",
+      "temporary_update_mode": "append or rewrite; default append"
+    },
+    "example": {
+      "action": 2,
+      "justification": {
+        "current_obs": 0,
+        "rejected_actions": [
+          {
+            "action": 0,
+            "reason": "recent memory shows obs stayed 0 and reward stayed 0"
+          }
+        ],
+        "why_action": "Trying RIGHT because LEFT was a no-move zero-reward repeat."
+      },
+      "thoughts": "Action 0 from obs 0 kept obs 0 with reward 0, so I try a different action.",
+      "Temporary_instructions": {
+        "avoid": [
+          "When current obs is 0, avoid action 0 if recent memory shows it kept obs 0 with reward 0."
+        ]
+      }
+    }
+  },
+  "Temporary_instructions": {
+    "experiment_lesson": "Use think:false. Compact prompts worked: 20 history lines were enough for Gemma to avoid a known bad repeat in the prompt experiment.",
+    "policy_rules": [
+      "Avoid repeating an action when recent memory shows it left the same observation with reward 0.",
+      "Prefer an untried action from the current observation over a known no-move action.",
+      "Write compact memory notes here instead of relying on long string_seq."
+    ]
+  }
+}

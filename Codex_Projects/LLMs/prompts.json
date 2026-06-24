@@ -1,0 +1,32 @@
+{
+  "text_cases": [
+    {
+      "name": "simple_explanation",
+      "prompt": "Explain what a transformer model is in 3 short sentences.",
+      "expected_contains": []
+    },
+    {
+      "name": "basic_math",
+      "prompt": "What is 17 + 25? Reply with only the number.",
+      "expected_contains": ["42"]
+    },
+    {
+      "name": "python_function",
+      "prompt": "if 12 + 11 = 23 and after 1 go 2 then 3, could you make a logic chain how much 12 + 12",
+      "expected_contains": ["def", "factorial"]
+    },
+    {
+      "name": "reasoning_format",
+      "prompt": "count and explain the answer to 456 + 44 + 2",
+      "expected_contains": []
+    }
+  ],
+  "vision_cases": [
+    {
+      "name": "color_blocks",
+      "prompt": "Describe this image in one sentence. Mention the main colors and where they appear.",
+      "image": "assets/vision_test.png",
+      "expected_contains": ["red", "blue"]
+    }
+  ]
+}

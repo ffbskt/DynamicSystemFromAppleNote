@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "objective": "Control the environment and get reward as fast as possible.",
+  "action_space": {
+    "0": "LEFT",
+    "1": "DOWN",
+    "2": "RIGHT",
+    "3": "UP"
+  },
+  "instruction": "You are controlling FrozenLake. At every step, study the full string_seq memory and the current env_return. Think how to move better and get reward faster. Infer useful state/action patterns yourself. You may improve this instruction prompt when the memory shows a better rule.",
+  "response_contract": {
+    "format": "json",
+    "required": {
+      "action": "integer action from action_space"
+    },
+    "optional": {
+      "thoughts": "short reasoning about how to get reward faster",
+      "instruction": "edited replacement for the instruction text"
+    },
+    "example": {
+      "thoughts": "State 0 needs progress toward lower/right states.",
+      "action": 1,
+      "instruction": "Prefer actions that move toward states that previously led to reward."
+    }
+  }
+}

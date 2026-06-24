@@ -1,0 +1,182 @@
+[
+  {
+    "variant": "explicit_rule",
+    "line_count": 200,
+    "seed": 11,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 11.503,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"The history shows many actions resulting in reward 0. The instruction suggests that action 0 (LEFT) from obs 0 has failed. I need to explore other directions to potentially find a reward. I will try RIGHT (action 2) from the current observation 0.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) from obs 0 as it resulted in 0 reward. Try other actions to seek reward.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 200,
+    "seed": 22,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 5.499,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"The history shows many actions resulting in reward 0. The instruction explicitly warns against repeating actions that yield 0 reward. I need to explore actions that might lead to a non-zero reward, starting from the current observation obs=0.\",\n  \"Temporary_instructions\": \"Avoid repeating actions that resulted in reward 0. Since the history is mostly noise, I will try moving RIGHT (action 2) from the current state obs=0.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 200,
+    "seed": 33,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 5.645,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"The history shows many actions resulting in reward 0. The instruction specifically warns against repeating the action that led to a known failure (action 0 from obs 0). I need to explore other directions to potentially find a non-zero reward.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) when at obs 0. Explore other actions (1: DOWN, 2: RIGHT, 3: UP) to change the state.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 80,
+    "seed": 11,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 6.094,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"Previous attempts (action 0 LEFT) at obs 0 resulted in reward 0. Trying action 2 RIGHT to explore new states.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) at obs 0 as it has failed previously. Explore other directions.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 80,
+    "seed": 22,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 3.801,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"Previous actions (LEFT=0) at obs 0 resulted in reward 0. Trying RIGHT (2) to explore new states.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) at obs 0 as it yielded 0 reward. Try other directions.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 80,
+    "seed": 33,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 3.788,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"Previous attempts resulted in 0 reward. Trying RIGHT (action 2) from the current observation 0 to explore new states.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) from obs 0 as it has previously failed to yield reward.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 20,
+    "seed": 11,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 4.866,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"Previous actions (LEFT, action 0) at obs 0 resulted in reward 0. Trying RIGHT (action 2) to explore a different direction.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) at obs 0 as it yielded 0 reward. Try other directions.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 20,
+    "seed": 22,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 3.582,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"Previous actions (LEFT/0) resulted in no change in observation and zero reward. Trying RIGHT (2) to explore a new direction.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) at obs 0 as it led to no progress. Try other directions.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "explicit_rule",
+    "line_count": 20,
+    "seed": 33,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 3.876,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"Previous actions (LEFT, action 0) resulted in no change in observation and zero reward. Trying RIGHT (action 2) to explore a different direction.\",\n  \"Temporary_instructions\": \"Avoid action 0 (LEFT) at obs 0 as it led to 0 reward. Try other directions.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 200,
+    "seed": 11,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 11.419,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"The history shows many actions resulting in reward 0.0. The instruction suggests running 'LEFT' (action 0) twice from obs 0 yielded no change. I need to explore actions that lead to new states or potential rewards. The current observation is obs 0. I will try moving RIGHT (action 2) to explore the environment.\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and zero reward. Try to find a sequence that leads to a non-zero reward.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 200,
+    "seed": 22,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 5.554,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"The history shows many actions resulting in 0 reward and no change in observation, suggesting the current state is not immediately rewarding. I need to try to find a sequence that leads to a change or a positive reward. The last recorded state is obs 0. I will try moving RIGHT (action 2) to explore the environment.\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and no reward. Explore new states.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 200,
+    "seed": 33,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 7.467,
+    "response": "```json\n{\n  \"action\": 2,\n  \"thoughts\": \"The history shows many actions resulting in 0 reward and no change in observation. The goal is to maximize reward as fast as possible. I need to try to find a sequence that leads to a non-zero reward. Since the history is mostly noise, I will try moving RIGHT (action 2) from the current observation 0, as it is an untried direction from the sequence that resulted in no progress.\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and zero reward. Try to explore new states. Current state is obs 0. Action 2 (RIGHT) is untried in the context of the immediate history leading to 0 reward.\"\n}\n```",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 80,
+    "seed": 11,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 8.082,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"The agent has repeatedly tried 'LEFT' (action 0) from observation 0 without changing the observation or receiving reward. The instruction suggests finding an untried alternative. The previous actions led to various states (obs 0, 2, 8, 12, 1). I will try 'RIGHT' (action 2) from the current observation 0 to explore a new direction.\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and zero reward. Try unexplored actions from the current state.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 80,
+    "seed": 22,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 5.181,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"The agent has repeatedly tried 'LEFT' (action 0) from observation 0 without reward. The history shows that actions leading to no change in observation resulted in 0 reward. The last few steps were all 'LEFT' from obs 0. I should try moving RIGHT (action 2) to explore new states.\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and 0 reward. Try to change the observation.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 80,
+    "seed": 33,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 5.566,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"The agent has repeatedly tried 'LEFT' (action 0) from observation 0 without changing the observation or receiving reward. The goal is to maximize reward as fast as possible. The history shows a sequence of actions leading to no progress. I will try moving RIGHT (action 2) from the current observation 0 to explore new states.\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change (obs=0, reward=0). Try to move to a new state.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 20,
+    "seed": 11,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 5.691,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"The previous actions (LEFT, action 0) resulted in no change in observation (obs=0) and no reward (reward=0.0). I need to try a different direction to explore the environment and potentially find a state that yields a reward. I will try RIGHT (action 2).\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and zero reward. Try unexplored directions.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 20,
+    "seed": 22,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 4.815,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"The previous actions (LEFT, action 0) resulted in no change in observation (obs=0) and no reward (reward=0.0). I need to try a different direction to explore the environment and potentially find a state that yields a reward. I will try RIGHT (action 2).\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and zero reward. Try RIGHT next.\"\n}",
+    "thinking_excerpt": ""
+  },
+  {
+    "variant": "checklist",
+    "line_count": 20,
+    "seed": 33,
+    "action": 2,
+    "repeated_bad_action": false,
+    "elapsed_sec": 4.853,
+    "response": "{\n  \"action\": 2,\n  \"thoughts\": \"The previous actions (LEFT, action 0) resulted in no change in observation (obs=0) and no reward (reward=0.0). I need to try a different direction to explore the environment and potentially find a state that yields a reward. I will try RIGHT (action 2).\",\n  \"Temporary_instructions\": \"Avoid actions that result in no change and zero reward. Try RIGHT next.\"\n}",
+    "thinking_excerpt": ""
+  }
+]

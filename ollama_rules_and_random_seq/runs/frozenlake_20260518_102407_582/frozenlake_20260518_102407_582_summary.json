@@ -1,0 +1,111 @@
+{
+  "actions_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260518_102407_582/frozenlake_20260518_102407_582_ollama_actions.json",
+  "agent": "graph-random",
+  "checkpoint_path": null,
+  "final_energy": 800,
+  "games": [
+    {
+      "actions": [
+        0,
+        2,
+        0,
+        3,
+        2,
+        1
+      ],
+      "energy": 800,
+      "game": 1,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        5
+      ],
+      "raw_text": "game=1 actions=[0, 2, 0, 3, 2, 1] observations=[0, 1, 0, 0, 1, 5] important_memory_fragments_len=[0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 6
+    },
+    {
+      "actions": [
+        3,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "energy": 800,
+      "game": 2,
+      "important_memory_fragments_len": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        4,
+        4,
+        8,
+        8,
+        12
+      ],
+      "raw_text": "game=2 actions=[3, 2, 0, 2, 0, 1, 0, 1, 0, 1] observations=[0, 1, 0, 1, 0, 4, 4, 8, 8, 12] important_memory_fragments_len=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0] reasons_of_action_len=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1]",
+      "reasons_of_action_len": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.0,
+      "steps": 10
+    }
+  ],
+  "games_completed": 2,
+  "games_requested": 2,
+  "graph_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260518_102407_582/frozenlake_20260518_102407_582_transition_graph.json",
+  "memory_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260518_102407_582/frozenlake_20260518_102407_582_memory.json",
+  "model": "gemma4:e2b",
+  "moves_per_game": 10,
+  "reason_analysis_path": "/Users/mushroom/Documents/New project/runs/frozenlake_20260518_102407_582/frozenlake_20260518_102407_582_ollama_reason_analize.txt",
+  "total_reward": 0.0,
+  "url": "http://127.0.0.1:11434/api/chat"
+}
